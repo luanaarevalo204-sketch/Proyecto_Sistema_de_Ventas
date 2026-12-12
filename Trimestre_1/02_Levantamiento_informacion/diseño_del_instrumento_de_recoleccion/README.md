@@ -1,6 +1,6 @@
 sofia: preguntas modulo usuarios version 1
 
-[PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
+### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
 **1. ¿De qué trata el documento?**
 
@@ -8,11 +8,11 @@ Este documento reúne la primera versión de las preguntas diseñadas para levan
 
 ***Índice del documento***
 
-Objetivo y contexto del cuestionario de ventas
+- Objetivo y contexto del cuestionario de ventas
 
-Preguntas sobre registro de ventas, cobros y facturación
+- Preguntas sobre registro de ventas, cobros y facturación
 
-Preguntas sobre atención al cliente, descuentos o devoluciones
+- Preguntas sobre atención al cliente, descuentos o devoluciones
 
 **2. Resumen del documento**
 
@@ -26,7 +26,7 @@ luana: preguntas enfocadas ala problematica version 1
 
 juan pablo: modulo inventarios version 1
 
-[PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
+### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 **1. ¿De qué trata el documento?**
    
@@ -34,11 +34,11 @@ Corresponde a la segunda versión del cuestionario de levantamiento de informaci
 
 ***Índice del documento***
 
-Cambios y ajustes frente a la versión anterior
+- Cambios y ajustes frente a la versión anterior
 
-Preguntas refinadas sobre información y registros del proceso
+- Preguntas refinadas sobre información y registros del proceso
 
-Aspectos complementarios o validaciones por aclarar
+- Aspectos complementarios o validaciones por aclarar
 
 **2. Resumen del documento**
 
