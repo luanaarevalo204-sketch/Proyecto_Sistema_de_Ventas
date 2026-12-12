@@ -1,8 +1,12 @@
+## Levantamiento de información
+### Entrevista
+
 luana: entrevista parte 1,2 y 3
 
 luana: recoleccion de informacion-emp
 
 juan pablo: recoleccion de informacion_emp
+
 
 ### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
@@ -25,4 +29,3 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
 sofia: recoleccion de informacion_subjefe
-
