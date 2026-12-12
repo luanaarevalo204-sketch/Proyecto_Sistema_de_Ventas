@@ -4,7 +4,7 @@ luana: recoleccion de informacion-emp
 
 juan pablo: recoleccion de informacion_emp
 
-[RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
+### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
 **1. ¿De qué trata el documento?**
 
@@ -12,11 +12,11 @@ Este archivo consolida la información recolectada durante el levantamiento real
 
 ***Índice del documento***
 
-Datos generales de la recolección y perfil consultado
+- Datos generales de la recolección y perfil consultado
 
-Necesidades de control, supervisión y gestión administrativa
+- Necesidades de control, supervisión y gestión administrativa
 
-Prioridades, observaciones y acuerdos clave del proceso
+- Prioridades, observaciones y acuerdos clave del proceso
 
 **2. Resumen del documento**
 
