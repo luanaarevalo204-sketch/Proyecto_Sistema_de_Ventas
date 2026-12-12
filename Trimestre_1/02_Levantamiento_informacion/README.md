@@ -1,1 +1,35 @@
+luana: entrevista 
 
+sofia: preguntas modulo usuarios version 1
+
+joselyn: preguntas modulo ventas version 1
+
+juan pablo: preguntas modulo reportes version 1
+
+luana: preguntas enfocadas ala problematica version 1
+
+juan pablo: modulo inventarios version 1
+
+joselyn:preguntas version2
+
+sofia: preguntas version 3
+
+luana: recoleccion de informacion-emp
+
+juan pablo: recoleccion de informacion_emp
+
+joselyn: recoleccion de informacion_jefe
+
+sofia: recoleccion de informacion_subjefe
+
+joselyn: ficha tecnica empleado y empleado version 1
+
+juan pablo: ficha tecnica jefe y subjefe version 1
+
+sofia: ficha tecnica entrevista version 1
+
+sofia: ficha tecnica empleado y empleado version 2
+
+joselyn: ficha tecnica jefe y subjefe version 2
+
+luana: ficha tecnica entrevista version 2
