@@ -66,6 +66,7 @@ Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión d
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Ficha tecniza jefe & subjefe versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
 luana: ficha tecnica entrevista version 2
+#
 
 ## Diseño del Instrumento
 
@@ -120,6 +121,7 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 sofia: preguntas version 3
+#
 
 ## Entrevista
 
@@ -151,6 +153,7 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
 sofia: recoleccion de informacion_subjefe
+#
 
 ## Modelado de Negocio
 
