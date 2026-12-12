@@ -1,3 +1,6 @@
+## Levantamiento de información
+### Diseño del Instrumento
+
 sofia: preguntas modulo usuarios version 1
 
 ### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
@@ -20,11 +23,13 @@ Para que el módulo de ventas funcione bien en la operación diaria del supermer
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de ventas versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
+
 juan pablo: preguntas modulo reportes version 1
 
 luana: preguntas enfocadas ala problematica version 1
 
 juan pablo: modulo inventarios version 1
+
 
 ### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
