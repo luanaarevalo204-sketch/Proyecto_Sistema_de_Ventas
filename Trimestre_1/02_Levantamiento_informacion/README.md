@@ -11,11 +11,11 @@ Este documento reúne la primera versión de las preguntas diseñadas para levan
 
 ***Índice del documento***
 
-Objetivo y contexto del cuestionario de ventas
+- Objetivo y contexto del cuestionario de ventas
 
-Preguntas sobre registro de ventas, cobros y facturación
+- Preguntas sobre registro de ventas, cobros y facturación
 
-Preguntas sobre atención al cliente, descuentos o devoluciones
+- Preguntas sobre atención al cliente, descuentos o devoluciones
 
 **2. Resumen del documento**
 
@@ -39,11 +39,11 @@ Corresponde a la segunda versión del cuestionario de levantamiento de informaci
 
 ***Índice del documento***
 
-Cambios y ajustes frente a la versión anterior
+- Cambios y ajustes frente a la versión anterior
 
-Preguntas refinadas sobre información y registros del proceso
+- Preguntas refinadas sobre información y registros del proceso
 
-Aspectos complementarios o validaciones por aclarar
+- Aspectos complementarios o validaciones por aclarar
 
 **2. Resumen del documento**
 
@@ -67,11 +67,11 @@ Este archivo consolida la información recolectada durante el levantamiento real
 
 ***Índice del documento***
 
-Datos generales de la recolección y perfil consultado
+- Datos generales de la recolección y perfil consultado
 
-Necesidades de control, supervisión y gestión administrativa
+- Necesidades de control, supervisión y gestión administrativa
 
-Prioridades, observaciones y acuerdos clave del proceso
+- Prioridades, observaciones y acuerdos clave del proceso
 
 **2. Resumen del documento**
 
@@ -91,11 +91,11 @@ Es la primera versión de la ficha técnica que describe el perfil operativo de 
 
 ***Índice del documento***
 
-Identificación del rol y propósito en el sistema
+- Identificación del rol y propósito en el sistema
 
-Funciones y responsabilidades operativas
+- Funciones y responsabilidades operativas
 
-Requisitos, accesos o condiciones de uso del rol
+- Requisitos, accesos o condiciones de uso del rol
 
 **2. Resumen del documento**
    
@@ -119,11 +119,11 @@ Presenta la segunda versión de la ficha técnica para los roles de jefe y subje
 
 ***Índice del documento***
 
-Actualizaciones realizadas en la versión 2
+- Actualizaciones realizadas en la versión 2
 
-Funciones y alcances de jefatura y subjefatura
+- Funciones y alcances de jefatura y subjefatura
 
-Niveles de supervisión, autorizaciones y control
+- Niveles de supervisión, autorizaciones y control
 
 **2. Resumen del documento**
 
