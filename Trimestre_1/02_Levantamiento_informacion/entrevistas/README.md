@@ -1,4 +1,4 @@
-luana: entrevista 
+luana: entrevista parte 1,2 y 3
 
 luana: recoleccion de informacion-emp
 
