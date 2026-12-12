@@ -1,4 +1,8 @@
+## Especificación de Requerimientos
+
 luana: plantilla iso version 1
+
+
 
 ### [DOCUMENTO IEEE ALL CAMPO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
@@ -20,4 +24,7 @@ Para asegurar que un sistema sea confiable, fácil de usar y mantenga un buen ni
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
+
 juan pablo: platilla iso version 3
+
+Juan Pablo: presentación version 4
