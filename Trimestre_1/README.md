@@ -18,6 +18,7 @@ juan pablo: proyecto version 7
 #
 
 ## Levantamiento de informacion
+### Fichas Tecnicas
 
 ### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
@@ -68,7 +69,7 @@ Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión d
 luana: ficha tecnica entrevista version 2
 #
 
-## Diseño del Instrumento
+### Diseño del Instrumento
 
 sofia: preguntas modulo usuarios version 1
 
@@ -123,7 +124,7 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 sofia: preguntas version 3
 #
 
-## Entrevista
+### Entrevista
 
 luana: entrevista parte 1,2 y 3
 
