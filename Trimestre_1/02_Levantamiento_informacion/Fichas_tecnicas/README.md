@@ -6,11 +6,11 @@ Es la primera versión de la ficha técnica que describe el perfil operativo de 
 
 ***Índice del documento***
 
-Identificación del rol y propósito en el sistema
+- Identificación del rol y propósito en el sistema
 
-Funciones y responsabilidades operativas
+- Funciones y responsabilidades operativas
 
-Requisitos, accesos o condiciones de uso del rol
+- Requisitos, accesos o condiciones de uso del rol
 
 **2. Resumen del documento**
    
@@ -33,11 +33,11 @@ Presenta la segunda versión de la ficha técnica para los roles de jefe y subje
 
 ***Índice del documento***
 
-Actualizaciones realizadas en la versión 2
+- Actualizaciones realizadas en la versión 2
 
-Funciones y alcances de jefatura y subjefatura
+- Funciones y alcances de jefatura y subjefatura
 
-Niveles de supervisión, autorizaciones y control
+- Niveles de supervisión, autorizaciones y control
 
 **2. Resumen del documento**
 
