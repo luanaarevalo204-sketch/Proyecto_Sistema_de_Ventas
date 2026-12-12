@@ -10,7 +10,7 @@ juan pablo: preguntas modulo reportes version 1
 
 luana: preguntas enfocadas ala problematica version 1
 
-Explicación detallada del documento [preguntas enfocadas a la problematica v1](Trimestre_1/02_Levantamiento_informacion/diseño_del_instrumento_de_recoleccion/Preguntas Enfocadas a problematica_V1_Arevalo Luana  (1).docx)
+Explicación detallada del documento [preguntas enfocadas a la problematica v1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/c3ce29db4c1d0ea377272da2693e2538c568d535/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
 1. ¿De qué trata el documento?
 El documento es una guía de preguntas enfocadas en una problemática elaborada como parte de una investigación de proyecto formativo. Su tema central es el levantamiento de información sobre el manejo actual de las ventas y el inventario en un negocio o empresa, con el fin de identificar fallas del control manual y evaluar la necesidad o el impacto de implementar un sistema de información de ventas e inventario (con especial énfasis en un módulo de productos y control de inventario).
