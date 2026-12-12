@@ -1,6 +1,24 @@
 sofia: preguntas modulo usuarios version 1
 
-joselyn: preguntas modulo ventas version 1
+[PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Este documento reúne la primera versión de las preguntas diseñadas para levantar información y requerimientos del módulo de ventas del sistema All Campo, con el fin de conocer cómo se gestionan las ventas hoy y qué necesita el negocio.
+
+***Índice del documento***
+
+Objetivo y contexto del cuestionario de ventas
+
+Preguntas sobre registro de ventas, cobros y facturación
+
+Preguntas sobre atención al cliente, descuentos o devoluciones
+
+**2. Resumen del documento**
+
+Para que el módulo de ventas funcione bien en la operación diaria del supermercado, primero hay que entender cómo se atienden los clientes, cómo se registran los cobros y qué dificultades aparecen en el proceso. Este archivo plantea las preguntas iniciales que orientan esa conversación con quienes trabajan o supervisan el área. Su mayor aporte es dar una base clara y ordenada para recoger datos reales antes de definir pantallas o reglas del sistema.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de ventas versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
 juan pablo: preguntas modulo reportes version 1
 
@@ -8,6 +26,24 @@ luana: preguntas enfocadas ala problematica version 1
 
 juan pablo: modulo inventarios version 1
 
-joselyn:preguntas version2
+[PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
+
+**1. ¿De qué trata el documento?**
+   
+Corresponde a la segunda versión del cuestionario de levantamiento de información del proyecto All Campo, incorporando ajustes y mejoras sobre la revisión anterior para afinar los datos que se van a consultar.
+
+***Índice del documento***
+
+Cambios y ajustes frente a la versión anterior
+
+Preguntas refinadas sobre información y registros del proceso
+
+Aspectos complementarios o validaciones por aclarar
+
+**2. Resumen del documento**
+
+A medida que avanza el análisis del proyecto, las primeras preguntas suelen requerir mayor claridad o ajustes para no dejar cabos sueltos al recoger información. Esta versión 2 actualiza y mejora el cuestionario para que las respuestas obtenidas sean más precisas y útiles al momento de diseñar el sistema. Así se evita duplicar dudas y se mantiene alineado el levantamiento de información con las necesidades reales del negocio.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 sofia: preguntas version 3
