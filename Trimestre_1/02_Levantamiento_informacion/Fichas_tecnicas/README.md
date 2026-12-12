@@ -1,3 +1,6 @@
+## Levantamiento de informacion
+### Fichas Tecnicas
+
 ### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
 **1. ¿De qué trata el documento?**
@@ -17,7 +20,6 @@ Es la primera versión de la ficha técnica que describe el perfil operativo de 
 Cuando varios empleados participan en la operación diaria, es fundamental tener claro qué hace cada uno y qué herramientas necesita para cumplir su trabajo sin confusiones. Esta primera ficha técnica organiza las funciones del rol de empleado y el tipo de apoyo que requiere del sistema para operar con orden. Su valor está en ofrecer una referencia clara para definir permisos, flujos de trabajo y responsabilidades dentro del proyecto.
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
-
 
 juan pablo: ficha tecnica jefe y subjefe version 1
 
