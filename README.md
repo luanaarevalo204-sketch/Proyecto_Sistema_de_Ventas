@@ -1,4 +1,4 @@
-TRIMESTRE 1
+# TRIMESTRE 1
 
 luana: entrevista 
 
@@ -62,7 +62,9 @@ luana: ficha tecnica entrevista version 2
 
 juan pbalo: proyecto  version 7 
 
-TRIMESTRE 2
+#
+
+# TRIMESTRE 2
 
 Sofia: Diagrama de casos de uso version 1 
 
