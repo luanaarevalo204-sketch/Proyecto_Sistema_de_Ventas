@@ -14,7 +14,6 @@ Explicación detallada del documento [preguntas enfocadas a la problematica v1](
 
 
 1. ¿De qué trata el documento?
-
 El documento es una guía de preguntas enfocadas en una problemática elaborada como parte de una investigación de proyecto formativo. Su tema central es el levantamiento de información sobre el manejo actual de las ventas y el inventario en un negocio o empresa, con el fin de identificar fallas del control manual y evaluar la necesidad o el impacto de implementar un sistema de información de ventas e inventario (con especial énfasis en un módulo de productos y control de inventario).
 
 2. Encabezado y contexto académico/institucional
