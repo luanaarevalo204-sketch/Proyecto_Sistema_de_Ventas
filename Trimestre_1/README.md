@@ -1,9 +1,74 @@
 # TRIMESTRE 1
 
-luana: entrevista 
+## Caracterización del proyecto
+
+luana: proyecto version 1
+
+sofia: proyecto version 2
+
+juan pablo: proyecto version 3
+
+sofia: proyecto version 4
+
+juan pablo: proyecto version 5
+
+sofia: proyecto version 6
+
+juan pablo: proyecto version 7
+
+## Levantamiento de informacion
+
+### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Es la primera versión de la ficha técnica que describe el perfil operativo de los empleados dentro del proyecto All Campo, detallando sus funciones, tareas y relación con el sistema.
+
+***Índice del documento***
+
+- Identificación del rol y propósito en el sistema
+
+- Funciones y responsabilidades operativas
+
+- Requisitos, accesos o condiciones de uso del rol
+
+**2. Resumen del documento**
+   
+Cuando varios empleados participan en la operación diaria, es fundamental tener claro qué hace cada uno y qué herramientas necesita para cumplir su trabajo sin confusiones. Esta primera ficha técnica organiza las funciones del rol de empleado y el tipo de apoyo que requiere del sistema para operar con orden. Su valor está en ofrecer una referencia clara para definir permisos, flujos de trabajo y responsabilidades dentro del proyecto.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
+juan pablo: ficha tecnica jefe y subjefe version 1
+
+sofia: ficha tecnica entrevista version 1
+
+sofia: ficha tecnica empleado y empleado version 2
+
+### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Presenta la segunda versión de la ficha técnica para los roles de jefe y subjefe, actualizando y precisando sus responsabilidades, niveles de supervisión y alcance dentro del sistema All Campo.
+
+***Índice del documento***
+
+- Actualizaciones realizadas en la versión 2
+
+- Funciones y alcances de jefatura y subjefatura
+
+- Niveles de supervisión, autorizaciones y control
+
+**2. Resumen del documento**
+
+Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión diaria, la toma de decisiones y el respaldo operativo cuando surgen novedades. Esta versión 2 afina la descripción de ambos roles para reflejar con mayor exactitud sus funciones y el alcance de su intervención en el sistema. Con ello se logra una definición más clara de autoridad y control, alineada con el avance del proyecto.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Ficha tecniza jefe & subjefe versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
+
+luana: ficha tecnica entrevista version 2
+
+## Diseño del Instrumento
 
 sofia: preguntas modulo usuarios version 1
-
 
 ### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
@@ -32,6 +97,7 @@ luana: preguntas enfocadas ala problematica version 1
 
 juan pablo: modulo inventarios version 1
 
+
 ### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 **1. ¿De qué trata el documento?**
@@ -54,9 +120,14 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 
 sofia: preguntas version 3
 
+## Entrevista
+
+luana: entrevista parte 1,2 y 3
+
 luana: recoleccion de informacion-emp
 
 juan pablo: recoleccion de informacion_emp
+
 
 ### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
@@ -80,35 +151,7 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 
 sofia: recoleccion de informacion_subjefe
 
-### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
-
-**1. ¿De qué trata el documento?**
-
-Es la primera versión de la ficha técnica que describe el perfil operativo de los empleados dentro del proyecto All Campo, detallando sus funciones, tareas y relación con el sistema.
-
-***Índice del documento***
-
-- Identificación del rol y propósito en el sistema
-
-- Funciones y responsabilidades operativas
-
-- Requisitos, accesos o condiciones de uso del rol
-
-**2. Resumen del documento**
-   
-Cuando varios empleados participan en la operación diaria, es fundamental tener claro qué hace cada uno y qué herramientas necesita para cumplir su trabajo sin confusiones. Esta primera ficha técnica organiza las funciones del rol de empleado y el tipo de apoyo que requiere del sistema para operar con orden. Su valor está en ofrecer una referencia clara para definir permisos, flujos de trabajo y responsabilidades dentro del proyecto.
-
-*Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
-
-juan pablo: ficha tecnica jefe y subjefe version 1
-
-sofia: ficha tecnica entrevista version 1
-
-launa: proyecto version 1
-
-sofia: proyecto version 2
-
-juan pablo: proyecto version 3
+## Modelado de Negocio
 
 ### [BPMN VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
 
@@ -130,14 +173,15 @@ Antes de programar cualquier sistema, es fundamental entender paso a paso cómo 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [BPMN versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
 
+sofia: bpmn version 2
+
+luana: bpmn version 3
+
+## Especificación de Requerimientos
 
 luana: plantilla iso version 1
 
-sofia: proyecto version 4
 
-juan pablo: proyecto version 5
-
-sofia: bpmn version 2
 
 ### [DOCUMENTO IEEE ALL CAMPO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
@@ -160,38 +204,10 @@ Para asegurar que un sistema sea confiable, fácil de usar y mantenga un buen ni
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
 
-sofia: proyecto version 6
-
-luana: bpmn version 3
-
 juan pablo: platilla iso version 3
 
-sofia: ficha tecnica empleado y empleado version 2
+Juan Pablo: presentación version 4
 
-### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
-
-**1. ¿De qué trata el documento?**
-
-Presenta la segunda versión de la ficha técnica para los roles de jefe y subjefe, actualizando y precisando sus responsabilidades, niveles de supervisión y alcance dentro del sistema All Campo.
-
-***Índice del documento***
-
-- Actualizaciones realizadas en la versión 2
-
-- Funciones y alcances de jefatura y subjefatura
-
-- Niveles de supervisión, autorizaciones y control
-
-**2. Resumen del documento**
-
-Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión diaria, la toma de decisiones y el respaldo operativo cuando surgen novedades. Esta versión 2 afina la descripción de ambos roles para reflejar con mayor exactitud sus funciones y el alcance de su intervención en el sistema. Con ello se logra una definición más clara de autoridad y control, alineada con el avance del proyecto.
-
-*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Ficha tecniza jefe & subjefe versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
-
-
-luana: ficha tecnica entrevista version 2
-
-juan pbalo: proyecto  version 7 
 
 
 
