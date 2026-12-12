@@ -2,7 +2,7 @@ TRIMESTRE 1
 
 luana: entrevista [entrevistas parte 1](Trimestre_1/02_Levantamiento_informacion/entrevistas/Primera_entrevista_al_jefe_parte1_.zip)
 
-sofia: preguntas modulo usuarios version 1
+sofia: [preguntas modulo usuarios version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/c3ce29db4c1d0ea377272da2693e2538c568d535/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx)
 
 joselyn: preguntas modulo ventas version 1
 
