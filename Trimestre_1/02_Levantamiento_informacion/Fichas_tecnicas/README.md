@@ -1,4 +1,4 @@
-[FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
 **1. ¿De qué trata el documento?**
 
@@ -25,7 +25,7 @@ sofia: ficha tecnica entrevista version 1
 
 sofia: ficha tecnica empleado y empleado version 2
 
-[FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
+### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
 **1. ¿De qué trata el documento?**
 
