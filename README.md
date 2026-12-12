@@ -1,6 +1,6 @@
 TRIMESTRE 1
 
-luana: entrevista 
+luana: entrevista [entrevistas parte 1](Trimestre_1/02_Levantamiento_informacion/entrevistas/Primera_entrevista_al_jefe_parte1_.zip)
 
 sofia: preguntas modulo usuarios version 1
 
