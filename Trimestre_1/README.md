@@ -181,6 +181,7 @@ Antes de programar cualquier sistema, es fundamental entender paso a paso cómo 
 sofia: bpmn version 2
 
 luana: bpmn version 3
+#
 
 ## Especificación de Requerimientos
 
