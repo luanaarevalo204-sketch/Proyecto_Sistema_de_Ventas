@@ -83,7 +83,7 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 sofia: recoleccion de informacion_subjefe
 
 
-j[FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+[FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
 **1. ¿De qué trata el documento?**
 
