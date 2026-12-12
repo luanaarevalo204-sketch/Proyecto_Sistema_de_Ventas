@@ -2,13 +2,30 @@ TRIMESTRE 1
 
 luana: entrevista [entrevistas parte 1](Trimestre_1/02_Levantamiento_informacion/entrevistas/Primera_entrevista_al_jefe_parte1_.zip)
 
-sofia: preguntas modulo usuarios version 1
+sofia: preguntas modulo usuarios version 1 ![Texto alternativo](assets/captura.png)
 
 joselyn: preguntas modulo ventas version 1
 
 juan pablo: preguntas modulo reportes version 1
 
 luana: preguntas enfocadas ala problematica version 1
+
+Explicación detallada del documento [preguntas enfocadas a la problematica v1](Trimestre_1/02_Levantamiento_informacion/diseño_del_instrumento_de_recoleccion/Preguntas Enfocadas a problematica_V1_Arevalo Luana  (1).docx)
+
+1. ¿De qué trata el documento?
+El documento es una guía de preguntas enfocadas en una problemática elaborada como parte de una investigación de proyecto formativo. Su tema central es el levantamiento de información sobre el manejo actual de las ventas y el inventario en un negocio o empresa, con el fin de identificar fallas del control manual y evaluar la necesidad o el impacto de implementar un sistema de información de ventas e inventario (con especial énfasis en un módulo de productos y control de inventario).
+
+2. Encabezado y contexto académico/institucional
+En la parte superior se establecen los datos de identificación del trabajo:
+-Título / tipo de documento: Investigación del proyecto. 
+-Autora: Luana Valentina Arevalo Rodriguez.
+-Instructora: Paola Tatiana Tovar Rugeles.
+-Ficha: 3411004.
+-Programa: Tecnólogo en Análisis y Desarrollo de Software.
+-Institución: SENA CEET (Centro de Electricidad, Electrónica y Telecomunicaciones).
+-Fecha: 11/05/2026.
+Estos datos sitúan el documento dentro de la fase inicial de análisis y diagnóstico de un proyecto de desarrollo de software, donde primero se comprende el problema real del usuario o -negocio antes de diseñar o programar una solución.
+
 
 juan pablo: modulo inventarios version 1
 
