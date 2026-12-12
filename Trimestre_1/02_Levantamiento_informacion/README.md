@@ -31,7 +31,7 @@ luana: preguntas enfocadas ala problematica version 1
 juan pablo: modulo inventarios version 1
 
 
-[PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
+### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 **1. ¿De qué trata el documento?**
    
@@ -59,7 +59,7 @@ luana: recoleccion de informacion-emp
 juan pablo: recoleccion de informacion_emp
 
 
-[RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
+### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
 **1. ¿De qué trata el documento?**
 
@@ -83,7 +83,7 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 sofia: recoleccion de informacion_subjefe
 
 
-[FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
 **1. ¿De qué trata el documento?**
 
@@ -111,7 +111,7 @@ sofia: ficha tecnica entrevista version 1
 sofia: ficha tecnica empleado y empleado version 2
 
 
-[FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
+### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
 **1. ¿De qué trata el documento?**
 
