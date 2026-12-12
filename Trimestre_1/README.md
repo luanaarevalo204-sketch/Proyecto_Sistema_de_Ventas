@@ -15,6 +15,7 @@ juan pablo: proyecto version 5
 sofia: proyecto version 6
 
 juan pablo: proyecto version 7
+#
 
 ## Levantamiento de informacion
 
