@@ -96,7 +96,7 @@ Para que el módulo de ventas funcione bien en la operación diaria del supermer
 
 juan pablo: preguntas modulo reportes version 1
 
-### [Preguntas enfocadas a la problematica version 1]([https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx))
+### [PREGUNTAS ENFOCADAS A LA PROBLEMATICA VERSION 1]([https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx))
 
 
 **¿De qué trata el documento?**
