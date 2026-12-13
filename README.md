@@ -53,7 +53,26 @@ juan pablo:proyecto version 7
 
 ### Ficha tecnica
 
-joselyn: ficha tecnica empleado y empleado version 1
+### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Es la primera versión de la ficha técnica que describe el perfil operativo de los empleados dentro del proyecto All Campo, detallando sus funciones, tareas y relación con el sistema.
+
+***Índice del documento***
+
+- Identificación del rol y propósito en el sistema
+
+- Funciones y responsabilidades operativas
+
+- Requisitos, accesos o condiciones de uso del rol
+
+**2. Resumen del documento**
+   
+Cuando varios empleados participan en la operación diaria, es fundamental tener claro qué hace cada uno y qué herramientas necesita para cumplir su trabajo sin confusiones. Esta primera ficha técnica organiza las funciones del rol de empleado y el tipo de apoyo que requiere del sistema para operar con orden. Su valor está en ofrecer una referencia clara para definir permisos, flujos de trabajo y responsabilidades dentro del proyecto.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
 
 juan pablo: ficha tecnica jefe y subjefe version 1
 
@@ -61,7 +80,25 @@ sofia: ficha tecnica entrevista version 1
 
 sofia: ficha tecnica empleado y empleado version 2
 
-joselyn: ficha tecnica jefe y subjefe version 2
+### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Presenta la segunda versión de la ficha técnica para los roles de jefe y subjefe, actualizando y precisando sus responsabilidades, niveles de supervisión y alcance dentro del sistema All Campo.
+
+***Índice del documento***
+
+- Actualizaciones realizadas en la versión 2
+
+- Funciones y alcances de jefatura y subjefatura
+
+- Niveles de supervisión, autorizaciones y control
+
+**2. Resumen del documento**
+
+Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión diaria, la toma de decisiones y el respaldo operativo cuando surgen novedades. Esta versión 2 afina la descripción de ambos roles para reflejar con mayor exactitud sus funciones y el alcance de su intervención en el sistema. Con ello se logra una definición más clara de autoridad y control, alineada con el avance del proyecto.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Ficha tecniza jefe & subjefe versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
 luana: ficha tecnica entrevista version 2
 
@@ -70,7 +107,25 @@ luana: ficha tecnica entrevista version 2
 
 sofia: preguntas modulo usuarios version 1
 
-joselyn: preguntas modulo ventas version 1
+### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Este documento reúne la primera versión de las preguntas diseñadas para levantar información y requerimientos del módulo de ventas del sistema All Campo, con el fin de conocer cómo se gestionan las ventas hoy y qué necesita el negocio.
+
+***Índice del documento***
+
+- Objetivo y contexto del cuestionario de ventas
+
+- Preguntas sobre registro de ventas, cobros y facturación
+
+- Preguntas sobre atención al cliente, descuentos o devoluciones
+
+**2. Resumen del documento**
+
+Para que el módulo de ventas funcione bien en la operación diaria del supermercado, primero hay que entender cómo se atienden los clientes, cómo se registran los cobros y qué dificultades aparecen en el proceso. Este archivo plantea las preguntas iniciales que orientan esa conversación con quienes trabajan o supervisan el área. Su mayor aporte es dar una base clara y ordenada para recoger datos reales antes de definir pantallas o reglas del sistema.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de ventas versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
 juan pablo: preguntas modulo reportes version 1
 
@@ -100,7 +155,25 @@ Finalmente, explica que un sistema de información soluciona estos inconveniente
 
 juan pablo: modulo inventarios version 1
 
-joselyn:preguntas version2
+### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
+
+**1. ¿De qué trata el documento?**
+   
+Corresponde a la segunda versión del cuestionario de levantamiento de información del proyecto All Campo, incorporando ajustes y mejoras sobre la revisión anterior para afinar los datos que se van a consultar.
+
+***Índice del documento***
+
+- Cambios y ajustes frente a la versión anterior
+
+- Preguntas refinadas sobre información y registros del proceso
+
+- Aspectos complementarios o validaciones por aclarar
+
+**2. Resumen del documento**
+
+A medida que avanza el análisis del proyecto, las primeras preguntas suelen requerir mayor claridad o ajustes para no dejar cabos sueltos al recoger información. Esta versión 2 actualiza y mejora el cuestionario para que las respuestas obtenidas sean más precisas y útiles al momento de diseñar el sistema. Así se evita duplicar dudas y se mantiene alineado el levantamiento de información con las necesidades reales del negocio.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 sofia: preguntas version 3
 
@@ -113,14 +186,50 @@ luana: recoleccion de informacion-emp
 
 juan pablo: recoleccion de informacion_emp
 
-joselyn: recoleccion de informacion_jefe
+### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Este archivo consolida la información recolectada durante el levantamiento realizado con el rol de jefe o administrador, recogiendo su visión general del negocio, necesidades de control y expectativas frente al sistema All Campo.
+
+***Índice del documento***
+
+- Datos generales de la recolección y perfil consultado
+
+- Necesidades de control, supervisión y gestión administrativa
+
+- Prioridades, observaciones y acuerdos clave del proceso
+
+**2. Resumen del documento**
+
+Quien lidera la jefatura o administración necesita tener claridad sobre el movimiento diario del supermercado, controlar los procesos internos y contar con información confiable para tomar buenas decisiones. Este documento reúne los aportes obtenidos al consultar ese rol sobre cómo opera hoy el negocio y qué aspectos requieren mayor orden o seguimiento. Su principal valor está en dejar claras las prioridades de dirección y control, asegurando que el sistema responda a lo que realmente necesita quien administra el establecimiento.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
 sofia: recoleccion de informacion_subjefe
 
 
 ## 03_modelado_negocio_BPMN
 
-joselyn: bpmn version 1
+### [BPMN VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
+
+**1. ¿De qué trata el documento?**
+
+Este documento presenta la primera versión del diagrama de procesos de negocio (BPMN) del proyecto All Campo, diseñado para representar visualmente cómo fluyen las actividades, decisiones y tareas entre los distintos roles del supermercado.
+
+***Índice del documento***
+
+- Actores y carriles (pools/lanes) participantes en el proceso
+
+- Flujo principal de actividades desde el inicio hasta el cierre de cada operación
+
+- Compuertas de decisión, eventos y puntos de control del negocio
+
+**2. Resumen del documento**
+
+Antes de programar cualquier sistema, es fundamental entender paso a paso cómo trabaja el negocio en la vida real y quién es responsable de cada tarea. Este diagrama BPMN (versión 1) traduce los procesos diarios del supermercado en un mapa visual claro, mostrando el orden de las actividades, los momentos en que se toma una decisión y cómo se conectan las áreas. Su principal aporte es darle al equipo una visión compartida y ordenada de la operación, facilitando detectar cuellos de botella y definir exactamente qué procesos debe apoyar el software.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [BPMN versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
 
 sofia: bpmn version 2
 
@@ -131,7 +240,25 @@ luana: bpmn version 3
 
 luana: plantilla iso version 1
 
-joselyn: plantilla iso version 2
+### [DOCUMENTO IEEE ALL CAMPO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
+
+**1. ¿De qué trata el documento?**
+
+Este documento reúne la segunda versión de la plantilla ISO aplicada al proyecto All Campo, elaborada para estandarizar y evaluar la calidad, estructura y requisitos técnicos del software bajo criterios reconocidos internacionalmente.
+
+***Índice del documento***
+
+- Ajustes y mejoras realizadas respecto a la primera versión
+
+- Criterios y características de calidad evaluadas según la norma ISO
+
+- Matriz o guía de cumplimiento aplicada al sistema All Campo
+
+**2. Resumen del documento**
+
+Para asegurar que un sistema sea confiable, fácil de usar y mantenga un buen nivel técnico, no basta con que funcione; también debe cumplir con estándares claros de calidad. Esta plantilla ISO (versión 2) organiza y actualiza los criterios con los que se revisa la calidad del software, refinando los puntos de evaluación respecto a la entrega anterior. Su mayor aporte es brindar una guía ordenada y verificable que ayuda al equipo a garantizar que el sistema cumpla con buenas prácticas y expectativas de calidad antes de su entrega final.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
 juan pablo: platilla iso version 3
 
