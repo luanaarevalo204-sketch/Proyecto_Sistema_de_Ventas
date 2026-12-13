@@ -1,4 +1,4 @@
-# Caracterizacion del Proyecto
+## Caracterizacion del Proyecto
 
 Luana: presentación version 1
 
