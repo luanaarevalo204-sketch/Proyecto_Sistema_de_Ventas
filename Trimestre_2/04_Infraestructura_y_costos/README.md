@@ -1,4 +1,6 @@
-Catalogo_de_costos
+## Infraestructura y costo
+
+### Catalogo_de_costos
 
 Luana: excel cuadro de cotizaciones version 1
 
@@ -8,7 +10,7 @@ Sofia: cuadro de cotizaciones version 3
 
 Juan Pablo: cuadro de cotizaciones version 4
 
-Fichas_tecnicas
+### Fichas_tecnicas
 
 Joselyn: cuadro de cotizaciones Ficha técnica 1 version 1
 
