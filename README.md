@@ -1,6 +1,6 @@
 # TRIMESTRE 1
 
-01_Caracterizacion
+## 01_Caracterizacion
 
 ### [PROYECTO VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/e9ff999ffc66c27737339920d81fb8566dc63aa2/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V1.pdf)
 
