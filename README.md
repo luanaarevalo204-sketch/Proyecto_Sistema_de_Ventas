@@ -185,7 +185,7 @@ Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión d
 
 ### [FICHA TECNICA ENTREVISTA VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/863e575a7a87e019e92fd701c92c0efa982888c6/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V2.pdf)
 
-**¿De qué trata el documento?**
+**1.¿De qué trata el documento?**
 
 Es la ficha técnica de la entrevista realizada a José Gustavo Barragán (jefe del Supermercado All Campo, con 12 años de funcionamiento) para levantar información real sobre cómo opera el negocio y qué necesita el sistema de gestión propuesto. Documenta los procesos manuales, las fallas diarias en caja, precios, personal y envases, y los requerimientos funcionales que debe cumplir el software.
 
@@ -199,7 +199,7 @@ Es la ficha técnica de la entrevista realizada a José Gustavo Barragán (jefe 
   
 - 30 preguntas agrupadas en 5 secciones temáticas con las respuestas del entrevistado.
 
-**Resumen del documento**
+**2.Resumen del documento**
 
 La entrevista detalla el día a día del Supermercado All Campo, un negocio de venta minorista de consumo diario (alimentos básicos, bebidas, snacks/confitería y aseo personal) que opera de 7:30 a.m. a 7:30 p.m. con un jefe, un subjefe y alrededor de cinco empleados. Aunque lleva 12 años funcionando, gran parte de su operación depende de registros manuales en cuadernos, hojas sueltas, WhatsApp o la memoria del personal, sin herramientas digitales.   
 
