@@ -1,4 +1,4 @@
-# Casos de uso
+# Casos de Uso
 ## Casos_de_uso_extendido
 
 Juan Pablo: casos de uso extendido version 1
