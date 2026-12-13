@@ -47,4 +47,38 @@ Los cargos de jefatura y subjefatura cumplen un papel clave en la supervisión d
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Ficha tecniza jefe & subjefe versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
-luana: ficha tecnica entrevista version 2
+### [FICHA TECNICA ENTREVISTA VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/863e575a7a87e019e92fd701c92c0efa982888c6/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V2.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es la ficha técnica de la entrevista realizada a José Gustavo Barragán (jefe del Supermercado All Campo, con 12 años de funcionamiento) para levantar información real sobre cómo opera el negocio y qué necesita el sistema de gestión propuesto. Documenta los procesos manuales, las fallas diarias en caja, precios, personal y envases, y los requerimientos funcionales que debe cumplir el software.
+
+***Índice del documento:***
+
+- Identificación del local, productos minoristas, equipo de trabajo (jefe, subjefe y ~5 empleados) y horario (7:30 a.m. a 7:30 p.m.).
+  
+- Manejo de caja, cuadernos, Nequi/Daviplata, préstamos de envases, cuadres diarios (~1 hora y media) y reportes preferidos.
+  
+- 6 problemas críticos detectados y 8 funciones clave para el sistema.
+  
+- 30 preguntas agrupadas en 5 secciones temáticas con las respuestas del entrevistado.
+
+**2.Resumen del documento**
+
+La entrevista detalla el día a día del Supermercado All Campo, un negocio de venta minorista de consumo diario (alimentos básicos, bebidas, snacks/confitería y aseo personal) que opera de 7:30 a.m. a 7:30 p.m. con un jefe, un subjefe y alrededor de cinco empleados. Aunque lleva 12 años funcionando, gran parte de su operación depende de registros manuales en cuadernos, hojas sueltas, WhatsApp o la memoria del personal, sin herramientas digitales.   
+
+En el cobro y la caja se calculan totales mentalmente o con calculadora manual, se usan Nequi y Daviplata (con consolidación manual al cierre) y los arqueos diarios tardan cerca de una hora y media, mientras que comparar períodos anteriores exige revisar cuadernos hoja por hoja. Además, los precios memorizados causan cobros distintos entre empleados, las devoluciones o retiros/pagos a proveedores no siempre quedan registrados con precisión y no existe un control mensual ni cruzado de envases retornables ni de sus depósitos.   
+
+A partir de las seis problemáticas principales identificadas (caja compartida sin trazabilidad, precios inconsistentes, fallas financieras/descuadres, descontrol de envases, nómina/adelantos y turnos sin registro formal), el documento establece ocho requerimientos para el sistema:
+
+- Punto de venta con registro por operador y anulación documentada de ventas.   
+
+- Catálogo digital de productos (nombre, precio, categoría) y control de usuarios por roles (jefe, subjefe, empleado).   
+
+- Módulo de caja con apertura, cierre y cambio de turno, más integración de Nequi y Daviplata.   
+
+- Registro de depósitos y devolución de envases retornables por cliente.   
+
+- Panel financiero con reportes visuales (gráficos de barras o torta y texto corto) sobre ventas, utilidad neta, pagos a proveedores, nómina y comparación de períodos.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Ficha tecniza entrevista versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/863e575a7a87e019e92fd701c92c0efa982888c6/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V2.pdf)
