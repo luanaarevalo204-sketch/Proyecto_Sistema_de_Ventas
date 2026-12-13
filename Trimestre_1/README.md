@@ -99,9 +99,28 @@ juan pablo: preguntas modulo reportes version 1
 ### [PREGUNTAS ENFOCADAS A LA PROBLEMATICA VERSION 1]([https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx))
 
 
-**¿De qué trata el documento?**
+**1.¿De qué trata el documento?**
 
 Es una guía de investigación de proyecto del programa Tecnólogo en Análisis y Desarrollo de Software (SENA CEET, Ficha 3411004) elaborada por Luana Valentina Arevalo Rodriguez. Su propósito es diagnosticar cómo un negocio lleva actualmente sus ventas e inventarios, detectar fallas del registro manual y evaluar los beneficios de implementar un sistema de información con módulo de productos y control de inventario.
+
+***Índice del documento:***
+
+- Preguntas enfocadas en el control actual, errores manuales, pérdidas, métodos de pago y expectativas frente a un software.   
+
+- Definición, ventajas y funcionamiento del sistema de ventas e inventario y su módulo de productos.   
+
+- Fuente académica de respaldo del Instituto Tecnológico de Costa Rica.   
+
+**2.Resumen del documento**
+
+El documento plantea la fase inicial de análisis para desarrollar o implementar un sistema de información de ventas e inventario en una pequeña o mediana empresa. Parte de una problemática común: muchos negocios llevan sus cuentas y existencias en cuadernos u hojas sueltas, lo que suele causar desorganización, pérdida de datos, mercancía o dinero, errores en cálculos y dificultad para consultar registros antiguos.   
+
+Para identificar estas fallas en un caso real, el texto presenta 10 preguntas clave dirigidas al dueño o encargado del negocio. Estas preguntas indagan cómo registran hoy sus ventas, qué problemas tienen con el inventario manual, cómo manejan los pagos o créditos pendientes y qué tanto valoran contar con reportes automáticos o acceso desde el celular.   
+
+Finalmente, explica que un sistema de información soluciona estos inconvenientes al automatizar los registros. Destaca especialmente el módulo de productos, el cual guarda los datos de cada artículo (código, nombre, precio, categoría y cantidad) y actualiza las existencias automáticamente con cada venta o compra. Gracias a esto, la empresa puede generar facturas y estadísticas claras, saber qué productos se venden más o necesitan reabastecerse, ahorrar tiempo y tomar mejores decisiones para evitar pérdidas económicas.   
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas enfocadas a la problematica versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
+
 
 juan pablo: modulo inventarios version 1
 
