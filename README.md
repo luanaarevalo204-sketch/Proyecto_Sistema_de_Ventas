@@ -856,6 +856,15 @@ Juan Pablo: cuadro de cotizaciones ficha técnica general version 2
 
 Luana: proceso de creación del control de versiones
 
+#
+#
+# Trimestre 3
+## Normalización
+## Modelo Relacional
+## Diagrama de clases
+## Diagrama de Despliegue
+## Prototipo en html
+
 
 
 
