@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Campo | Ayuda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/ayuda.css">
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui-common.js"></script>
+<!-- Cualquier usuario con sesión (administrador o empleado) -->
+<script src="js/guard.js" data-role="admin,emp"></script>
+<script src="js/nav.js" defer></script>
+<link rel="stylesheet" href="css/flat.css">
+<script src="js/i18n.js" defer></script>
+</head>
+<body>
+<noscript>Esta aplicación necesita JavaScript habilitado para funcionar.</noscript>
+<div id="appView">
+  <div id="acNav" data-role="auto" data-active=""></div>
+  <main class="page narrow-page">
+    <div class="hello"><div>
+      <div class="row"><h1>Ayuda</h1></div>
+      <p class="date">Atajos de teclado, glosario, preguntas frecuentes y contacto de soporte.</p>
+    </div></div>
+
+    <nav class="ay-chips" aria-label="Contenido de la página">
+      <a href="#recorrido">Recorrido guiado</a>
+      <a href="#atajos">Atajos de teclado</a>
+      <a href="#glosario">Glosario</a>
+      <a href="#faq">Preguntas frecuentes</a>
+      <a href="#soporte">Contacto de soporte</a>
+    </nav>
+
+    <div class="page-stack">
+
+      <!-- ============ RECORRIDO GUIADO ============ -->
+      <section class="panel ay-sec" id="recorrido" aria-labelledby="t-tour">
+        <div class="p-head"><h3 id="t-tour">Recorrido guiado</h3></div>
+        <div class="ay-tour">
+          <p>Un repaso de 5 pasos por el menú, las ventas, el buscador y tu cuenta. Se muestra solo la primera vez que entras; aquí puedes verlo de nuevo cuando quieras.</p>
+          <button type="button" class="btn-sm primary" id="btnTour">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+            Repetir recorrido
+          </button>
+        </div>
+      </section>
+
+      <!-- ============ ATAJOS DE TECLADO ============ -->
+      <section class="panel ay-sec" id="atajos" aria-labelledby="t-atajos">
+        <div class="p-head"><div><h3 id="t-atajos">Atajos de teclado</h3><p>Son los mismos que muestra el buscador. No se activan mientras escribes en un campo (salvo Ctrl + Enter).</p></div></div>
+        <table class="ay-table">
+          <caption class="ay-vh">Atajos de teclado disponibles</caption>
+          <thead><tr><th scope="col">Atajo</th><th scope="col">Qué hace</th><th scope="col">Ir a</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">/</kbd></td>
+              <td>Abre el buscador global desde cualquier página.</td>
+              <td class="go"><button type="button" class="ay-link" data-open-search>Probar el buscador →</button></td>
+            </tr>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">↑</kbd><kbd class="ay-kbd">↓</kbd></td>
+              <td>Te mueves entre los resultados del buscador.</td>
+              <td class="go"><button type="button" class="ay-link" data-open-search>Abrir el buscador →</button></td>
+            </tr>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">Enter</kbd></td>
+              <td>Abre el resultado seleccionado en el buscador.</td>
+              <td class="go"><button type="button" class="ay-link" data-open-search>Abrir el buscador →</button></td>
+            </tr>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">Esc</kbd></td>
+              <td>Cierra el buscador y los menús desplegables.</td>
+              <td class="go">—</td>
+            </tr>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">Alt</kbd><span class="ay-plus">+</span><kbd class="ay-kbd">N</kbd></td>
+              <td>Abre <a class="ay-link" href="#g-nueva-venta">Nueva Venta</a>.<small>En Mac, Alt es la tecla Option.</small></td>
+              <td class="go"><a class="ay-link" href="ventas-admin.html#venta" data-ventas="#venta">Ir a Nueva Venta →</a></td>
+            </tr>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">Alt</kbd><span class="ay-plus">+</span><kbd class="ay-kbd">H</kbd></td>
+              <td>Te lleva a Inicio.</td>
+              <td class="go"><a class="ay-link" href="admin.html" data-home>Ir a Inicio →</a></td>
+            </tr>
+            <tr>
+              <td class="k"><kbd class="ay-kbd">Ctrl</kbd><span class="ay-plus">+</span><kbd class="ay-kbd">Enter</kbd></td>
+              <td>Solo en Ventas: abre el pago y, con el pago abierto, lo confirma. <small>En Mac, ⌘ + Enter.</small></td>
+              <td class="go"><a class="ay-link" href="ventas-admin.html#venta" data-ventas="#venta">Ir a Nueva Venta →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ============ GLOSARIO ============ -->
+      <section class="panel ay-sec" id="glosario" aria-labelledby="t-glosario">
+        <div class="p-head"><div><h3 id="t-glosario">Glosario</h3><p>Los términos del sistema, en orden alfabético. Cada uno enlaza con su pantalla.</p></div></div>
+        <dl class="ay-gloss">
+
+          <div><dt id="g-anulacion">Anulación de venta</dt>
+            <dd>Cancela una venta ya completada. Es irreversible, pide la contraseña de administrador y devuelve las cantidades a las existencias.
+              <a class="ay-link" href="ventas-admin.html#anulacion" data-ventas="#anulacion">Ir a Anulación →</a></dd></div>
+
+          <div><dt id="g-apertura">Apertura de caja</dt>
+            <dd>Registro del fondo inicial: el efectivo con el que empiezas el turno. Es el primer paso antes de vender.
+              <a class="ay-link" href="ventas-admin.html#apertura" data-ventas="#apertura">Ir a Apertura de Caja →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-arqueo">Arqueo</dt>
+            <dd>Comparación entre el efectivo contado y el monto esperado: base inicial + ventas en efectivo − anulaciones en efectivo.
+              <a class="ay-link" href="ventas-admin.html#cierre">Ir a Cierre de Caja →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-auditoria">Auditoría (registro de)</dt>
+            <dd>Registro de las acciones hechas en el sistema, con búsqueda y filtros.
+              <a class="ay-link" href="reportes.html#auditoria">Ir a Registro de Auditoría →</a></dd></div>
+
+          <div><dt id="g-cambio">Cambio de producto</dt>
+            <dd>Cambio o devolución sobre una venta ya hecha: buscas la venta original por su número (por ejemplo VTA-2026-0001), eliges el producto y su reemplazo, e indicas el motivo.
+              <a class="ay-link" href="ventas-admin.html#cambios" data-ventas="#cambios">Ir a Cambios de Producto →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-cierre">Cierre de caja</dt>
+            <dd>Resumen del turno al terminar: ingresos por método de pago (efectivo, tarjeta y transferencias) y el arqueo.
+              <a class="ay-link" href="ventas-admin.html#cierre">Ir a Cierre de Caja →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-envases">Envases retornables</dt>
+            <dd>Control de las botellas que se entregan y se devuelven, con el historial de entregas y devoluciones.
+              <a class="ay-link" href="productos.html#envases">Ir a Envases Retornables →</a></dd></div>
+
+          <div><dt id="g-historial">Historial de ventas</dt>
+            <dd>Registro de todas las transacciones. Puedes buscar por número de venta, cajero o método de pago, y exportarlo a CSV.
+              <a class="ay-link" href="ventas-admin.html#historial" data-ventas="#historial">Ir a Historial de Ventas →</a></dd></div>
+
+          <div><dt id="g-inventario">Inventario (existencias)</dt>
+            <dd>Unidades disponibles de cada producto. Se actualiza solo con las ventas, los cambios y las anulaciones.
+              <a class="ay-link" href="productos.html#inventario">Ir a Inventario →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-margen-bruto">Margen bruto</dt>
+            <dd>Lo que queda de los ingresos después de restar el costo de compras. Se muestra en porcentaje y en pesos.
+              <a class="ay-link" href="reportes.html#financiero">Ir a Reportes financieros →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-margen-categoria">Margen por categoría</dt>
+            <dd>Porcentaje de utilidad que se aplica automáticamente al calcular el precio de venta de cada categoría.
+              <a class="ay-link" href="productos.html#margenes">Ir a Márgenes por Categoría →</a></dd></div>
+
+          <div><dt id="g-nueva-venta">Nueva venta</dt>
+            <dd>Pantalla de cobro: escaneas o buscas los productos, agregas al cliente (opcional) y continúas al pago. Atajo: <a class="ay-link" href="#atajos">Alt + N</a>.
+              <a class="ay-link" href="ventas-admin.html#venta" data-ventas="#venta">Ir a Nueva Venta →</a></dd></div>
+
+          <div><dt id="g-promociones">Promociones</dt>
+            <dd>Descuentos sobre productos, con vigencia. Una promoción puede estar activa (se aplica en el cobro) o inactiva (pausada).
+              <a class="ay-link" href="ventas-admin.html#promociones" data-ventas="#promociones">Ir a Promociones →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-proveedores">Proveedores</dt>
+            <dd>Directorio de quienes surten la mercancía, con sus datos de contacto.
+              <a class="ay-link" href="productos.html#proveedores">Ir a Gestión de Proveedores →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-retiros">Retiros administrativos</dt>
+            <dd>Salidas internas de mercancía sin venta comercial.
+              <a class="ay-link" href="productos.html#retiros">Ir a Retiros Administrativos →</a></dd></div>
+
+          <div data-only="admin"><dt id="g-ticket">Ticket promedio</dt>
+            <dd>Valor promedio de cada venta completada.
+              <a class="ay-link" href="reportes.html#ventas">Ir a Reportes de Ventas →</a></dd></div>
+
+          <div><dt id="g-turno">Turno</dt>
+            <dd>Periodo de trabajo en caja. Empieza con la apertura de caja y termina con el cierre.
+              <a class="ay-link" href="ventas-admin.html#apertura" data-ventas="#apertura">Ir a Apertura de Caja →</a></dd></div>
+
+          <div><dt id="g-espera">Venta en espera</dt>
+            <dd>Guarda el carrito actual para atender a otro cliente y retomarlo después.
+              <a class="ay-link" href="ventas-admin.html#venta" data-ventas="#venta">Ir a Nueva Venta →</a></dd></div>
+
+        </dl>
+      </section>
+
+      <!-- ============ PREGUNTAS FRECUENTES ============ -->
+      <section class="panel ay-sec" id="faq" aria-labelledby="t-faq">
+        <div class="p-head"><h3 id="t-faq">Preguntas frecuentes</h3></div>
+        <div class="ay-faq">
+
+          <details>
+            <summary>¿Cómo registro una venta?</summary>
+            <div class="ay-ans">
+              <ol>
+                <li>Registra la <a class="ay-link" href="ventas-admin.html#apertura" data-ventas="#apertura">Apertura de Caja</a> con el fondo inicial.</li>
+                <li>Ve a <a class="ay-link" href="ventas-admin.html#venta" data-ventas="#venta">Nueva Venta</a> (atajo Alt + N).</li>
+                <li>Escanea el código de barras o busca el producto por nombre, categoría o código.</li>
+                <li>Pulsa «Continuar al Pago» y confirma el pago (Ctrl + Enter).</li>
+              </ol>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Puedo atender a otro cliente sin perder la venta actual?</summary>
+            <div class="ay-ans"><p>Sí. En Nueva Venta usa «Poner venta en espera»: el carrito se guarda. Para retomarlo, abre «En espera» y selecciónalo. Si ya tienes productos en el carrito, esa venta pasa a espera automáticamente.</p></div>
+          </details>
+
+          <details>
+            <summary>Me equivoqué en una venta, ¿qué hago?</summary>
+            <div class="ay-ans">
+              <p>Hay dos caminos, según el caso:</p>
+              <p><b>Cambio de producto:</b> para cambiar o devolver algo de una venta. Se busca por el número de venta y se registra el motivo. <a class="ay-link" href="ventas-admin.html#cambios" data-ventas="#cambios">Ir a Cambios →</a></p>
+              <p><b>Anulación de venta:</b> cancela la venta completa. Es irreversible y pide la contraseña de administrador. <a class="ay-link" href="ventas-admin.html#anulacion" data-ventas="#anulacion">Ir a Anulación →</a></p>
+            </div>
+          </details>
+
+          <details data-only="admin">
+            <summary>¿Cómo cuadro la caja al final del turno?</summary>
+            <div class="ay-ans"><p>En <a class="ay-link" href="ventas-admin.html#cierre">Cierre de Caja</a> revisa los ingresos por método de pago, escribe el efectivo contado y compáralo con el monto esperado (base inicial + ventas en efectivo − anulaciones en efectivo). La diferencia aparece en «Diferencia / Arqueo».</p></div>
+          </details>
+
+          <details>
+            <summary>¿Puedo exportar el historial de ventas?</summary>
+            <div class="ay-ans"><p>Sí. En <a class="ay-link" href="ventas-admin.html#historial" data-ventas="#historial">Historial de Ventas</a> filtra lo que necesites y pulsa «Exportar CSV». El archivo se abre directamente en Excel.</p></div>
+          </details>
+
+          <details>
+            <summary>¿Cómo cambio el tamaño de la letra o activo el alto contraste?</summary>
+            <div class="ay-ans"><p>En <a class="ay-link" href="ajustes.html">Ajustes</a>, dentro del menú de tu usuario. Puedes elegir letra Normal, Grande o Muy grande y activar el alto contraste. Se guardan en este navegador.</p></div>
+          </details>
+
+          <details>
+            <summary>Olvidé mi contraseña, ¿qué hago?</summary>
+            <div class="ay-ans"><p>En la pantalla de inicio de sesión toca «¿Olvidaste tu contraseña?», escribe tu nombre de usuario y envía la solicitud. El Administrador te asignará una nueva clave; por seguridad, nunca se muestra en pantalla.</p></div>
+          </details>
+
+          <details>
+            <summary>¿Por qué algunos módulos no aparecen en el menú de todos?</summary>
+            <div class="ay-ans"><p>Cada rol ve solo lo que necesita. Usuarios y Reportes son del Administrador; el Empleado ve Inicio, Ventas y Productos, y en Productos solo puede consultar (catálogo e inventario).</p></div>
+          </details>
+
+        </div>
+      </section>
+
+      <!-- ============ CONTACTO DE SOPORTE ============ -->
+      <section class="panel ay-sec" id="soporte" aria-labelledby="t-soporte">
+        <div class="p-head"><h3 id="t-soporte">Contacto de soporte</h3></div>
+        <p class="ay-lead" data-only="emp">Para dudas del día a día (contraseña, permisos de acceso), consulta primero con el Administrador de tu tienda. Si no se resuelve, escribe a soporte.</p>
+        <dl class="ay-contact" id="contactList"></dl>
+        <div class="form-actions"><a class="btn-sm primary" id="btnMail" href="#soporte" style="text-decoration:none">Escribir a soporte</a></div>
+        <div class="ay-tips">
+          <b>Para ayudarte más rápido, incluye:</b>
+          <ul>
+            <li>Tu nombre de usuario.</li>
+            <li>La pantalla donde ocurrió el problema.</li>
+            <li>Qué estabas haciendo y qué mensaje apareció.</li>
+            <li>Una captura de pantalla, si puedes.</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {   // nav.js (defer) ya definió ACNavInfo
+  /* =====================================================================
+     DATOS DE CONTACTO DE SOPORTE — edítalos aquí. Lo que dejes vacío no se muestra.
+     (Valores de demostración: reemplázalos por los reales del negocio.)
+     ===================================================================== */
+  var SOPORTE = {
+    correo:   'soporte@allcampo.co',
+    telefono: '',      // ej. '+57 300 000 0000'
+    horario:  ''       // ej. 'Lunes a sábado, 7:00 a. m. – 7:00 p. m.'
+  };
+
+  var isAdmin = (document.documentElement.getAttribute('data-ac-role') || 'admin') === 'admin';
+
+  /* Contenido según el rol: el Empleado no ve lo que es solo del Administrador */
+  if (!isAdmin) document.querySelectorAll('[data-only="admin"]').forEach(function (n) { n.remove(); });
+  else document.querySelectorAll('[data-only="emp"]').forEach(function (n) { n.remove(); });
+
+  /* Enlaces que dependen del rol (la pantalla de ventas e Inicio son distintas) */
+  var V = isAdmin ? 'ventas-admin.html' : 'ventas-empleado.html';
+  var H = isAdmin ? 'admin.html' : 'empleado.html';
+  document.querySelectorAll('[data-ventas]').forEach(function (a) { a.setAttribute('href', V + a.getAttribute('data-ventas')); });
+  document.querySelectorAll('[data-home]').forEach(function (a) { a.setAttribute('href', H); });
+
+  /* «Probar el buscador» = pulsar la lupa de la barra */
+  document.querySelectorAll('[data-open-search]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var s = document.querySelector('[data-acn-search]'); if (s) s.click();
+    });
+  });
+
+  /* Repetir recorrido */
+  document.getElementById('btnTour').addEventListener('click', function () {
+    if (window.ACTour) window.ACTour.start();
+    else document.addEventListener('actour-ready', function () { window.ACTour.start(); }, { once: true });
+  });
+
+  /* Contacto de soporte */
+  var list = document.getElementById('contactList');
+  function row(label, node) {
+    var d = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+    dt.textContent = label; dd.appendChild(node); d.appendChild(dt); d.appendChild(dd); list.appendChild(d);
+  }
+  function text(t) { return document.createTextNode(t); }
+  if (SOPORTE.correo) {
+    var a = document.createElement('a'); a.href = 'mailto:' + SOPORTE.correo; a.textContent = SOPORTE.correo; row('Correo', a);
+  }
+  if (SOPORTE.telefono) row('Teléfono / WhatsApp', text(SOPORTE.telefono));
+  if (SOPORTE.horario) row('Horario de atención', text(SOPORTE.horario));
+
+  var mail = document.getElementById('btnMail');
+  if (SOPORTE.correo) {
+    var u = ''; try { u = (window.ACNavInfo && ACNavInfo.uname) || sessionStorage.getItem('allcampo_user') || ''; } catch (e) {}
+    var subject = 'Soporte All Campo' + (u ? ' — ' + u : '');
+    var body = 'Usuario: ' + u + '\nPantalla: \nQué pasó: \n';
+    mail.href = 'mailto:' + SOPORTE.correo + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  } else {
+    mail.hidden = true;
+  }
+});
+</script>
+</body>
+</html>

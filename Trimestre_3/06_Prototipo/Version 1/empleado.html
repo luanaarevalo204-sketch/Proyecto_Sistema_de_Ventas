@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Panel de inicio del empleado de All Campo.">
+<title>All Campo | Inicio · Empleado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/login.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<script src="js/config.js" defer></script>
+<script src="js/store.js" defer></script>
+<script src="js/ui-common.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="js/icons.js" defer></script>
+<script src="js/utils.js" defer></script>
+<script src="js/dashboard.js" defer></script>
+<link rel="stylesheet" href="css/flat.css">
+<script src="js/i18n.js" defer></script>
+</head>
+<body data-role="emp">
+<noscript>Esta aplicación necesita JavaScript habilitado para funcionar.</noscript>
+
+<div id="appView">
+  <div id="acNav" data-role="emp" data-active="inicio"></div>
+
+  <main class="page">
+    <div class="hello">
+      <div>
+        <div class="row"><h1 id="greet"></h1>
+          <span class="badge emp"><svg class="i" data-icon="user" viewBox="0 0 24 24"></svg>Empleado — Vista de turno personal</span></div>
+        <p class="date" id="today"></p>
+        <div class="home-refresh" id="homeRefresh"></div>
+      </div>
+      <div class="hello-actions"><button type="button" class="btn-sm primary" data-href="ventas-empleado.html#venta"><svg class="i" data-icon="plus" viewBox="0 0 24 24"></svg>Nueva Venta</button></div>
+    </div>
+
+    <div class="notice"><svg class="i" data-icon="lock" viewBox="0 0 24 24"></svg><div><b>Vista de empleado — Datos de tu turno</b>Las métricas financieras globales del negocio (ingresos netos, márgenes, utilidades) son visibles únicamente para Administradores.</div></div>
+
+
+    <!-- ACCESOS RÁPIDOS: las 3 tareas más frecuentes (las dibuja js/dashboard.js según el rol) -->
+    <section class="qa" id="quickAccess" aria-labelledby="qaTitle">
+      <div class="qa-head"><h2 id="qaTitle">Accesos Rápidos</h2><p>Las tareas que más usas, a un clic</p></div>
+      <div class="qa-grid" id="qaGrid"></div>
+    </section>
+
+    <div class="kpis" id="kpis">
+      <div class="kpi k-green"><svg class="i" data-icon="check" viewBox="0 0 24 24"></svg><div class="lbl">Mis ventas (turno)</div><div class="val" id="kpiMis">0</div><div class="sub">ventas completadas por ti</div></div>
+      <div class="kpi k-blue"><svg class="i" data-icon="bag" viewBox="0 0 24 24"></svg><div class="lbl">Total cobrado</div><div class="val" id="kpiCobrado">$ 0</div><div class="sub">monto total de tus ventas</div></div>
+      <div class="kpi k-pink"><svg class="i" data-icon="alert" viewBox="0 0 24 24"></svg><div class="lbl">Alertas de inventario</div><div class="val">2</div><div class="sub">1 sin existencias</div></div>
+      <div class="kpi k-indigo locked">
+        <div class="blur"><div class="lbl">Margen estimado</div><div class="val">0%</div><div class="sub">Costos: $ 0</div></div>
+        <div class="over"><svg class="i" data-icon="lock" viewBox="0 0 24 24"></svg>Solo Administrador</div>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="col">
+        <section class="panel">
+          <div class="p-head"><div><h3>Tendencia de Ventas</h3><p>Semana de referencia</p></div><span class="pill-ok">Esta semana</span></div>
+          <div class="bars" id="bars"></div>
+        </section>
+        <section class="panel">
+          <div class="p-head"><div><h3>Resumen financiero</h3></div></div>
+          <div class="restricted">
+            <div class="fake"><div class="r"></div><div class="r"></div><div class="r"></div></div>
+            <div class="over"><svg class="i" data-icon="lock" viewBox="0 0 24 24"></svg><b>Acceso restringido</b><span>Los datos financieros del negocio son visibles solo para Administradores.</span></div>
+          </div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="panel">
+          <div class="p-head"><h3>Acciones Rápidas</h3></div>
+          <div class="quick">
+            <button type="button" class="q-item" data-href="ventas-empleado.html#venta"><span class="q-ic g"><svg class="i" data-icon="cart" viewBox="0 0 24 24"></svg></span><span><b>Nueva Venta en POS</b><small>Registrar transacción</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="productos.html#gestion"><span class="q-ic b"><svg class="i" data-icon="box" viewBox="0 0 24 24"></svg></span><span><b>Gestión de Productos</b><small>Consultar catálogo (solo lectura)</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="ventas-empleado.html#historial"><span class="q-ic o"><svg class="i" data-icon="receipt" viewBox="0 0 24 24"></svg></span><span><b>Historial de Ventas</b><small>Consultar ventas</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="ventas-empleado.html#cambios"><span class="q-ic p"><svg class="i" data-icon="refresh" viewBox="0 0 24 24"></svg></span><span><b>Cambios de Producto</b><small>Gestionar devoluciones</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+</body>
+</html>
