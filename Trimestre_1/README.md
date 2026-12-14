@@ -342,7 +342,7 @@ Para que el módulo de ventas funcione bien en la operación diaria del supermer
 
 
 
-### [Preguntas modulo de reportes version 1] (https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
+### [PREGUNTAS MODULO DE REPORTES VERSION 1] (https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
 
 **1.¿De qué trata el documento?**
 
@@ -390,7 +390,7 @@ Finalmente, explica que un sistema de información soluciona estos inconveniente
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas enfocadas a la problematica versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
 
-### [Preguntas modulo de inventarios version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
+### [PREGUNTAS MÓDULO DE INVENTARIO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
 
 **1.¿De qué trata el documento?**
 
@@ -434,7 +434,7 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
 
-### [**Preguntas version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
+### [PREGUNTAS FORMULARIOS VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
 
 **¿De qué trata el documento?**
 Este documento es el banco completo de cuestionarios (formularios de encuesta y entrevista) diseñados para recolectar información en el supermercado All-Campo. Su propósito principal es diagnosticar a fondo todas las fallas operativas del negocio desde dos puntos de vista distintos: la administración (jefe y subjefe) y el personal operativo (empleados).   
@@ -482,7 +482,7 @@ A la hora de cuadrar, Diana deja el dinero al terminar su jornada y señala que 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [recoleccion de informacion-emp](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f1dda88e29d7b2af9da5e179e8e10ee2075e3703/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
-### [Recoleccion de informacion_emp] ( https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
+### [RECOLECCIÓN DE INFORMACIÓN - EMP] ( https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
 **1.¿De qué trata el documento?**
 
@@ -526,7 +526,7 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
  
-### [**Recoleccion de informacion_subjefe**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+### [RECOLECCIÓN DE INFORMACIÓN SUBJEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
 
 **¿De qué trata el documento?**
 Este documento es el cuestionario de recolección de información diligenciado por John Guerrero Torres, subjefe del Supermercado All Campo. Su propósito principal es conocer desde el punto de vista administrativo cómo funciona el negocio en su día a día e identificar sus fallas operativas para diseñar un sistema digital que proteja el dinero y facilite el trabajo del equipo.  
@@ -669,7 +669,7 @@ Para asegurar que un sistema sea confiable, fácil de usar y mantenga un buen ni
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
 
-### [Plantilla iso version 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx)
+### [DOCUMENTO IEEE VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx)
 
 **1.¿De qué trata el documento?**
 
