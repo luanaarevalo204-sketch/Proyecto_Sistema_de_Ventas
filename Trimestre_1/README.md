@@ -35,15 +35,62 @@ Finalmente, el documento define un alcance básico estructurado en cinco módulo
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [Proyecto versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/e9ff999ffc66c27737339920d81fb8566dc63aa2/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V1.pdf)
 
-sofia: proyecto version 2
+
+ ### [**proyecto version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V2.pdf)
+
+**¿De qué trata el documento?**
+Este documento es una presentación que funciona como la base formal para el diseño y desarrollo de un proyecto tecnológico o de software. Su propósito es definir el rumbo del sistema, detallando tanto el problema que busca resolver como las metas a alcanzar y las características exactas que deberá tener la solución, incorporando además mejoras y ajustes respecto a una versión anterior.
+
+**Índice del documento**
+- Problemática: Descripción de la situación o necesidad que origina el proyecto.
+- Objetivo general (con correcciones): Meta principal y global del sistema, ajustada para mayor claridad.
+- Objetivos específicos: Pasos detallados y concretos que permiten cumplir la meta principal.
+- Requisitos funcionales y no funcionales: Listado organizado de las tareas que hará el sistema y sus condiciones de calidad o rendimiento.
+
+**Resumen del documento**
+
+El tema central de esta presentación es la planificación estructurada de un sistema informático para dar respuesta a una problemática operativa identificada previamente. Para asegurar que el proyecto sea sólido y viable, el documento establece una hoja de ruta clara sobre qué se va a construir y bajo qué estándares.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%
 
 juan pablo: proyecto version 3
 
-sofia: proyecto version 4
+#### [**Proyecto version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V4.pdf)
+
+**¿De qué trata el documento?**
+Este documento es la presentación formal de un proyecto de desarrollo de software diseñado para el supermercado All-Campo, ubicado en la localidad de Rafael Uribe. Su propósito principal es plantear la creación de un Sistema de Ventas digital que permita reemplazar los cuadernos y hojas físicas actuales por una herramienta organizada y segura para manejar todo el movimiento comercial del negocio.
+
+**Índice del documento**
+- Contexto y justificación: Portada, problemática del supermercado, pregunta central y justificación del proyecto.
+- Objetivos y alcance: Objetivo general, objetivos específicos, división por módulos y límites del sistema (qué incluye y qué no).
+- Procesos y requisitos: Diagrama del flujo de trabajo actual (mapa de procesos), listado de 23 funciones del sistema y 10 criterios de calidad.
+- Anexos y cierre: Referencias a una plantilla de calidad (ISO), tabla de interesados (stakeholders) y diapositiva de cierre.
+
+**Resumen del documento**
+
+El documento aborda el desorden, los errores y la pérdida de datos que sufre el supermercado All-Campo al registrar sus ventas y cuentas a mano en cuadernos.   Como solución, presenta el plan completo para construir un sistema digital organizado en seis módulos (ventas, reportes, productos, existencias, pagos y usuarios), definiendo sus límites, el flujo diario de la tienda y los requisitos exactos que debe cumplir. En conclusión, busca agilizar la atención en caja, evitar pérdidas de dinero y mantener la información organizada para tomar mejores decisiones de compra. 
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V4.pdf>
 
 juan pablo: proyecto version 5
 
-sofia: proyecto version 6
+## [**Proyecto version 6**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V6.pdf)
+
+**¿De qué trata el documento?**
+Este documento es la versión actualizada (V6) de la presentación del proyecto de software para el supermercado All-Campo (ubicado en Rafael Uribe). Su propósito es plantear la creación de un Sistema de Ventas digital que reemplace los registros manuales en cuadernos, respaldando ahora la propuesta con un análisis real de datos recolectados mediante encuestas y una entrevista al personal.
+
+**Índice del documento**
+-Contexto y objetivos: Portada, problemática, pregunta, justificación, objetivo general y objetivos específicos.
+- Estructura y procesos: División en cuatro módulos principales, alcance del proyecto y mapa visual del flujo de trabajo actual (BPMN).
+- Diagnóstico y análisis de datos: Resultados de encuestas y entrevista, clasificando 24 problemas operativos por urgencia y áreas del negocio, junto con sus conclusiones.
+- Especificaciones técnicas y cierre: Listado de funciones del sistema (requisitos funcionales), estándares de calidad explicados (requisitos no funcionales), referencia a plantilla ISO y cierre.
+
+**Resumen del documento**
+
+El documento expone la crisis operativa que vive el supermercado All-Campo por manejar sus ventas, precios y cuentas a mano o de memoria, respaldándolo con un estudio interno que identificó 24 problemas (más de la mitad urgentes), principalmente en el área de caja y cobros. **Para resolver esto, presenta el diseño de un sistema digital dividido en cuatro módulos (usuarios, productos, reportes y ventas), detallando sus límites, las funciones exactas que realizará y las características de calidad que tendrá. En conclusión, busca eliminar el desorden del papel, evitar pérdidas de dinero, controlar los envases y brindar información confiable para tomar mejores decisiones en el negocio.**  
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V6.pdf>
+
 
 juan pablo: proyecto version 7
 #
@@ -73,9 +120,42 @@ Cuando varios empleados participan en la operación diaria, es fundamental tener
 
 juan pablo: ficha tecnica jefe y subjefe version 1
 
-sofia: ficha tecnica entrevista version 1
+ ### [**Ficha tecnica entrevista version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
 
-sofia: ficha tecnica empleado y empleado version 2
+**¿De qué trata el documento?**
+Este documento es una Ficha Técnica de Diagnóstico Empresarial realizada a partir de una entrevista con José Gustavo Barragán, jefe del Supermercado All Campo (un negocio con 12 años de trayectoria). Su propósito principal es documentar a fondo cómo opera actualmente el establecimiento en todas sus áreas y detectar sus fallas para definir qué necesita exactamente el nuevo sistema digital.
+
+**Índice del documento**
+- Perfil del negocio (Secciones 1 a 3): Datos generales del supermercado, productos que vende y organización de su equipo de trabajo.
+- Operación diaria (Secciones 4 a 8): Descripción detallada de cómo manejan actualmente la caja, los cuadernos de registro, el inventario, los envases retornables y las cuentas financieras.
+- Diagnóstico y solución (Secciones 9 y 10): Resumen de los 8 problemas principales detectados y los requerimientos que deberá cumplir el sistema propuesto.
+- Cuestionario de entrevista (Sección 11): Registro completo de las preguntas y respuestas divididas en 6 áreas operativas.
+
+**Resumen del documento**
+
+El documento recoge los resultados de una entrevista exhaustiva que demuestra que el Supermercado All Campo funciona de manera totalmente manual (usando cuadernos, hojas sueltas y memoria), lo que genera descuadres diarios en caja, cobros distintos por memorizar precios, inventario controlado "a ojo" y cierres de cuentas que toman hasta hora y media. **A partir de este diagnóstico, establece una lista de requerimientos clave para el sistema digital (como catálogo con precios unificados, control de inventario, registro por empleado y integración de pagos con Nequi y Daviplata). En conclusión, sirve como la evidencia base para justificar la construcción del software, buscando ahorrar tiempo operativo, evitar pérdidas de dinero y darle al dueño visibilidad real sobre sus ganancias.**
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf>
+
+ ### [**Ficha tecnica empleado y empleado version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
+**¿De qué trata el documento?**
+Este documento es una Ficha Técnica de Encuesta para Empleados que compara las respuestas de dos trabajadores del Supermercado All Campo (Camilo Salazar y Diana Reyes). Su propósito es conocer desde la perspectiva del personal de caja cuáles son las mayores dificultades, errores y riesgos que enfrentan en su trabajo diario al operar sin un sistema digital.
+
+**Índice del documento**
+- Identificación: Datos básicos y antigüedad de los dos empleados encuestados.
+- Operación de cobros e inventario (Secciones 1 a 3): Manejo de caja en horas pico, aprendizaje de precios de memoria y búsqueda de mercancía en bodega.
+- Control de dinero y envases (Secciones 4 a 6): Descuadres al compartir caja, gestión de fianzas de cerveza, comprobantes digitales falsos y registro de adelantos.
+- Turnos y convivencia (Sección 7): Comunicación de horarios, roces entre compañeros por falta de dinero y necesidades de mejora.
+
+**Resumen del documento**
+
+El documento refleja el estrés y la desorganización que sufren los empleados al cobrar de memoria o con calculadora, ya que comparten la misma caja sin registros individuales y deben lidiar con precios inconsistentes, comprobantes falsos de Nequi o Daviplata, y adelantos de sueldo que no quedan anotados. **Ante el temor de que falte dinero en la reserva y se generen roces o injusticias por no poder probar quién cobró bien, ambos trabajadores coinciden en pedir mayor organización y un registro digital automático al cierre de su turno. En conclusión, esta encuesta demuestra desde el punto de vista operativo por qué el personal necesita urgentemente una herramienta que respalde su trabajo diario.**
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf>
+
+
+
 
 ### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
@@ -137,7 +217,24 @@ A partir de las seis problemáticas principales identificadas (caja compartida s
 
 ### Diseño del Instrumento
 
-sofia: preguntas modulo usuarios version 1
+### [**Preguntas modulo usuarios version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx) 
+
+**¿De qué trata el documento?**
+Este documento es un cuestionario diseñado para entrevistar o encuestar al personal de un supermercado sobre cómo llevan actualmente el control y registro de sus empleados o usuarios. Su propósito principal es diagnosticar las fallas del manejo de información en papel para justificar la transición hacia una herramienta digital.
+
+**Índice del documento**
+- Encabezado: Título del cuestionario enfocado en el módulo de usuarios.
+- Cuerpo de preguntas (10 ítems): Preguntas divididas entre la evaluación del método actual en papel, los problemas operativos que este genera y la disposición al cambio tecnológico.
+
+**Resumen del documento**
+El problema central que aborda este cuestionario es la dependencia de métodos manuales (como hojas sueltas y cuadernos) para guardar los datos de los empleados y usuarios dentro de un supermercado, lo cual suele generar desorden e ineficiencia en el trabajo diario. Para entender la magnitud de este problema, las preguntas evalúan **tres aspectos clave** de la operación actual:
+- Tiempos y legibilidad: Indaga qué tan lento es buscar un dato en archivos físicos y si la escritura a mano dificulta leer la información.
+- Pérdida y errores: Consulta si se han extraviado hojas importantes, si esto obliga a repetir registros desde cero y qué consecuencias trae para el funcionamiento del negocio.
+- Apertura al cambio: Finaliza midiendo qué tan dispuesto está el personal a dejar el papel para empezar a usar un sistema digital.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx>
+
+.
 
 ### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
@@ -209,7 +306,22 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
-sofia: preguntas version 3
+
+### [**Preguntas version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
+
+**¿De qué trata el documento?**
+Este documento es el banco completo de cuestionarios (formularios de encuesta y entrevista) diseñados para recolectar información en el supermercado All-Campo. Su propósito principal es diagnosticar a fondo todas las fallas operativas del negocio desde dos puntos de vista distintos: la administración (jefe y subjefe) y el personal operativo (empleados).   
+
+**Índice del documento**
+- Formulario para Jefe y Subjefe (6 bloques): Preguntas sobre datos del negocio, operación en caja, catálogo de productos, finanzas, control de envases, flujo de dinero y manejo de personal.
+- Formulario para Empleados (6 bloques): 35 preguntas sobre su día a día cobrando, aprendizaje de precios, cuadres de caja, envases de cerveza, pagos digitales y turnos.
+
+**Resumen del documento**
+
+El documento busca levantar evidencia real sobre los problemas que genera administrar el supermercado de forma manual y de memoria. A través de preguntas detalladas, evalúa el desorden en los cobros cuando todos usan la misma caja, los descuadres por salidas de dinero sin anotar, el desconocimiento del inventario y las confusiones con las fianzas de envases y pagos por Nequi o Daviplata.   En conclusión, sirve como el instrumento clave de investigación para confirmar las necesidades reales de todo el equipo y justificar el diseño de un sistema digital que organice las cuentas y facilite el trabajo diario.  
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf> 
+
 
 
 ### Entrevista
@@ -266,7 +378,23 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
-sofia: recoleccion de informacion_subjefe
+ 
+### [**Recoleccion de informacion_subjefe**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+
+**¿De qué trata el documento?**
+Este documento es el cuestionario de recolección de información diligenciado por John Guerrero Torres, subjefe del Supermercado All Campo. Su propósito principal es conocer desde el punto de vista administrativo cómo funciona el negocio en su día a día e identificar sus fallas operativas para diseñar un sistema digital que proteja el dinero y facilite el trabajo del equipo.  
+
+**Índice del documento**
+- Datos generales: Información de contacto del subjefe, antigüedad del negocio (38 meses) y cantidad de empleados (5).
+- Operación y catálogo (Secciones 1 y 2): Cobros con calculadora, revisión manual de pagos digitales y consulta de precios llamando al jefe.
+- Finanzas e inventario (Secciones 3 y 4): Conteo manual de ganancias, control de mercancía "a ojo" y préstamos de envases sin anotar.
+- Flujo de dinero y turnos (Secciones 5 y 6): Registro de deudas en cuaderno, horarios por WhatsApp y supervisión de caja mediante cámaras.
+
+**Resumen del documento**
+
+El documento muestra que el supermercado opera sin herramientas digitales, dependiendo de cuadernos, calculadoras manuales, la memoria del jefe para los precios y las cámaras de seguridad para investigar descuadres o reclamos. Además, evidencia fallas como no anotar los préstamos de envases de cerveza ni hacer conteos de caja al cambiar de turno, lo que genera errores al dar el cambio y demoras al revisar pagos de Nequi o Daviplata. **En conclusión,** el subjefe señala que contar con un sistema que agilice la atención en caja, facilite los pedidos y registre exactamente qué empleado hizo cada movimiento aumentaría la seguridad y la confianza de todo el equipo.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf>
 #
 
 ## Modelado de Negocio
@@ -291,7 +419,21 @@ Antes de programar cualquier sistema, es fundamental entender paso a paso cómo 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [BPMN versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
 
-sofia: bpmn version 2
+
+
+### [**BPMN version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
+
+**¿De qué trata el documento?**
+Esta imagen es un mapa de procesos (diagrama BPMN) que ilustra paso a paso todas las actividades diarias que se realizan en el supermercado desde que abre hasta que cierra. Su propósito principal es mostrar visualmente cómo se conectan las distintas áreas del negocio y evidenciar que actualmente las tareas se registran de manera manual.   **Índice del documento**
+- Gestión de ventas: Proceso principal de atención en caja, cálculo de totales, cobro en efectivo o digital, entrega y registro manual.
+- Gestión de efectivo: Manejo, resguardo y conteo del dinero en la caja registradora.Gestión de existencias: Inspección de estantes, solicitudes de compra y reabastecimiento de mercancía.
+- Compras y proveedores: Creación de pedidos, recepción, verificación y pago a proveedores.
+- Control administrativo (Jefe y Subjefe): Revisión de registros, verificación de información y toma de decisiones al cierre.
+
+**Resumen del documento**
+El diagrama describe el funcionamiento operativo actual del supermercado, comenzando con la apertura de la tienda y dividiendo el trabajo diario en cinco áreas simultáneas. Muestra cómo al atender a un cliente se calcula la cuenta, se procesa el pago (ya sea en efectivo o por medios digitales), se entrega el producto y se anota la venta manualmente.   Paralelamente, el mapa refleja cómo se vigila el exceso de efectivo en caja, se revisan los estantes vacíos para pedir mercancía a los proveedores y cómo al final del día el jefe y el subjefe verifican cuentas y consolidad datos para tomar decisiones de compra. En conclusión, ofrece una vista clara del flujo de trabajo actual para identificar dónde ocurren los registros manuales y poder sistematizarlos.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg>
 
 ### [BPMN VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b8c0a7e92ec472f7d951683d89d0727bce8920fc/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
 
