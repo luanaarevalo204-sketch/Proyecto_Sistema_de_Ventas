@@ -114,4 +114,17 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
-sofia: preguntas version 3
+### [PREGUNTAS FORMULARIOS VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
+
+**¿De qué trata el documento?**
+Este documento es el banco completo de cuestionarios (formularios de encuesta y entrevista) diseñados para recolectar información en el supermercado All-Campo. Su propósito principal es diagnosticar a fondo todas las fallas operativas del negocio desde dos puntos de vista distintos: la administración (jefe y subjefe) y el personal operativo (empleados).   
+
+**Índice del documento**
+- Formulario para Jefe y Subjefe (6 bloques): Preguntas sobre datos del negocio, operación en caja, catálogo de productos, finanzas, control de envases, flujo de dinero y manejo de personal.
+- Formulario para Empleados (6 bloques): 35 preguntas sobre su día a día cobrando, aprendizaje de precios, cuadres de caja, envases de cerveza, pagos digitales y turnos.
+
+**Resumen del documento**
+
+El documento busca levantar evidencia real sobre los problemas que genera administrar el supermercado de forma manual y de memoria. A través de preguntas detalladas, evalúa el desorden en los cobros cuando todos usan la misma caja, los descuadres por salidas de dinero sin anotar, el desconocimiento del inventario y las confusiones con las fianzas de envases y pagos por Nequi o Daviplata.   En conclusión, sirve como el instrumento clave de investigación para confirmar las necesidades reales de todo el equipo y justificar el diseño de un sistema digital que organice las cuentas y facilite el trabajo diario.  
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf> 
