@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Panel de inicio del administrador de All Campo.">
+<title>All Campo | Inicio · Administrador</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/login.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<script src="js/config.js" defer></script>
+<script src="js/store.js" defer></script>
+<script src="js/ui-common.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="js/icons.js" defer></script>
+<script src="js/utils.js" defer></script>
+<script src="js/dashboard.js" defer></script>
+<link rel="stylesheet" href="css/flat.css">
+<script src="js/i18n.js" defer></script>
+</head>
+<body data-role="admin">
+<noscript>Esta aplicación necesita JavaScript habilitado para funcionar.</noscript>
+
+<div id="appView">
+  <div id="acNav" data-role="admin" data-active="inicio"></div>
+
+  <main class="page">
+    <div class="hello">
+      <div>
+        <div class="row"><h1 id="greet"></h1>
+          <span class="badge admin"><svg class="i" data-icon="shield" viewBox="0 0 24 24"></svg>Administrador — Vista completa</span></div>
+        <p class="date"><span id="today"></span> <span class="warn"><svg class="i" data-icon="alert" viewBox="0 0 24 24"></svg> 2 alertas de inventario</span></p>
+        <div class="home-refresh" id="homeRefresh"></div>
+      </div>
+      <div class="hello-actions">
+        <button type="button" class="btn-sm primary" data-href="ventas-admin.html#venta"><svg class="i" data-icon="plus" viewBox="0 0 24 24"></svg>Nueva Venta</button>
+        <button type="button" class="btn-sm" data-href="productos.html#compras"><svg class="i" data-icon="refresh" viewBox="0 0 24 24"></svg>Compras</button>
+      </div>
+    </div>
+
+
+    <!-- ACCESOS RÁPIDOS: las 3 tareas más frecuentes (las dibuja js/dashboard.js según el rol) -->
+    <section class="qa" id="quickAccess" aria-labelledby="qaTitle">
+      <div class="qa-head"><h2 id="qaTitle">Accesos Rápidos</h2><p>Las tareas que más usas, a un clic</p></div>
+      <div class="qa-grid" id="qaGrid"></div>
+    </section>
+
+    <div class="kpis" id="kpis">
+      <div class="kpi k-green"><svg class="i" data-icon="dollar" viewBox="0 0 24 24"></svg><div class="lbl">Ingresos totales</div><div class="val" id="kpiIngresos">$ 0</div><div class="sub" id="kpiIngresosSub">0 ventas completadas</div></div>
+      <div class="kpi k-purple"><svg class="i" data-icon="pulse" viewBox="0 0 24 24"></svg><div class="lbl">Margen bruto estimado</div><div class="val">0%</div><div class="sub">Costos: $ 0</div></div>
+      <div class="kpi k-orange"><svg class="i" data-icon="bag" viewBox="0 0 24 24"></svg><div class="lbl">Cuentas por pagar</div><div class="val">$ 0</div><div class="sub">0 órdenes pendientes</div></div>
+      <div class="kpi k-pink"><svg class="i" data-icon="alert" viewBox="0 0 24 24"></svg><div class="lbl">Alertas de inventario</div><div class="val">2</div><div class="sub">1 sin existencias</div></div>
+    </div>
+
+    <div class="grid2">
+      <div class="col">
+        <section class="panel">
+          <div class="p-head"><div><h3>Tendencia de Ventas</h3><p>Semana de referencia · COP</p></div>
+            <div class="legend"><span><i></i>Días anteriores</span><span><i class="hoy"></i>Hoy</span></div></div>
+          <div class="bars" id="bars"></div>
+        </section>
+        <section class="panel">
+          <div class="p-head"><div><h3>Ventas Recientes</h3></div><button type="button" class="lnk" data-href="ventas-admin.html#historial">Ver todas →</button></div>
+          <div id="recentSales"><div class="empty"><svg class="i" data-icon="cart" viewBox="0 0 24 24"></svg><div>No hay ventas registradas aún.</div><button type="button" class="link-btn" data-href="ventas-admin.html#venta">Registrar primera venta →</button></div></div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="panel">
+          <div class="p-head"><div><h3>Top Productos</h3><p>Más vendidos</p></div><button type="button" class="lnk" data-href="reportes.html#dashboard">Ver análisis →</button></div>
+          <div class="top-list" id="topList"></div>
+        </section>
+        <section class="panel">
+          <div class="p-head"><h3>Acciones Rápidas</h3></div>
+          <div class="quick">
+            <button type="button" class="q-item" data-href="ventas-admin.html#venta"><span class="q-ic g"><svg class="i" data-icon="cart" viewBox="0 0 24 24"></svg></span><span><b>Nueva Venta en POS</b><small>Registrar transacción</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="productos.html#compras"><span class="q-ic b"><svg class="i" data-icon="receipt" viewBox="0 0 24 24"></svg></span><span><b>Lista de Compras</b><small>Gestionar pedidos</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="productos.html#gestion"><span class="q-ic o"><svg class="i" data-icon="box" viewBox="0 0 24 24"></svg></span><span><b>Registrar Producto</b><small>Agregar al inventario</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="reportes.html#financiero"><span class="q-ic p"><svg class="i" data-icon="chart" viewBox="0 0 24 24"></svg></span><span><b>Reportes Financieros</b><small>Ver análisis completo</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+            <button type="button" class="q-item" data-href="ventas-admin.html#cierre"><span class="q-ic g"><svg class="i" data-icon="calc" viewBox="0 0 24 24"></svg></span><span><b>Cierre de Caja</b><small>Cuadre del turno</small></span><svg class="i" data-icon="right" viewBox="0 0 24 24"></svg></button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+</body>
+</html>

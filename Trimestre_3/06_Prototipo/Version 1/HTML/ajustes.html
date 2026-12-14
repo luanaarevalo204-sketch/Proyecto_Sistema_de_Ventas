@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Campo | Ajustes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui-common.js"></script>
+<!-- Cualquier usuario con sesión (administrador o empleado) -->
+<script src="js/guard.js" data-role="admin,emp"></script>
+<script src="js/nav.js" defer></script>
+<link rel="stylesheet" href="css/flat.css">
+<script src="js/i18n.js" defer></script>
+</head>
+<body>
+<noscript>Esta aplicación necesita JavaScript habilitado para funcionar.</noscript>
+<div id="appView">
+  <div id="acNav" data-role="auto" data-active=""></div>
+  <main class="page narrow-page">
+    <div class="hello"><div><div class="row"><h1>Ajustes</h1></div><p class="date">Personaliza la apariencia y la accesibilidad. Se guardan en este navegador.</p></div></div>
+
+    <div class="page-stack">
+      <!-- ============ TAMAÑO DE LETRA ============ -->
+      <section class="panel" aria-labelledby="t-fs">
+        <div class="p-head"><div><h3 id="t-fs">Tamaño de letra</h3><p>Cambia el tamaño base de todo el sistema.</p></div></div>
+        <fieldset class="opt-group" id="fsGroup">
+          <legend class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Tamaño de letra</legend>
+          <label class="opt"><input type="radio" name="fs" value="100"><span><b class="sample" style="font-size:1rem">Aa</b><b>Normal</b><small>100 %</small></span></label>
+          <label class="opt"><input type="radio" name="fs" value="112.5"><span><b class="sample" style="font-size:1.25rem">Aa</b><b>Grande</b><small>112,5 %</small></span></label>
+          <label class="opt"><input type="radio" name="fs" value="125"><span><b class="sample" style="font-size:1.5rem">Aa</b><b>Muy grande</b><small>125 %</small></span></label>
+        </fieldset>
+      </section>
+
+      <!-- ============ ALTO CONTRASTE ============ -->
+      <section class="panel" aria-labelledby="t-hc">
+        <div class="p-head"><h3 id="t-hc">Alto contraste</h3></div>
+        <div class="switch-row">
+          <div><b id="hcLabel">Activar alto contraste</b><small>Colores más oscuros, bordes marcados y foco visible para leer mejor.</small></div>
+          <label class="sw"><input type="checkbox" id="hcToggle" role="switch" aria-labelledby="hcLabel"><span></span></label>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="t-pv">
+        <div class="p-head"><h3 id="t-pv">Vista previa</h3></div>
+        <div class="preview-box"><h3>Así se verá el texto</h3><p>Nueva venta registrada por $ 24.500. Revisa el resumen antes de confirmar el pago.</p></div>
+        <div class="form-actions">
+          <button type="button" class="btn-sm" id="btnReset">Restablecer valores</button>
+          <span class="save-note" id="saveNote" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <!-- ============ IDIOMA (js/i18n.js) ============ -->
+      <section class="panel" aria-labelledby="t-lang">
+        <div class="p-head"><div><h3 id="t-lang">Idioma</h3><p>Elige el idioma de la interfaz. Se guarda en este navegador.</p></div></div>
+        <fieldset class="opt-group" id="idioma-selector-luana">
+          <legend class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Idioma</legend>
+          <label class="opt"><input type="radio" name="lang" value="es"><span><b class="sample" style="font-size:1.25rem">ES</b><b data-no-i18n>Español</b></span></label>
+          <label class="opt"><input type="radio" name="lang" value="en"><span><b class="sample" style="font-size:1.25rem">EN</b><b data-no-i18n>English</b></span></label>
+        </fieldset>
+      </section>
+    </div>
+  </main>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {   // nav.js (defer) ya definió ACPrefs
+  var P = window.ACPrefs;                      // lo define js/nav.js (lee/guarda con try/catch)
+  var note = document.getElementById('saveNote');
+  function say(ok) {
+    note.className = 'save-note' + (ok ? '' : ' err');
+    note.textContent = ok ? '✓ Preferencias guardadas' : 'Aplicado en esta página, pero tu navegador no permite guardar las preferencias.';
+  }
+  function sync() {
+    var p = P.get();
+    document.querySelectorAll('input[name="fs"]').forEach(function (r) { r.checked = Number(r.value) === p.fontSize; });
+    document.getElementById('hcToggle').checked = p.contrast;
+    var cur = window.ACI18n ? window.ACI18n.get() : 'es';
+    document.querySelectorAll('input[name="lang"]').forEach(function (r) { r.checked = r.value === cur; });
+  }
+  document.getElementById('fsGroup').addEventListener('change', function (e) {
+    if (e.target.name === 'fs') say(P.set({ fontSize: Number(e.target.value) }));
+  });
+  document.getElementById('idioma-selector-luana').addEventListener('change', function (e) {
+    if (e.target.name === 'lang' && window.ACI18n) say(window.ACI18n.set(e.target.value));
+  });
+  document.getElementById('hcToggle').addEventListener('change', function (e) { say(P.set({ contrast: e.target.checked })); });
+  document.getElementById('btnReset').addEventListener('click', function () { say(P.reset()); sync(); });
+  sync();
+});
+</script>
+</body>
+</html>
