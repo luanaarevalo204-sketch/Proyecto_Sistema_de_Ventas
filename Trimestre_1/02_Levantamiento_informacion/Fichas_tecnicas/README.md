@@ -21,7 +21,28 @@ Cuando varios empleados participan en la operación diaria, es fundamental tener
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
-juan pablo: ficha tecnica jefe y subjefe version 1
+### [Ficha técnica jefe y subjefe versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es un instrumento de diagnóstico operacional y financiero aplicado a dos perfiles de jefe y subjefe del Supermercado All Campo para recolectar información sobre cómo funciona el negocio en su día a día[cite: 55]. Su propósito es conocer de primera mano cómo se manejan la caja, los productos, las cuentas, los faltantes y el personal para detectar fallas y orientar la solución del proyecto[cite: 55, 56, 57, 58, 59].
+
+*Índice del documento:*
+
+* Identificación del establecimiento y operación actual en caja y cobros[cite: 55, 56, 57].
+* Registro y catálogo de productos, y consolidación y decisiones financieras[cite: 57, 58].
+* Consulta de faltantes, control de envases, flujo de efectivo y egresos[cite: 58, 59].
+* Balance de cuentas, turnos, seguridad y manejo del personal[cite: 59].
+
+**2.Resumen del documento**
+
+El problema central que deja ver el documento es que gran parte del control diario del supermercado depende de cuadernos, hojas sueltas, cálculos mentales o con calculadora, memoria y revisiones manuales o en cámaras[cite: 56, 57, 58, 59]. Esta forma de operar provoca errores al dar el cambio, confusiones con pagos digitales, demoras al buscar precios sin etiqueta, compras repetidas por falta de claridad en el inventario y dificultades para saber con exactitud qué pasa con el dinero y las ganancias[cite: 56, 57, 58, 59].
+
+A través de seis bloques de preguntas respondidas por dos encargados del negocio, el documento evalúa cómo se cobra y se cierra la caja, qué datos se piden para los productos, cómo se revisan las cuentas diarias, qué pasa con los envases retornables, cómo se registran los pagos a proveedores y retiros, y cómo se organizan los turnos y la seguridad[cite: 56, 57, 58, 59].
+
+Como beneficio o solución clave, contar con un sistema que ordene los registros, agilice la consulta de precios y datos, facilite los reportes visuales y lleve un control más claro de las operaciones ayuda a reducir errores, ahorrar tiempo al cuadrar cuentas y dar mayor confianza en el manejo diario del supermercado[cite: 56, 57, 58, 59].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Ficha técnica jefe y subjefe versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
 
 sofia: ficha tecnica entrevista version 1
 
