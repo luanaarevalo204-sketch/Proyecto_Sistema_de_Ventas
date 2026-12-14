@@ -23,9 +23,43 @@ Cuando varios empleados participan en la operación diaria, es fundamental tener
 
 juan pablo: ficha tecnica jefe y subjefe version 1
 
-sofia: ficha tecnica entrevista version 1
+
+### [**Ficha tecnica entrevista version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
+
+**¿De qué trata el documento?**
+Este documento es una Ficha Técnica de Diagnóstico Empresarial realizada a partir de una entrevista con José Gustavo Barragán, jefe del Supermercado All Campo (un negocio con 12 años de trayectoria). Su propósito principal es documentar a fondo cómo opera actualmente el establecimiento en todas sus áreas y detectar sus fallas para definir qué necesita exactamente el nuevo sistema digital.
+
+**Índice del documento**
+- Perfil del negocio (Secciones 1 a 3): Datos generales del supermercado, productos que vende y organización de su equipo de trabajo.
+- Operación diaria (Secciones 4 a 8): Descripción detallada de cómo manejan actualmente la caja, los cuadernos de registro, el inventario, los envases retornables y las cuentas financieras.
+- Diagnóstico y solución (Secciones 9 y 10): Resumen de los 8 problemas principales detectados y los requerimientos que deberá cumplir el sistema propuesto.
+- Cuestionario de entrevista (Sección 11): Registro completo de las preguntas y respuestas divididas en 6 áreas operativas.
+
+**Resumen del documento**
+
+El documento recoge los resultados de una entrevista exhaustiva que demuestra que el Supermercado All Campo funciona de manera totalmente manual (usando cuadernos, hojas sueltas y memoria), lo que genera descuadres diarios en caja, cobros distintos por memorizar precios, inventario controlado "a ojo" y cierres de cuentas que toman hasta hora y media. **A partir de este diagnóstico, establece una lista de requerimientos clave para el sistema digital (como catálogo con precios unificados, control de inventario, registro por empleado y integración de pagos con Nequi y Daviplata). En conclusión, sirve como la evidencia base para justificar la construcción del software, buscando ahorrar tiempo operativo, evitar pérdidas de dinero y darle al dueño visibilidad real sobre sus ganancias.**
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf>
+
 
 sofia: ficha tecnica empleado y empleado version 2
+### [**Ficha tecnica empleado y empleado version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
+**¿De qué trata el documento?**
+Este documento es una Ficha Técnica de Encuesta para Empleados que compara las respuestas de dos trabajadores del Supermercado All Campo (Camilo Salazar y Diana Reyes). Su propósito es conocer desde la perspectiva del personal de caja cuáles son las mayores dificultades, errores y riesgos que enfrentan en su trabajo diario al operar sin un sistema digital.
+
+**Índice del documento**
+- Identificación: Datos básicos y antigüedad de los dos empleados encuestados.
+- Operación de cobros e inventario (Secciones 1 a 3): Manejo de caja en horas pico, aprendizaje de precios de memoria y búsqueda de mercancía en bodega.
+- Control de dinero y envases (Secciones 4 a 6): Descuadres al compartir caja, gestión de fianzas de cerveza, comprobantes digitales falsos y registro de adelantos.
+- Turnos y convivencia (Sección 7): Comunicación de horarios, roces entre compañeros por falta de dinero y necesidades de mejora.
+
+**Resumen del documento**
+
+El documento refleja el estrés y la desorganización que sufren los empleados al cobrar de memoria o con calculadora, ya que comparten la misma caja sin registros individuales y deben lidiar con precios inconsistentes, comprobantes falsos de Nequi o Daviplata, y adelantos de sueldo que no quedan anotados. **Ante el temor de que falte dinero en la reserva y se generen roces o injusticias por no poder probar quién cobró bien, ambos trabajadores coinciden en pedir mayor organización y un registro digital automático al cierre de su turno. En conclusión, esta encuesta demuestra desde el punto de vista operativo por qué el personal necesita urgentemente una herramienta que respalde su trabajo diario.**
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf>
+
 
 ### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
@@ -87,7 +121,24 @@ A partir de las seis problemáticas principales identificadas (caja compartida s
 
 ### Diseño del Instrumento
 
-sofia: preguntas modulo usuarios version 1
+### [**Preguntas modulo usuarios version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx) 
+
+**¿De qué trata el documento?**
+Este documento es un cuestionario diseñado para entrevistar o encuestar al personal de un supermercado sobre cómo llevan actualmente el control y registro de sus empleados o usuarios. Su propósito principal es diagnosticar las fallas del manejo de información en papel para justificar la transición hacia una herramienta digital.
+
+**Índice del documento**
+- Encabezado: Título del cuestionario enfocado en el módulo de usuarios.
+- Cuerpo de preguntas (10 ítems): Preguntas divididas entre la evaluación del método actual en papel, los problemas operativos que este genera y la disposición al cambio tecnológico.
+
+**Resumen del documento**
+El problema central que aborda este cuestionario es la dependencia de métodos manuales (como hojas sueltas y cuadernos) para guardar los datos de los empleados y usuarios dentro de un supermercado, lo cual suele generar desorden e ineficiencia en el trabajo diario. Para entender la magnitud de este problema, las preguntas evalúan **tres aspectos clave** de la operación actual:
+- Tiempos y legibilidad: Indaga qué tan lento es buscar un dato en archivos físicos y si la escritura a mano dificulta leer la información.
+- Pérdida y errores: Consulta si se han extraviado hojas importantes, si esto obliga a repetir registros desde cero y qué consecuencias trae para el funcionamiento del negocio.
+- Apertura al cambio: Finaliza midiendo qué tan dispuesto está el personal a dejar el papel para empezar a usar un sistema digital.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx>
+
+
 
 ### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
@@ -159,7 +210,22 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
-sofia: preguntas version 3
+### [**Preguntas version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
+
+**¿De qué trata el documento?**
+Este documento es el banco completo de cuestionarios (formularios de encuesta y entrevista) diseñados para recolectar información en el supermercado All-Campo. Su propósito principal es diagnosticar a fondo todas las fallas operativas del negocio desde dos puntos de vista distintos: la administración (jefe y subjefe) y el personal operativo (empleados).   
+
+**Índice del documento**
+- Formulario para Jefe y Subjefe (6 bloques): Preguntas sobre datos del negocio, operación en caja, catálogo de productos, finanzas, control de envases, flujo de dinero y manejo de personal.
+- Formulario para Empleados (6 bloques): 35 preguntas sobre su día a día cobrando, aprendizaje de precios, cuadres de caja, envases de cerveza, pagos digitales y turnos.
+
+**Resumen del documento**
+
+El documento busca levantar evidencia real sobre los problemas que genera administrar el supermercado de forma manual y de memoria. A través de preguntas detalladas, evalúa el desorden en los cobros cuando todos usan la misma caja, los descuadres por salidas de dinero sin anotar, el desconocimiento del inventario y las confusiones con las fianzas de envases y pagos por Nequi o Daviplata.   En conclusión, sirve como el instrumento clave de investigación para confirmar las necesidades reales de todo el equipo y justificar el diseño de un sistema digital que organice las cuentas y facilite el trabajo diario.  
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf> 
+
+
 
 
 ### Entrevista
@@ -215,4 +281,20 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
-sofia: recoleccion de informacion_subjefe
+### [**Recoleccion de informacion_subjefe**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+
+**¿De qué trata el documento?**
+Este documento es el cuestionario de recolección de información diligenciado por John Guerrero Torres, subjefe del Supermercado All Campo. Su propósito principal es conocer desde el punto de vista administrativo cómo funciona el negocio en su día a día e identificar sus fallas operativas para diseñar un sistema digital que proteja el dinero y facilite el trabajo del equipo.  
+
+**Índice del documento**
+- Datos generales: Información de contacto del subjefe, antigüedad del negocio (38 meses) y cantidad de empleados (5).
+- Operación y catálogo (Secciones 1 y 2): Cobros con calculadora, revisión manual de pagos digitales y consulta de precios llamando al jefe.
+- Finanzas e inventario (Secciones 3 y 4): Conteo manual de ganancias, control de mercancía "a ojo" y préstamos de envases sin anotar.
+- Flujo de dinero y turnos (Secciones 5 y 6): Registro de deudas en cuaderno, horarios por WhatsApp y supervisión de caja mediante cámaras.
+
+**Resumen del documento**
+
+El documento muestra que el supermercado opera sin herramientas digitales, dependiendo de cuadernos, calculadoras manuales, la memoria del jefe para los precios y las cámaras de seguridad para investigar descuadres o reclamos. Además, evidencia fallas como no anotar los préstamos de envases de cerveza ni hacer conteos de caja al cambiar de turno, lo que genera errores al dar el cambio y demoras al revisar pagos de Nequi o Daviplata. **En conclusión,** el subjefe señala que contar con un sistema que agilice la atención en caja, facilite los pedidos y registre exactamente qué empleado hizo cada movimiento aumentaría la seguridad y la confianza de todo el equipo.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf>
+
