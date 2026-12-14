@@ -346,7 +346,7 @@ Cuando se revisa un presupuesto, solo ver un precio no basta para saber si el re
 
 Sofia: cuadro de cotizaciones Ficha técnica 2 version 1
 
-J### [Cuadro de cotizaciones ficha tecnica 3 version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/5cdc345c262dfcb9b2651ea2bb43a50ce834fbcb/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro%20de%20Cotizaciones.%20-%20Ficha%20Tecnica%203_v1.pdf)
+j### [Cuadro de cotizaciones ficha tecnica 3 version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/5cdc345c262dfcb9b2651ea2bb43a50ce834fbcb/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro%20de%20Cotizaciones.%20-%20Ficha%20Tecnica%203_v1.pdf)
 
 **1.¿De qué trata el documento?**
 
@@ -412,7 +412,7 @@ Definir qué software o herramientas se van a utilizar —y cuánto cuestan— e
 
 Sofia: cuadro de cotizaciones Ficha técnica servicios en la nube version 2
 
-### [Cuadro de cotizaciones ficha tecnica general version 2](ruta/del/archivo/Cuadro_de_Cotizaciones_-_Ficha_Tecnica_General_v2.pdf)
+### [Cuadro de cotizaciones ficha tecnica general version 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/8264adc66709e06d7f7ebfe82e32d26d46d6c7bb/Trimestre_2/04_Infraestructura_y_costos/Catalogo_de_costos/Cuadro%20de%20Cotizaciones.%20v2.xlsx)
 
 **1.¿De qué trata el documento?**
 
@@ -432,7 +432,7 @@ El contenido reúne y justifica cada elección para el mostrador y el local: una
 
 Como beneficio o solución clave, esta guía ofrece una compra ordenada y pensada para el uso diario del negocio, buscando cobros más ágiles, menor desorden de cables, mejor respaldo ante fallos o apagones y mayor tranquilidad en el funcionamiento del punto de venta[cite: 127, 128, 129, 130, 131, 133, 134, 135].
 
-*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Cuadro de cotizaciones Ficha técnica general versión 2](ruta/del/archivo/Cuadro_de_Cotizaciones_-_Ficha_Tecnica_General_v2.pdf)
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Cuadro de cotizaciones Ficha técnica general versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/8264adc66709e06d7f7ebfe82e32d26d46d6c7bb/Trimestre_2/04_Infraestructura_y_costos/Catalogo_de_costos/Cuadro%20de%20Cotizaciones.%20v2.xlsx)
 
 #
 
