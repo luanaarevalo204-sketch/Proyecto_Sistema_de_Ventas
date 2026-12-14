@@ -35,7 +35,7 @@ Finalmente, el documento define un alcance básico estructurado en cinco módulo
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [Proyecto versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/e9ff999ffc66c27737339920d81fb8566dc63aa2/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V1.pdf)
 
-sofia: [**proyecto version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V2.pdf)
+ ### [**proyecto version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V2.pdf)
 
 **¿De qué trata el documento?**
 Este documento es una presentación que funciona como la base formal para el diseño y desarrollo de un proyecto tecnológico o de software. Su propósito es definir el rumbo del sistema, detallando tanto el problema que busca resolver como las metas a alcanzar y las características exactas que deberá tener la solución, incorporando además mejoras y ajustes respecto a una versión anterior.
@@ -57,7 +57,7 @@ Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://gith
 
 juan pabol: proyecto version 3
 
-sofia: [**Proyecto version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V4.pdf)
+#### [**Proyecto version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V4.pdf)
 
 **¿De qué trata el documento?**
 Este documento es la presentación formal de un proyecto de desarrollo de software diseñado para el supermercado All-Campo, ubicado en la localidad de Rafael Uribe. Su propósito principal es plantear la creación de un Sistema de Ventas digital que permita reemplazar los cuadernos y hojas físicas actuales por una herramienta organizada y segura para manejar todo el movimiento comercial del negocio.
@@ -76,7 +76,7 @@ Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://gith
 
 juan pablo: proyecto version 5
 
-sofia: [**Proyecto version 6**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V6.pdf)
+## [**Proyecto version 6**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V6.pdf)
 
 **¿De qué trata el documento?**
 Este documento es la versión actualizada (V6) de la presentación del proyecto de software para el supermercado All-Campo (ubicado en Rafael Uribe). Su propósito es plantear la creación de un Sistema de Ventas digital que reemplace los registros manuales en cuadernos, respaldando ahora la propuesta con un análisis real de datos recolectados mediante encuestas y una entrevista al personal.
@@ -125,7 +125,7 @@ Cuando varios empleados participan en la operación diaria, es fundamental tener
 
 juan pablo: ficha tecnica jefe y subjefe version 1
 
-sofia: [**Ficha tecnica entrevista version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
+ ### [**Ficha tecnica entrevista version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
 
 **¿De qué trata el documento?**
 Este documento es una Ficha Técnica de Diagnóstico Empresarial realizada a partir de una entrevista con José Gustavo Barragán, jefe del Supermercado All Campo (un negocio con 12 años de trayectoria). Su propósito principal es documentar a fondo cómo opera actualmente el establecimiento en todas sus áreas y detectar sus fallas para definir qué necesita exactamente el nuevo sistema digital.
@@ -143,7 +143,7 @@ El documento recoge los resultados de una entrevista exhaustiva que demuestra qu
 Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf>
 
 
-sofia: [**Ficha tecnica empleado y empleado version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+ ### [**Ficha tecnica empleado y empleado version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
 **¿De qué trata el documento?**
 Este documento es una Ficha Técnica de Encuesta para Empleados que compara las respuestas de dos trabajadores del Supermercado All Campo (Camilo Salazar y Diana Reyes). Su propósito es conocer desde la perspectiva del personal de caja cuáles son las mayores dificultades, errores y riesgos que enfrentan en su trabajo diario al operar sin un sistema digital.
@@ -222,7 +222,7 @@ A partir de las seis problemáticas principales identificadas (caja compartida s
 
 #### Diseño del instrumento de recoleccion
 
-sofia: [**Preguntas modulo usuarios version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx) 
+### [**Preguntas modulo usuarios version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx) 
 
 **¿De qué trata el documento?**
 Este documento es un cuestionario diseñado para entrevistar o encuestar al personal de un supermercado sobre cómo llevan actualmente el control y registro de sus empleados o usuarios. Su propósito principal es diagnosticar las fallas del manejo de información en papel para justificar la transición hacia una herramienta digital.
@@ -309,7 +309,7 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
-sofia: [**Preguntas version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
+### [**Preguntas version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
 
 **¿De qué trata el documento?**
 Este documento es el banco completo de cuestionarios (formularios de encuesta y entrevista) diseñados para recolectar información en el supermercado All-Campo. Su propósito principal es diagnosticar a fondo todas las fallas operativas del negocio desde dos puntos de vista distintos: la administración (jefe y subjefe) y el personal operativo (empleados).   
@@ -378,7 +378,8 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
-sofia: [**Recoleccion de informacion_subjefe**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+### [**Recoleccion de informacion_subjefe**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+
 **¿De qué trata el documento?**
 Este documento es el cuestionario de recolección de información diligenciado por John Guerrero Torres, subjefe del Supermercado All Campo. Su propósito principal es conocer desde el punto de vista administrativo cómo funciona el negocio en su día a día e identificar sus fallas operativas para diseñar un sistema digital que proteja el dinero y facilite el trabajo del equipo.  
 
@@ -417,7 +418,7 @@ Antes de programar cualquier sistema, es fundamental entender paso a paso cómo 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [BPMN versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
 
-sofia: [**BPMN version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
+### [**BPMN version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
 
 **¿De qué trata el documento?**
 Esta imagen es un mapa de procesos (diagrama BPMN) que ilustra paso a paso todas las actividades diarias que se realizan en el supermercado desde que abre hasta que cierra. Su propósito principal es mostrar visualmente cómo se conectan las distintas áreas del negocio y evidenciar que actualmente las tareas se registran de manera manual.   **Índice del documento**
@@ -432,7 +433,6 @@ El diagrama describe el funcionamiento operativo actual del supermercado, comenz
 Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg>
 
 
-luana: bpmn version 3
 ### [BPMN VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b8c0a7e92ec472f7d951683d89d0727bce8920fc/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
 
 **1.¿De qué trata el documento?**
@@ -508,7 +508,7 @@ Luana: presentación version 1
 
 Luana: presentación version 2
 
-Sofia: [**Presentación version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_2/01_caracterizacion_proyecto/Proyecto%20V3.pdf)
+### [**Presentación version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_2/01_caracterizacion_proyecto/Proyecto%20V3.pdf)
 
 **¿De qué trata el documento?**
 Este documento es la presentación de diseño y análisis técnico (V3) del Sistema de Ventas para el supermercado All-Campo, ubicado en Rafael Uribe. Su propósito principal es mostrar de forma visual y estructurada cómo funcionará la plataforma digital, avanzando desde la definición de sus requisitos hasta el diseño gráfico de sus pantallas (mockups).
@@ -535,7 +535,7 @@ juan pablo: presentación version 4
 
 Juan Pablo: casos de uso extendido version 1
 
-Sofia:[**Casos de uso extendidos version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_Uso_extendidos_Sistema_Ventas_All_Campo%20V2.pdf)
+### [**Casos de uso extendidos version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_Uso_extendidos_Sistema_Ventas_All_Campo%20V2.pdf)
 
 **¿De qué trata el documento?**
 Este documento es la especificación técnica de los Casos de Uso Extendidos (del CU-001 al CU-023) del Sistema de Ventas All Campo. Su propósito principal es describir paso a paso cómo interactúan los distintos usuarios (administrador, cajero y encargado de inventario) con cada función de la plataforma, estableciendo qué ocurre en el flujo normal y cómo responde el sistema ante posibles errores o excepciones.
@@ -573,7 +573,7 @@ No basta con saber qué funciones tendrá el sistema; también es necesario desc
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Casos de uso extendidos versión 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4b1a5ae74246aad2a5a5997a378e1eb197d93fa9/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_uso_Extendidos_Sistema_Ventas_All-Campo%20V3.pdf)
 
-Sofia:[**Casos de uso extendidos version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos%20de%20Uso%20Extendidos%20Sistemas%20de%20venta%20All%20-%20Campo%20V4%20.pdf)
+### [**Casos de uso extendidos version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos%20de%20Uso%20Extendidos%20Sistemas%20de%20venta%20All%20-%20Campo%20V4%20.pdf)
 
 **¿De qué trata el documento?**
 Este documento es la versión actualizada (V4 / Versión 2.0) de la documentación técnica de Casos de Uso Extendidos (del CU-001 al CU-036) del Sistema de Ventas All Campo. Su propósito principal es detallar paso a paso todas las interacciones entre los usuarios y la plataforma, organizando ahora las funciones por módulos e incorporando nuevos controles administrativos y de auditoría.
@@ -612,7 +612,7 @@ A medida que el diseño del proyecto madura, las especificaciones deben pulirse 
 
 #### Diagrama_de_casos_de_uso
 
-Sofia: [**Diagrama de casos de uso version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V1.jpg)
+### [**Diagrama de casos de uso version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V1.jpg)
 
 **¿De qué trata el documento?**
 Esta imagen es el Diagrama de Casos de Uso (versión 1) del sistema de ventas, elaborado en Visual Paradigm. Su propósito principal es mostrar de forma visual qué tareas o acciones puede realizar cada tipo de usuario dentro de la plataforma y cómo se relacionan esas funciones entre sí.
@@ -632,7 +632,7 @@ juan Pablo: Diagrama de casos de uso version 2
 
 Luana: Diagrama de casos de uso version 3
 
-Sofia: [**Diagrama de casos de uso version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V4.jpg)
+### [**Diagrama de casos de uso version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V4.jpg)
 
 **¿De qué trata el documento?**
 Esta imagen es el Diagrama de Casos de Uso (versión 4) del sistema de ventas, elaborado en Visual Paradigm. Su propósito principal es mostrar de forma visual y estructurada todas las funciones de la plataforma agrupadas por módulos, diferenciando claramente qué acciones realiza el Vendedor/Cajero y cuáles corresponden al Administrador (quien además hereda los permisos operativos del vendedor).
@@ -724,7 +724,7 @@ Para planear la implementación de un sistema sin sorpresas presupuestales, es n
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Cuadro de cotizaciones versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/776c3fad707e0f780a25ce18c4a585ffe5d94e70/Trimestre_2/04_Infraestructura_y_costos/Catalogo_de_costos/Cuadro%20de%20Cotizaciones.%20v2.xlsx)
 
 
-Sofia: [**Cuadro de cotizaciones version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/04_Infraestructura_y_costos/Catalogo_de_costos/Cuadro%20de%20Cotizaciones.%20v3)
+### [**Cuadro de cotizaciones version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/04_Infraestructura_y_costos/Catalogo_de_costos/Cuadro%20de%20Cotizaciones.%20v3)
 
 **¿De qué trata el documento?**
 Es un libro completo de cotizaciones y fichas técnicas (compuesto por 25 hojas) creado para planificar, comparar y presupuestar toda la infraestructura tecnológica, el software y el personal necesarios para poner en marcha el sistema de ventas e inventario del negocio All Campo.
@@ -768,7 +768,7 @@ Cuando se revisa un presupuesto, solo ver un precio no basta para saber si el re
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Cuadro de cotizaciones Ficha técnica 1 version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/c53ed4f9b5d4dc668f2535c6295dca86e4df55fc/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro%20de%20Cotizaciones.%20-%20Ficha%20Tecnica%201_v1.pdf)
 
-Sofia: [**Cuadro de cotizaciones Ficha técnica 2 version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro%20de%20Cotizaciones.%20-%20Ficha%20Tecnica%202_v1.pdf)
+### [**Cuadro de cotizaciones Ficha técnica 2 version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro%20de%20Cotizaciones.%20-%20Ficha%20Tecnica%202_v1.pdf)
 
 
 **¿De qué trata el documento?**
@@ -831,7 +831,7 @@ Definir qué software o herramientas se van a utilizar —y cuánto cuestan— e
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Cuadro de cotizaciones Ficha técnica Software versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/c53ed4f9b5d4dc668f2535c6295dca86e4df55fc/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro_de_Cotizaciones%20-%20Ficha%20Tecnica%20Software_v2.pdf) 
 
-Sofia: [**Cuadro de cotizaciones Ficha técnica servicios en la nube version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro_de_Cotizaciones-%20Ficha%20Servicios%20en%20la%20Nube%20v2.pdf)
+### [**Cuadro de cotizaciones Ficha técnica servicios en la nube version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/04_Infraestructura_y_costos/Fichas_tecnicas/Cuadro_de_Cotizaciones-%20Ficha%20Servicios%20en%20la%20Nube%20v2.pdf)
 
 **¿De qué trata el documento?**
 Es la Ficha Técnica de Servicios en la Nube del proyecto All Campo (Sistema de Ventas), cuyo propósito es presentar y justificar la elección de AWS Elastic Beanstalk como el servicio de alojamiento en internet donde funcionará el sistema de ventas del negocio.
