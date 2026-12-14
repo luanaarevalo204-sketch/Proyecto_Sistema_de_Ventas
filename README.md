@@ -826,7 +826,51 @@ Imaginar cómo quedará una aplicación solo leyendo textos o diagramas puede se
 
 #### Catalogo_de_costos
 
-Luana: excel cuadro de cotizaciones version 1
+
+​### [CUADRO DE COTIZACIONES VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/98de027800f48caa21b4b78525bfb9a28c494300/Trimestre_2/03_prototipo/Mockups.pdf)
+
+**1.¿De qué trata el documento?**
+
+El documento “Cuadro de Cotizaciones” es un archivo de Excel elaborado para el proyecto All-Campo, cuyo propósito es identificar, comparar y seleccionar los equipos tecnológicos, accesorios, programas informáticos y recursos humanos necesarios para poner en funcionamiento su proyecto de ventas.
+
+El documento reúne diferentes cotizaciones de proveedores, compara precios y características de los productos y presenta recomendaciones para elegir las opciones que mejor se adapten a las necesidades del supermercado.
+
+***Índice del documento:***
+
+- Cotizaciones de componentes y equipos de cómputo.
+  
+- Cotizaciones de accesorios para el punto de venta.
+
+- Software y servicios en la nube.
+Información y costos del recurso humano. 
+
+- Fichas técnicas y recomendaciones de compra.
+
+**2.Resumen del documento**
+
+El documento aborda la necesidad de identificar los recursos tecnológicos, físicos y humanos que se requieren para desarrollar y poner en funcionamiento el proyecto de ventas del supermercado All-Campo. Para ello, presenta una comparación de diferentes productos y servicios disponibles en el mercado, con el objetivo de tomar decisiones de compra teniendo en cuenta el precio, la calidad, las características y las garantías ofrecidas por los proveedores. 
+
+En primer lugar, se realiza una comparación de los componentes internos de un computador, como el procesador, la memoria RAM, el disco duro, la tarjeta madre, el disipador, la fuente de poder y la torre. También se analizan diferentes alternativas de computadores completos, monitores, teclados y mouse, buscando equipos que permitan realizar las actividades administrativas y operativas del supermercado.
+
+En segundo lugar, se estudian los accesorios necesarios para facilitar las operaciones del punto de venta, entre ellos una báscula digital, un lector de códigos de barras, una impresora térmica para recibos y un regulador de voltaje o UPS. Estos elementos permitirían agilizar la atención, facilitar el registro de productos, imprimir comprobantes y proteger los equipos ante posibles interrupciones eléctricas.
+
+Otro aspecto importante es la selección de los programas y servicios tecnológicos. El documento compara diferentes opciones de Windows 11, antivirus y servicios de alojamiento en la nube. Se busca contar con herramientas que permitan utilizar el entorno de trabajo, proteger la información y mantener disponible el proyecto a través de internet.
+
+Adicionalmente, se incluye un apartado de recurso humano, donde se registran aspectos relacionados con los empleados, sus cargos, tipos de contrato, horarios, salarios, costos por hora, auxilio de transporte, prestaciones y seguridad social. Esta información permite tener una referencia de los costos asociados al personal necesario para el funcionamiento del negocio.
+
+Finalmente, el archivo incorpora cinco fichas técnicas que organizan las recomendaciones de los recursos seleccionados:
+
+- Ficha técnica 1: Componentes internos del computador.
+  
+- Ficha técnica 2: Elementos del puesto de trabajo.
+  
+- Ficha técnica 3: Computador de escritorio completo.
+- Ficha técnica 4: Accesorios adicionales del punto de venta.
+  
+- Ficha técnica 5: Software y servicios en la nube.
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Cuadro de cotizaciones version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/98de027800f48caa21b4b78525bfb9a28c494300/Trimestre_2/03_prototipo/Mockups.pdf)
+
 
 ### [CUADRO DE COTIZACIONES VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/776c3fad707e0f780a25ce18c4a585ffe5d94e70/Trimestre_2/04_Infraestructura_y_costos/Catalogo_de_costos/Cuadro%20de%20Cotizaciones.%20v2.xlsx)
 
