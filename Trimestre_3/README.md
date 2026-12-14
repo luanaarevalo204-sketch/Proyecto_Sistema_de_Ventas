@@ -2,6 +2,22 @@
 ## Normalización
 
 version 1 normalización
+### [**version 1 normalización***](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0eb53c1533769af4ec6874a374e0a715c8e9fd01/Trimestre_3/02_Normalizacion/Normalizacion%20v1.xlsx)
+
+**¿De qué trata el documento?**
+Es la Ficha Técnica de Servicios en la Nube del proyecto All Campo (Sistema de Ventas), cuyo propósito es presentar y justificar la elección de AWS Elastic Beanstalk como el servicio de alojamiento en internet donde funcionará el sistema de ventas del negocio.
+
+**Índice del documento:**
+- Servicio escogido y justificación: Elección de AWS Elastic Beanstalk frente a otras alternativas.
+- Datos clave del proveedor: Precio con IVA incluido, modelo de facturación y características principales.
+- Ventajas y aspectos a tener en cuenta: Beneficios operativos y precauciones de control de gasto.
+- Comparativa breve con otras opciones: Por qué se descartaron Microsoft Azure y Google Cloud.
+
+**Resumen del documento**
+El documento busca resolver dónde y cómo alojar el sistema de ventas en internet para que los empleados puedan usarlo desde cualquier computador o celular sin necesidad de comprar ni mantener un servidor físico dentro del local, evitando al mismo tiempo pagar planes costosos desde el inicio. **Como conclusión principal,** AWS Elastic Beanstalk ofrece el mejor equilibrio entre economía inicial, respaldo técnico (al ser la nube más usada del mundo) y facilidad para crecer sin cambiar de proveedor. El único cuidado recomendado es activar alertas de gasto desde el primer día, ya que al cobrarse por consumo real no tiene un límite automático de facturación si algún recurso queda encendido sin uso.
+
+
+Recuerda que si quieres saber mas sobre este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0eb53c1533769af4ec6874a374e0a715c8e9fd01/Trimestre_3/02_Normalizacion/Normalizacion%20v1.xlsx>
 
 ### [NORMALIZACIÓN ALL CAMPO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/8264adc66709e06d7f7ebfe82e32d26d46d6c7bb/Trimestre_3/02_Normalizacion/normalizacion_All-Campo%20V2.xlsx)
 
@@ -96,6 +112,22 @@ Cuando se diseña y programa una base de datos, es fundamental que todo el equip
 ## Diagrama de Despliegue
 
 diagrama de despliegue version1
+### [**diagrama de despliegue version1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0eb53c1533769af4ec6874a374e0a715c8e9fd01/Trimestre_3/05_Diagrama_de_despliegue/Diagrama%20de%20despliegue%20v1.jpeg)
+
+
+**¿De qué trata el documento?**
+Es un Diagrama de Despliegue (elaborado en Visual Paradigm) que representa la arquitectura física y lógica del sistema de ventas All Campo, mostrando en qué equipos o servidores se instala cada parte del programa y cómo se comunican entre sí para funcionar.
+
+**Índice del documento:**
+Estación de trabajo (Cliente): Computador del usuario y navegador web donde se visualiza la pantalla del sistema.
+Servidor web: Equipo intermediario que procesa las peticiones mediante Apache y PHP.
+Servidor de base de datos: Equipo encargado de almacenar y gestionar toda la información en MySQL.
+Canales de comunicación: Protocolos de red que conectan los tres equipos (HTTP/HTTPS y TCP/IP).  
+
+**Resumen del documento**
+El diagrama busca explicar de forma visual dónde "vive" cada pieza del software del negocio y cómo viaja la información desde que un empleado hace clic en la pantalla hasta que se guarda un dato en el sistema. En lugar de tener todo mezclado sin orden, divide el funcionamiento del sistema en tres bloques físicos conectados en cadena:
+
+
 
 ### [DIAGRAMA DE DESPLIEGUE ALL CAMPO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/3bf34b1a01ea544ee16f0691bb50954c6f1e7ed5/Trimestre_3/05_Diagrama_de_despliegue/Despliegue%20All-%20Campo%20V2.png)
 
@@ -114,6 +146,8 @@ Este documento presenta la segunda versión del diagrama de despliegue del siste
 **2. Resumen del documento**
 
 Diseñar el código o las tablas no basta si no se tiene claro dónde va a correr cada parte del sistema y cómo se comunican los equipos entre sí. Esta versión 2 del diagrama de despliegue actualiza y afina la arquitectura física o de infraestructura del proyecto All Campo para reflejar con mayor precisión cómo operarán los componentes. Su principal aporte es ofrecer una vista clara y actualizada del entorno de despliegue, facilitando detectar dependencias críticas y planear mejor la puesta en marcha del sistema.
+
+recuerda que si quieres saber mas sobre este archivo puedes ingresar aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/3bf34b1a01ea544ee16f0691bb50954c6f1e7ed5/Trimestre_3/05_Diagrama_de_despliegue/Despliegue%20All-%20Campo%20V2.png>
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Diagrama de despliegue All Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/3bf34b1a01ea544ee16f0691bb50954c6f1e7ed5/Trimestre_3/05_Diagrama_de_despliegue/Despliegue%20All-%20Campo%20V2.png)
 #
