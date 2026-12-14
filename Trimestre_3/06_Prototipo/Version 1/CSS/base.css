@@ -1,0 +1,106 @@
+:root {
+  --green-900: #14532d;
+  --green-700: #15803d;
+  --green-600: #16a34a;
+  --green-100: #dcfce7;
+  --green-200: #bbf7d0;
+  --ink: #1e293b;
+  --muted: #64748b;
+  --soft: #94a3b8;
+  --line: #e2e8f0;
+  --bg: #f6f9fc;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2 { font-family: 'Outfit', 'Inter', sans-serif; }
+svg.i { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.hidden, [hidden] { display: none !important; }
+
+/* ========== LOGO (aquí se coloca la imagen) ========== */
+.logo-slot { position: relative; display: grid; place-items: center; overflow: hidden; background: rgba(255,255,255,.16); }
+.logo-slot img { width: 100%; height: 100%; object-fit: contain; padding: 18%; display: block; }
+.logo-slot.sm img { padding: 14%; }
+/* Se muestra mientras no haya imagen cargada */
+.logo-slot .ph { display: none; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 100%; height: 100%; color: rgba(255,255,255,.75); font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; border: 1.5px dashed rgba(255,255,255,.45); border-radius: inherit; }
+.logo-slot .ph svg { width: 22px; height: 22px; }
+.logo-slot.sm .ph span { display: none; }
+.logo-slot.sm .ph svg { width: 18px; height: 18px; }
+.logo-slot.empty img { display: none; }
+.logo-slot.empty .ph { display: flex; }
+
+/* =====================================================================
+   ACCESIBILIDAD GLOBAL (la aplica js/nav.js al cargar cualquier página)
+   -------------------------------------------------------------------
+   TAMAÑO DE LETRA: js/nav.js fija el tamaño base de <html> (100 % · 112.5 % · 125 %).
+   Todo el texto del sistema está en rem, así que escala completo.
+   Estas reglas son el respaldo por atributo.
+   ===================================================================== */
+html[data-fontsize="100"]   { font-size: 100%; }
+html[data-fontsize="112.5"] { font-size: 112.5%; }
+html[data-fontsize="125"]   { font-size: 125%; }
+
+/* ALTO CONTRASTE: <html data-contrast="high"> (y body.high-contrast).
+   Variables de base.css y de gestion.css; las de ventas.css / reportes.css / nav.css
+   están en css/nav.css, porque esas páginas no cargan base.css. */
+html[data-contrast="high"] {
+  --green-900: #052e16; --green-700: #0b4f22; --green-600: #0b4f22; --green-100: #e6f4ea; --green-200: #0b4f22;
+  --ink: #000000; --muted: #1f2937; --soft: #374151; --line: #000000; --bg: #ffffff;
+
+  --bg-surface: #ffffff; --bg-muted: #ffffff;
+  --primary-green: #0b4f22; --primary-green-hover: #063516; --primary-green-light: #e6f4ea; --primary-green-border: #0b4f22;
+  --text-dark: #000000; --text-gray: #1f2937; --text-light: #374151; --border-color: #000000;
+  --blue-accent: #003b8e; --blue-light: #ffffff; --blue-border: #003b8e;
+  --orange-accent: #7a3200; --orange-light: #fff7d6;
+  --red-accent: #8b0000; --red-light: #ffffff;
+}
+html[data-contrast="high"] body { background: #fff; color: #000; }
+
+/* Tarjetas, paneles y campos con borde marcado */
+html[data-contrast="high"] .panel,
+html[data-contrast="high"] .card-box,
+html[data-contrast="high"] .q-item,
+html[data-contrast="high"] .modal-card,
+html[data-contrast="high"] .kpi-card,
+html[data-contrast="high"] .calc-box,
+html[data-contrast="high"] .alert-pill,
+html[data-contrast="high"] .notice { border: 2px solid #000; box-shadow: none; }
+html[data-contrast="high"] input,
+html[data-contrast="high"] select,
+html[data-contrast="high"] textarea { border: 2px solid #000 !important; background: #fff; color: #000; }
+html[data-contrast="high"] th { background: #fff; color: #000; border-bottom: 2px solid #000; }
+html[data-contrast="high"] td { color: #000; border-bottom: 1px solid #000; }
+html[data-contrast="high"] .hello .date,
+html[data-contrast="high"] .p-head p,
+html[data-contrast="high"] .q-item small,
+html[data-contrast="high"] .page-title p,
+html[data-contrast="high"] .legend,
+html[data-contrast="high"] .bar .v,
+html[data-contrast="high"] .bar .d { color: #1f2937; }
+
+/* Botones */
+html[data-contrast="high"] .btn-sm,
+html[data-contrast="high"] .btn-secondary,
+html[data-contrast="high"] .pill-btn { border: 2px solid #000; color: #000; background: #fff; }
+html[data-contrast="high"] .btn-sm.primary,
+html[data-contrast="high"] .btn-primary,
+html[data-contrast="high"] .pill-btn.active { background: #0b4f22; border: 2px solid #000; color: #fff; box-shadow: none; }
+
+/* Tarjetas de color (KPIs): fondos oscuros para que el texto blanco cumpla el contraste */
+html[data-contrast="high"] .k-green  { background: #0b4f22; }
+html[data-contrast="high"] .k-purple { background: #4c1d95; }
+html[data-contrast="high"] .k-orange { background: #7a3200; }
+html[data-contrast="high"] .k-pink   { background: #8b0033; }
+html[data-contrast="high"] .k-blue   { background: #003b8e; }
+html[data-contrast="high"] .k-indigo { background: #1e0a4d; }
+html[data-contrast="high"] .kpi { border: 2px solid #000; }
+html[data-contrast="high"] .solid-card { border: 2px solid #000; }
+html[data-contrast="high"] .badge.admin,
+html[data-contrast="high"] .badge.emp { background: #fff; color: #000; border: 2px solid #000; }
+html[data-contrast="high"] .bar .b { background: #9ca3af; }
+html[data-contrast="high"] .bar.today .b { background: #0b4f22; }
+html[data-contrast="high"] .track { background: #d1d5db; }

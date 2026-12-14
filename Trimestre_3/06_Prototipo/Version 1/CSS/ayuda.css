@@ -1,0 +1,97 @@
+/* =====================================================================
+   All Campo · AYUDA  (ayuda.html)
+   Reutiliza las clases de la página de Ajustes (.hello, .page-stack, .panel, .p-head, .btn-sm…)
+   y solo agrega lo propio de Ayuda, con prefijo "ay-".
+   ===================================================================== */
+
+.ay-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Las secciones quedan por debajo de la barra fija al saltar con un enlace #ancla */
+.ay-sec, .ay-gloss dt { scroll-margin-top: 84px; }
+
+/* Índice de la página */
+.ay-chips { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+.ay-chips a { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 0.8125rem; font-weight: 600; color: #334155; text-decoration: none; }
+.ay-chips a:hover { background: var(--green-100); border-color: var(--green-200); color: var(--green-700); }
+
+/* Enlaces dentro de las tarjetas */
+.ay-link { color: var(--green-700); font-weight: 600; text-decoration: none; white-space: nowrap; background: none; border: 0; padding: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.ay-link:hover { text-decoration: underline; }
+.ay-link:focus-visible, .ay-chips a:focus-visible, .ay-faq summary:focus-visible { outline: 3px solid var(--green-600); outline-offset: 2px; border-radius: 6px; }
+
+/* Recorrido guiado */
+.ay-tour { margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.ay-tour p { flex: 1; min-width: 240px; font-size: 0.875rem; color: var(--muted); }
+
+/* Teclas */
+.ay-kbd { display: inline-block; min-width: 26px; padding: 2px 8px; border: 1px solid #cbd5e1; border-bottom-width: 2px; border-radius: 7px; background: #f8fafc; font: 600 0.75rem/1.5 ui-monospace, Menlo, Consolas, monospace; color: #334155; text-align: center; }
+.ay-plus { margin: 0 4px; color: var(--soft); font-size: 0.75rem; }
+
+/* Atajos */
+.ay-table { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 0.875rem; }
+.ay-table th { padding: 8px 8px; text-align: left; font-size: 0.6875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); }
+.ay-table td { padding: 12px 8px; border-bottom: 1px solid #eef2f6; vertical-align: top; color: #1e293b; }
+.ay-table tr:last-child td { border-bottom: 0; }
+.ay-table td.k { white-space: nowrap; }
+.ay-table td.k .ay-kbd + .ay-kbd { margin-left: 4px; }
+.ay-table td.go { white-space: nowrap; }
+.ay-table small { display: block; margin-top: 2px; font-size: 0.75rem; color: var(--muted); }
+.ay-note { margin-top: 12px; font-size: 0.75rem; color: var(--muted); }
+
+/* Glosario */
+.ay-gloss { margin-top: 12px; }
+.ay-gloss > div { padding: 14px 0; border-bottom: 1px solid #eef2f6; }
+.ay-gloss > div:last-child { border-bottom: 0; }
+.ay-gloss dt { font-family: 'Outfit', 'Inter', sans-serif; font-size: 1rem; font-weight: 700; color: #111c2e; }
+.ay-gloss dt:target { background: var(--green-100); border-radius: 6px; box-shadow: 0 0 0 4px var(--green-100); }
+.ay-gloss dd { margin-top: 4px; font-size: 0.875rem; line-height: 1.55; color: #475569; }
+.ay-gloss dd .ay-link { display: inline-block; margin-left: 4px; }
+
+/* Preguntas frecuentes */
+.ay-faq { margin-top: 12px; }
+.ay-faq details { border-bottom: 1px solid #eef2f6; }
+.ay-faq details:last-child { border-bottom: 0; }
+.ay-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 2px; font-weight: 600; font-size: 0.9375rem; color: #111c2e; cursor: pointer; list-style: none; }
+.ay-faq summary::-webkit-details-marker { display: none; }
+.ay-faq summary::after { content: ''; flex-shrink: 0; width: 8px; height: 8px; border-right: 2px solid #64748b; border-bottom: 2px solid #64748b; transform: rotate(45deg); transition: transform .15s; margin-right: 4px; }
+.ay-faq details[open] summary::after { transform: rotate(-135deg); }
+.ay-ans { padding: 0 2px 16px; font-size: 0.875rem; line-height: 1.6; color: #475569; }
+.ay-ans p + p, .ay-ans p + ol { margin-top: 8px; }
+.ay-ans ol { padding-left: 20px; }
+.ay-ans li + li { margin-top: 4px; }
+
+/* Contacto de soporte */
+.ay-contact { margin-top: 14px; display: grid; gap: 0; }
+.ay-contact > div { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #eef2f6; font-size: 0.875rem; }
+.ay-contact dt { color: var(--muted); }
+.ay-contact dd { color: #1e293b; font-weight: 600; text-align: right; word-break: break-word; }
+.ay-contact a { color: var(--green-700); text-decoration: none; }
+.ay-contact a:hover { text-decoration: underline; }
+.ay-tips { margin-top: 14px; font-size: 0.8438rem; color: var(--muted); }
+.ay-tips b { color: #1e293b; }
+.ay-tips ul { margin: 6px 0 0 20px; }
+.ay-tips li + li { margin-top: 3px; }
+.ay-lead { margin-top: 12px; font-size: 0.875rem; color: #475569; line-height: 1.55; }
+
+/* Móvil: la tabla de atajos se apila */
+@media (max-width: 640px) {
+  .ay-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ay-table, .ay-table tbody, .ay-table tr, .ay-table td { display: block; width: 100%; }
+  .ay-table tr { padding: 12px 0; border-bottom: 1px solid #eef2f6; }
+  .ay-table tr:last-child { border-bottom: 0; }
+  .ay-table td { padding: 2px 0; border: 0; }
+  .ay-table td.k, .ay-table td.go { white-space: normal; }
+}
+
+/* ---------- Alto contraste ---------- */
+html[data-contrast="high"] .ay-chips a { border: 2px solid #000; color: #000; background: #fff; }
+html[data-contrast="high"] .ay-chips a:hover { background: #0b4f22; color: #fff; }
+html[data-contrast="high"] .ay-link, html[data-contrast="high"] .ay-contact a { color: #0b4f22; text-decoration: underline; }
+html[data-contrast="high"] .ay-kbd { border: 2px solid #000; background: #fff; color: #000; }
+html[data-contrast="high"] .ay-tour p, html[data-contrast="high"] .ay-note, html[data-contrast="high"] .ay-table th, html[data-contrast="high"] .ay-table small,
+html[data-contrast="high"] .ay-gloss dd, html[data-contrast="high"] .ay-ans, html[data-contrast="high"] .ay-contact dt, html[data-contrast="high"] .ay-tips,
+html[data-contrast="high"] .ay-lead { color: #1f2937; }
+html[data-contrast="high"] .ay-table td, html[data-contrast="high"] .ay-gloss > div, html[data-contrast="high"] .ay-faq details, html[data-contrast="high"] .ay-contact > div { border-color: #000; }
+html[data-contrast="high"] .ay-faq summary, html[data-contrast="high"] .ay-gloss dt { color: #000; }
+html[data-contrast="high"] .ay-faq summary::after { border-color: #000; }
+html[data-contrast="high"] .ay-gloss dt:target { background: #000; color: #fff; box-shadow: 0 0 0 4px #000; }
