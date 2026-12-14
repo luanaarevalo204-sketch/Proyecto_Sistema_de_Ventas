@@ -1,0 +1,22 @@
+/* BOOTSTRAP 5: ajustes para conservar la identidad All-Campo */
+:root{--bs-success-rgb:21,128,61;--bs-danger-rgb:185,28,28;--bs-warning-rgb:245,158,11;--bs-link-color-rgb:21,128,61}
+/* Modales */
+.modal.modal-overlay{background:none;backdrop-filter:none;z-index:1055}
+.modal-backdrop{--bs-backdrop-bg:#0f172a;--bs-backdrop-opacity:.45}
+.modal-dialog{max-width:560px}
+.modal-header h2,.modal-header p{margin-bottom:0}
+.btn-close{flex:none}
+/* Formularios */
+.form-select{padding-right:2.25rem}
+.form-group .form-control,.form-group .form-select{width:100%}
+.ac-req::after{content:" (obligatorio)";color:#b91c1c;font-weight:400;font-size:.85em}
+/* Alertas */
+.ac-alert{position:fixed;top:84px;left:50%;transform:translateX(-50%);width:min(440px,92vw);margin:0;z-index:1100;text-align:center;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+.ac-alert[hidden]{display:none}
+/* El reset global del proyecto anula espaciados de Bootstrap: se restauran */
+.modal .modal-dialog{margin:1.75rem auto;padding:0 .5rem}
+.modal .row>*{padding:0 8px}
+.modal .row{margin:-12px -8px 0}
+.modal .row>*{margin-top:12px}
+.badge.rounded-pill{padding:.4em .75em}
+.ac-alert.alert{padding:12px 16px}

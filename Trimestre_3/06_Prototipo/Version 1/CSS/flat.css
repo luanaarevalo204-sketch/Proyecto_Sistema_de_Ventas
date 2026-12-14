@@ -1,0 +1,12 @@
+/* =====================================================================
+   All Campo · SIN BORDES REDONDEADOS (excepto botones)
+   Se carga al final en todas las páginas. Los botones (<button>, .btn, .btn-sm,
+   [class*="btn"], .btn-close) conservan su radio; los interruptores (.sw), casillas
+   y radios nativos también. Todo lo demás (tarjetas, campos, insignias, modales,
+   avisos, avatares, tablas, etc.) queda con esquinas rectas.
+   ===================================================================== */
+:where(*):not(button, .btn, .btn-sm, .btn-close, [class*="btn"], [role="button"], .sw, .sw *, .form-check-input, input[type="radio"], input[type="checkbox"], input[type="button"], input[type="submit"], input[type="reset"]),
+:where(*):not(button, .btn, .btn-sm, .btn-close, [class*="btn"], [role="button"], .sw, .sw *, .form-check-input, input[type="radio"], input[type="checkbox"], input[type="button"], input[type="submit"], input[type="reset"])::before,
+:where(*):not(button, .btn, .btn-sm, .btn-close, [class*="btn"], [role="button"], .sw, .sw *, .form-check-input, input[type="radio"], input[type="checkbox"], input[type="button"], input[type="submit"], input[type="reset"])::after {
+  border-radius: 0 !important;
+}
