@@ -469,7 +469,31 @@ A partir de ese flujo general, el documento desglosa cinco subprocesos detallado
 
 ## 04_especificacion_requerimientos
 
-luana: plantilla iso version 1
+### [DOCUMENTO IEEE ALL CAMPO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/720dd600f074e5932f49fae93bc13045d71f36a8/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V1.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es una guía de plantillas de ingeniería de requisitos basada en la norma ISO/IEC/IEEE 29148:2011 (versión 1.0, SENA, julio de 2026) que incluye textos adaptados al caso del supermercado All-Campo (junto con ejemplos ilustrativos de plantilla). Sirve para documentar de forma ordenada qué necesita el negocio, qué debe hacer el sistema y qué debe cumplir el software.
+
+***Índice del documento:***
+
+- Introducción (sección 1): Propósito, alcance, normas de referencia (ISO/IEC/IEEE 29148:2011, 15288:2008 y 12207:2008) y convenciones de formato.   
+
+- Requisitos de Interesados - StRS (sección 2): Propósito y alcance del negocio, interesados, ambiente, metas SMART, requisitos de usuario y restricciones.   
+
+- Requisitos del Sistema - SyRS y Software - SRS (secciones 3 y 4): Requisitos funcionales y no funcionales, interfaces, seguridad, verificación y detalles técnicos del software.   
+
+- Anexos y herramientas (sección 5): Atributos de requisitos, matriz de trazabilidad, checklist de calidad, redacción y glosario.
+
+**Resumen del documento**
+
+El documento reúne un conjunto de plantillas estandarizadas bajo la norma ISO/IEC/IEEE 29148:2011 para guiar la ingeniería de requisitos en proyectos de software, combinando instrucciones, espacios por completar y ejemplos —muchos ya redactados sobre el Sistema de Ventas para All-Campo—.   
+
+En la Especificación de Requisitos de Interesados (StRS) se aborda la necesidad de reemplazar el registro manual en All-Campo por un sistema que agilice ventas, gestione productos, genere facturas y apoye decisiones. Incluye roles como administrador, cajero, clientes, empleados y subjefe; el entorno físico, tecnológico y normativo (como la Ley 1581 de 2012 y estándares del SENA); metas medibles (por ejemplo, 90% de registros digitalizados y 80% menos errores en 6 meses, o menos de 2 minutos por venta) y requisitos de usuario (UR-001 a UR-006).   
+
+En la Especificación de Requisitos del Sistema (SyRS) y la Especificación de Requisitos de Software (SRS) se traducen esas necesidades en requisitos funcionales (SYS-FR-001 a SYS-FR-023, como gestión de usuarios, productos, existencias con alertas de bajo stock, envases retornables, ventas, pagos en efectivo/Nequi/Daviplata, anulaciones, reportes y PQRS), requisitos no funcionales (SYS-RNF-001 a SYS-RNF-010), interfaces, seguridad, verificación y especificaciones técnicas del software (como login, API, base de datos, confiabilidad, mantenibilidad y portabilidad). Finalmente, la sección de Anexos entrega herramientas de control como tabla de atributos, matriz de trazabilidad, checklist de calidad, estructura de redacción (evitando términos ambiguos) y glosario. (Cabe señalar que el documento conserva fragmentos de ejemplo de plantilla que no corresponden a All-Campo, como menciones a "SABIKE" o alquiler de bicicletas, y algunas diferencias de alcance entre secciones, como el control de inventario o envases frente a apartados de "fuera del alcance", algo habitual en borradores de plantilla antes de depurarlos.) 
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/720dd600f074e5932f49fae93bc13045d71f36a8/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V1.pdf)
 
 ### [DOCUMENTO IEEE ALL CAMPO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
