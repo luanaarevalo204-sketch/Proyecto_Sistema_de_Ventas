@@ -583,7 +583,7 @@ Finalmente, incluye un diagrama de casos de uso en Visual Paradigm (dividido ent
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Proyecto versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/dc31d3f4deffa82299993372e6bb0fb2ae248c96/Trimestre_2/01_caracterizacion_proyecto/Proyecto%20v2.pdf)
 
-### [**Presentación version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_2/01_caracterizacion_proyecto/Proyecto%20V3.pdf)
+### [Presentación version 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_2/01_caracterizacion_proyecto/Proyecto%20V3.pdf)
 
 **¿De qué trata el documento?**
 Este documento es la presentación de diseño y análisis técnico (V3) del Sistema de Ventas para el supermercado All-Campo, ubicado en Rafael Uribe. Su propósito principal es mostrar de forma visual y estructurada cómo funcionará la plataforma digital, avanzando desde la definición de sus requisitos hasta el diseño gráfico de sus pantallas (mockups).
