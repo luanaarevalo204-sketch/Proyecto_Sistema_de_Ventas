@@ -71,7 +71,27 @@ Finalmente, explica que un sistema de información soluciona estos inconveniente
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas enfocadas a la problematica versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
-juan pablo: modulo inventarios version 1
+### [Preguntas modulo de inventarios version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un documento de investigación del proyecto del programa Tecnólogo en Análisis y Desarrollo de Software (SENA CEET, Ficha 3411004), con fecha 11/05/2026 y bajo la instrucción de Paola Tatiana Tovar Rugeles, que reúne preguntas sobre sistemas de información de inventario junto con una explicación y referencias. Su propósito es indagar cómo se manejan hoy los productos y las ventas, y explicar cómo un sistema automatizado ayuda a organizar el control de existencias.
+
+*Índice del documento:*
+
+* Encabezado académico y preguntas sobre sistemas de información de inventario.
+* Explicación del funcionamiento y aportes de un sistema de ventas e inventario.
+* Referencias académicas y empresariales de respaldo[cite: 61].
+
+**2.Resumen del documento**
+
+El problema central que expone el documento es que muchos negocios realizan el control de productos y ventas manualmente en cuadernos u hojas de cálculo, lo que provoca errores frecuentes, pérdida de información, dificultades para consultar datos antiguos y falta de claridad en las existencias[cite: 61].
+
+El contenido plantea preguntas para conocer cómo se revisan los inventarios, qué fallas ocurren al registrar ventas a mano, qué funciones se desearían y qué tan útil sería consultar datos desde un computador o celular, complementado con una explicación sobre el control de entradas y salidas de mercancía en tiempo real[cite: 61].
+
+Como beneficio o solución clave, un sistema automatizado facilita registrar productos, actualizar el inventario al instante, generar reportes, reducir pérdidas por errores humanos y tomar decisiones más rápidas y seguras sobre compras y ganancias[cite: 61].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de inventarios versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
 
 
 ### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
