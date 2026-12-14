@@ -42,7 +42,7 @@ Este archivo contiene la imagen o captura visual de la primera versión del mode
 No siempre es necesario abrir una herramienta especializada de bases de datos para revisar cómo están conectadas las tablas del sistema. Esta imagen del modelo relacional (versión 1) ofrece una vista directa y accesible de toda la estructura de datos del proyecto All Campo, facilitando las revisiones en equipo y las sustentaciones académicas. Su principal aporte es brindar un respaldo visual claro e inmediato que complementa al archivo editable del modelo relacional.
 
 Si deseas saber más sobre este documento, lo puedes encontrar aquí: [Diagrama modelo relacional All Campo versión 1 (imagen)](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/7104a76cd3885ec914ad3c0ca7cab51b9ab3ed65/Trimestre_3/03_Modelo_Relacional/modelo%20relacional/Modelo%20Relacional%20All%20campo%20(imagen)%20V1.png)
-#
+
 ### Diccionario de datos 
 
 ### [DICCIONARIO DE DATOS ALL CAMPO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/a0a878902b680731b65f13e342f3dec8b217653c/Trimestre_3/03_Modelo_Relacional/diccionario%20de%20datos/Dicc.AllCampo%20V1.html)
