@@ -21,7 +21,7 @@ Cuando varios empleados participan en la operación diaria, es fundamental tener
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
-### [Ficha técnica jefe y subjefe versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
+### [FICHA TÉCNICA JEFE Y SUBJEFE VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
 
 **1.¿De qué trata el documento?**
 
@@ -44,9 +44,40 @@ Como beneficio o solución clave, contar con un sistema que ordene los registros
 
 *Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Ficha técnica jefe y subjefe versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
 
-sofia: ficha tecnica entrevista version 1
+### [FICHA TECNICA ENTREVISTA VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
 
-sofia: ficha tecnica empleado y empleado version 2
+**¿De qué trata el documento?**
+Este documento es una Ficha Técnica de Diagnóstico Empresarial realizada a partir de una entrevista con José Gustavo Barragán, jefe del Supermercado All Campo (un negocio con 12 años de trayectoria). Su propósito principal es documentar a fondo cómo opera actualmente el establecimiento en todas sus áreas y detectar sus fallas para definir qué necesita exactamente el nuevo sistema digital.
+
+**Índice del documento**
+- Perfil del negocio (Secciones 1 a 3): Datos generales del supermercado, productos que vende y organización de su equipo de trabajo.
+- Operación diaria (Secciones 4 a 8): Descripción detallada de cómo manejan actualmente la caja, los cuadernos de registro, el inventario, los envases retornables y las cuentas financieras.
+- Diagnóstico y solución (Secciones 9 y 10): Resumen de los 8 problemas principales detectados y los requerimientos que deberá cumplir el sistema propuesto.
+- Cuestionario de entrevista (Sección 11): Registro completo de las preguntas y respuestas divididas en 6 áreas operativas.
+
+**Resumen del documento**
+
+El documento recoge los resultados de una entrevista exhaustiva que demuestra que el Supermercado All Campo funciona de manera totalmente manual (usando cuadernos, hojas sueltas y memoria), lo que genera descuadres diarios en caja, cobros distintos por memorizar precios, inventario controlado "a ojo" y cierres de cuentas que toman hasta hora y media. **A partir de este diagnóstico, establece una lista de requerimientos clave para el sistema digital (como catálogo con precios unificados, control de inventario, registro por empleado y integración de pagos con Nequi y Daviplata). En conclusión, sirve como la evidencia base para justificar la construcción del software, buscando ahorrar tiempo operativo, evitar pérdidas de dinero y darle al dueño visibilidad real sobre sus ganancias.**
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf>
+
+
+### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+
+**¿De qué trata el documento?**
+Este documento es una Ficha Técnica de Encuesta para Empleados que compara las respuestas de dos trabajadores del Supermercado All Campo (Camilo Salazar y Diana Reyes). Su propósito es conocer desde la perspectiva del personal de caja cuáles son las mayores dificultades, errores y riesgos que enfrentan en su trabajo diario al operar sin un sistema digital.
+
+**Índice del documento**
+- Identificación: Datos básicos y antigüedad de los dos empleados encuestados.
+- Operación de cobros e inventario (Secciones 1 a 3): Manejo de caja en horas pico, aprendizaje de precios de memoria y búsqueda de mercancía en bodega.
+- Control de dinero y envases (Secciones 4 a 6): Descuadres al compartir caja, gestión de fianzas de cerveza, comprobantes digitales falsos y registro de adelantos.
+- Turnos y convivencia (Sección 7): Comunicación de horarios, roces entre compañeros por falta de dinero y necesidades de mejora.
+
+**Resumen del documento**
+
+El documento refleja el estrés y la desorganización que sufren los empleados al cobrar de memoria o con calculadora, ya que comparten la misma caja sin registros individuales y deben lidiar con precios inconsistentes, comprobantes falsos de Nequi o Daviplata, y adelantos de sueldo que no quedan anotados. **Ante el temor de que falte dinero en la reserva y se generen roces o injusticias por no poder probar quién cobró bien, ambos trabajadores coinciden en pedir mayor organización y un registro digital automático al cierre de su turno. En conclusión, esta encuesta demuestra desde el punto de vista operativo por qué el personal necesita urgentemente una herramienta que respalde su trabajo diario.**
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf>
 
 ### [FICHA TECNICA JEFE & SUBJEFE VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V2.pdf)
 
