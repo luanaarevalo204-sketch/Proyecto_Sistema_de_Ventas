@@ -77,4 +77,20 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
-sofia: recoleccion de informacion_subjefe
+### [RECOLECCIÓN DE INFORMACIÓN SUBJEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+
+**¿De qué trata el documento?**
+Este documento es el cuestionario de recolección de información diligenciado por John Guerrero Torres, subjefe del Supermercado All Campo. Su propósito principal es conocer desde el punto de vista administrativo cómo funciona el negocio en su día a día e identificar sus fallas operativas para diseñar un sistema digital que proteja el dinero y facilite el trabajo del equipo.  
+
+**Índice del documento**
+- Datos generales: Información de contacto del subjefe, antigüedad del negocio (38 meses) y cantidad de empleados (5).
+- Operación y catálogo (Secciones 1 y 2): Cobros con calculadora, revisión manual de pagos digitales y consulta de precios llamando al jefe.
+- Finanzas e inventario (Secciones 3 y 4): Conteo manual de ganancias, control de mercancía "a ojo" y préstamos de envases sin anotar.
+- Flujo de dinero y turnos (Secciones 5 y 6): Registro de deudas en cuaderno, horarios por WhatsApp y supervisión de caja mediante cámaras.
+
+**Resumen del documento**
+
+El documento muestra que el supermercado opera sin herramientas digitales, dependiendo de cuadernos, calculadoras manuales, la memoria del jefe para los precios y las cámaras de seguridad para investigar descuadres o reclamos. Además, evidencia fallas como no anotar los préstamos de envases de cerveza ni hacer conteos de caja al cambiar de turno, lo que genera errores al dar el cambio y demoras al revisar pagos de Nequi o Daviplata. **En conclusión,** el subjefe señala que contar con un sistema que agilice la atención en caja, facilite los pedidos y registre exactamente qué empleado hizo cada movimiento aumentaría la seguridad y la confianza de todo el equipo.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf>
+
