@@ -21,10 +21,31 @@ Cuando varios empleados participan en la operación diaria, es fundamental tener
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aqui:* [ficha tecnica empleado y empleado versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
-juan pablo: ficha tecnica jefe y subjefe version 1
+### [FICHA TÉCNICA JEFE Y SUBJEFE VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es un instrumento de diagnóstico operacional y financiero aplicado a dos perfiles de jefe y subjefe del Supermercado All Campo para recolectar información sobre cómo funciona el negocio en su día a día[cite: 55]. Su propósito es conocer de primera mano cómo se manejan la caja, los productos, las cuentas, los faltantes y el personal para detectar fallas y orientar la solución del proyecto[cite: 55, 56, 57, 58, 59].
+
+*Índice del documento:*
+
+* Identificación del establecimiento y operación actual en caja y cobros[cite: 55, 56, 57].
+* Registro y catálogo de productos, y consolidación y decisiones financieras[cite: 57, 58].
+* Consulta de faltantes, control de envases, flujo de efectivo y egresos[cite: 58, 59].
+* Balance de cuentas, turnos, seguridad y manejo del personal[cite: 59].
+
+**2.Resumen del documento**
+
+El problema central que deja ver el documento es que gran parte del control diario del supermercado depende de cuadernos, hojas sueltas, cálculos mentales o con calculadora, memoria y revisiones manuales o en cámaras[cite: 56, 57, 58, 59]. Esta forma de operar provoca errores al dar el cambio, confusiones con pagos digitales, demoras al buscar precios sin etiqueta, compras repetidas por falta de claridad en el inventario y dificultades para saber con exactitud qué pasa con el dinero y las ganancias[cite: 56, 57, 58, 59].
+
+A través de seis bloques de preguntas respondidas por dos encargados del negocio, el documento evalúa cómo se cobra y se cierra la caja, qué datos se piden para los productos, cómo se revisan las cuentas diarias, qué pasa con los envases retornables, cómo se registran los pagos a proveedores y retiros, y cómo se organizan los turnos y la seguridad[cite: 56, 57, 58, 59].
+
+Como beneficio o solución clave, contar con un sistema que ordene los registros, agilice la consulta de precios y datos, facilite los reportes visuales y lleve un control más claro de las operaciones ayuda a reducir errores, ahorrar tiempo al cuadrar cuentas y dar mayor confianza en el manejo diario del supermercado[cite: 56, 57, 58, 59].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Ficha técnica jefe y subjefe versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/d1379fdcdd50126b07966ae85c68d74643d3301c/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo-jefe%26subjefe_V1.pdf)
 
 
-### [**Ficha tecnica entrevista version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
+ ### [FICHA TECNICA ENTREVISTA VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf) 
 
 **¿De qué trata el documento?**
 Este documento es una Ficha Técnica de Diagnóstico Empresarial realizada a partir de una entrevista con José Gustavo Barragán, jefe del Supermercado All Campo (un negocio con 12 años de trayectoria). Su propósito principal es documentar a fondo cómo opera actualmente el establecimiento en todas sus áreas y detectar sus fallas para definir qué necesita exactamente el nuevo sistema digital.
@@ -41,9 +62,7 @@ El documento recoge los resultados de una entrevista exhaustiva que demuestra qu
 
 Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_AllCampo_entrevista_V1.pdf>
 
-
-sofia: ficha tecnica empleado y empleado version 2
-### [**Ficha tecnica empleado y empleado version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
+ ### [FICHA TECNICA EMPLEADOS & EMPLEADO VERSIÓN 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/Fichas_tecnicas/Ficha_Tecnica_Empleados%26Empleado_V1.pdf)
 
 **¿De qué trata el documento?**
 Este documento es una Ficha Técnica de Encuesta para Empleados que compara las respuestas de dos trabajadores del Supermercado All Campo (Camilo Salazar y Diana Reyes). Su propósito es conocer desde la perspectiva del personal de caja cuáles son las mayores dificultades, errores y riesgos que enfrentan en su trabajo diario al operar sin un sistema digital.
@@ -138,7 +157,7 @@ El problema central que aborda este cuestionario es la dependencia de métodos m
 
 Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20usuarios_V1-%20%20Maldonado%20Sofia.docx>
 
-
+.
 
 ### [PREGUNTAS MÓDULO DE VENTAS VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
@@ -161,7 +180,29 @@ Para que el módulo de ventas funcione bien en la operación diaria del supermer
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de ventas versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
 
-juan pablo: preguntas modulo reportes version 1
+
+### [PREGUNTAS MODULO DE REPORTES VERSION 1] (https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un listado de preguntas de levantamiento de información elaborado por Juan Álvarez para diseñar el módulo de reportes del proyecto, apoyado en la guía de construcción de sistemas de información estadística. Su propósito es conocer cómo se elaboran hoy los reportes en el negocio, qué fallas tienen y qué funciones se necesitan en el nuevo sistema.
+
+*Índice del documento:*
+
+* Situación actual, frecuencia y herramientas de los reportes.
+* Dificultades, errores o pérdida de información en reportes anteriores.
+* Datos clave, indicadores, filtros, gráficos y expectativas del nuevo módulo[cite: 60].
+
+**2.Resumen del documento**
+
+El problema central que aborda el documento es saber cómo se generan hoy los reportes y qué dificultades o errores ocurren al hacerlo, especialmente cuando se depende de procesos manuales o herramientas básicas en lugar de un sistema organizado.
+
+El cuestionario evalúa qué reportes se usan, cada cuánto se revisan, qué áreas requieren más información estadística, qué datos y estadísticas son más importantes y qué filtros, gráficos o generación automática convendría incluir en el nuevo módulo[cite: 60].
+
+Como beneficio o solución clave, estas preguntas permiten diseñar un módulo de reportes enfocado en lo que realmente necesita el negocio para consultar información confiable, ahorrar tiempo y tomar mejores decisiones de forma sencilla[cite: 60].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:*  
+(https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
 
 ### [PREGUNTAS ENFOCADAS A LA PROBLEMATICA VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b262cc57e744af16ea99cccebced548d66b3e6a5/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
@@ -187,7 +228,28 @@ Finalmente, explica que un sistema de información soluciona estos inconveniente
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas enfocadas a la problematica versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
-juan pablo: modulo inventarios version 1
+
+### [PREGUNTAS MÓDULO DE INVENTARIO VERSIÓN 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un documento de investigación del proyecto del programa Tecnólogo en Análisis y Desarrollo de Software (SENA CEET, Ficha 3411004), con fecha 11/05/2026 y bajo la instrucción de Paola Tatiana Tovar Rugeles, que reúne preguntas sobre sistemas de información de inventario junto con una explicación y referencias. Su propósito es indagar cómo se manejan hoy los productos y las ventas, y explicar cómo un sistema automatizado ayuda a organizar el control de existencias.
+
+*Índice del documento:*
+
+* Encabezado académico y preguntas sobre sistemas de información de inventario.
+* Explicación del funcionamiento y aportes de un sistema de ventas e inventario.
+* Referencias académicas y empresariales de respaldo[cite: 61].
+
+**2.Resumen del documento**
+
+El problema central que expone el documento es que muchos negocios realizan el control de productos y ventas manualmente en cuadernos u hojas de cálculo, lo que provoca errores frecuentes, pérdida de información, dificultades para consultar datos antiguos y falta de claridad en las existencias[cite: 61].
+
+El contenido plantea preguntas para conocer cómo se revisan los inventarios, qué fallas ocurren al registrar ventas a mano, qué funciones se desearían y qué tan útil sería consultar datos desde un computador o celular, complementado con una explicación sobre el control de entradas y salidas de mercancía en tiempo real[cite: 61].
+
+Como beneficio o solución clave, un sistema automatizado facilita registrar productos, actualizar el inventario al instante, generar reportes, reducir pérdidas por errores humanos y tomar decisiones más rápidas y seguras sobre compras y ganancias[cite: 61].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de inventarios versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
 
 
 ### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
@@ -210,7 +272,8 @@ A medida que avanza el análisis del proyecto, las primeras preguntas suelen req
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas formularios versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
 
-### [**Preguntas version 3**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
+
+### [PREGUNTAS FORMULARIOS VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V3.pdf)
 
 **¿De qué trata el documento?**
 Este documento es el banco completo de cuestionarios (formularios de encuesta y entrevista) diseñados para recolectar información en el supermercado All-Campo. Su propósito principal es diagnosticar a fondo todas las fallas operativas del negocio desde dos puntos de vista distintos: la administración (jefe y subjefe) y el personal operativo (empleados).   
@@ -227,10 +290,10 @@ Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://gith
 
 
 
-
 ### Entrevista
 
 luana: entrevista parte 1,2 y 3
+
 
 ### [RECOLECCIÓN DE INFORMACIÓN-EMP](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f1dda88e29d7b2af9da5e179e8e10ee2075e3703/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
@@ -258,7 +321,27 @@ A la hora de cuadrar, Diana deja el dinero al terminar su jornada y señala que 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [recoleccion de informacion-emp](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f1dda88e29d7b2af9da5e179e8e10ee2075e3703/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
-juan pablo: recoleccion de informacion_emp
+### [RECOLECCIÓN DE INFORMACIÓN - EMP] ( https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es un formulario de recolección de información respondido por un empleado del Supermercado All-Campo (Camilo Salazar, con 5 meses de antigüedad) con fines académicos y confidenciales del SENA. Su propósito es conocer cómo es el trabajo diario en el negocio sin un sistema, detectando dificultades en caja, precios, mercancía, envases, pagos y turnos.
+
+*Índice del documento:*
+
+* Identificación, día a día en caja y catálogo o precios de memoria.
+* Cuentas y cuadres de caja, mercancía faltante y envases de cerveza.
+* Medios digitales, salidas de efectivo, personal, turnos y cierre del cuestionario[cite: 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72].
+
+**2.Resumen del documento**
+
+El problema central que muestra el formulario es que las operaciones diarias del supermercado se manejan con registros en cuadernos, cálculos en calculadora o de memoria, y acuerdos verbales o por WhatsApp, mientras varias personas comparten la misma caja[cite: 63, 64, 65, 66, 67, 68, 69, 70, 71, 72]. Esto genera estrés en horas pico, confusión de precios, diferencias entre empleados, dificultad para comprobar de quién fue un error o un descuadre de caja, búsquedas lentas en bodega, confusiones con envases retornables y riesgos con comprobantes de pago digital o adelantos sin registro[cite: 63, 64, 65, 66, 67, 68, 69, 70, 71, 72].
+
+El cuestionario evalúa cómo se cobra, se da el cambio y se cierra la caja al final del día, cómo se aprenden y consultan los precios o faltantes, cómo se manejan los depósitos de envases, los cobros por Nequi o Daviplata, los pagos o adelantos, y cómo se organizan los turnos y la orientación a compañeros nuevos[cite: 63, 64, 65, 66, 67, 68, 69, 70, 71, 72].
+
+Como beneficio o solución clave, el empleado destaca la necesidad de tener mayor organización y un registro personal de sus ventas al cierre del día, lo cual ayudaría a respaldar mejor su trabajo, evitar malentendidos por el dinero compartido y atender con mayor tranquilidad[cite: 67, 71, 72].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Recolección de información empleado](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
 
 ### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
@@ -281,7 +364,8 @@ Quien lidera la jefatura o administración necesita tener claridad sobre el movi
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Recolección de información jefe](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
 
-### [**Recoleccion de informacion_subjefe**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
+ 
+### [RECOLECCIÓN DE INFORMACIÓN SUBJEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf)
 
 **¿De qué trata el documento?**
 Este documento es el cuestionario de recolección de información diligenciado por John Guerrero Torres, subjefe del Supermercado All Campo. Su propósito principal es conocer desde el punto de vista administrativo cómo funciona el negocio en su día a día e identificar sus fallas operativas para diseñar un sistema digital que proteja el dinero y facilite el trabajo del equipo.  
@@ -297,4 +381,3 @@ Este documento es el cuestionario de recolección de información diligenciado p
 El documento muestra que el supermercado opera sin herramientas digitales, dependiendo de cuadernos, calculadoras manuales, la memoria del jefe para los precios y las cámaras de seguridad para investigar descuadres o reclamos. Además, evidencia fallas como no anotar los préstamos de envases de cerveza ni hacer conteos de caja al cambiar de turno, lo que genera errores al dar el cambio y demoras al revisar pagos de Nequi o Daviplata. **En conclusión,** el subjefe señala que contar con un sistema que agilice la atención en caja, facilite los pedidos y registre exactamente qué empleado hizo cada movimiento aumentaría la seguridad y la confianza de todo el equipo.
 
 Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/02_Levantamiento_informacion/entrevistas/Docs_Recoleccion_de_informacion-Sub%20.pdf>
-
