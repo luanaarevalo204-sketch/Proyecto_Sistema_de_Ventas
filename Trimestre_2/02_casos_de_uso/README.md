@@ -4,7 +4,24 @@
 
 Juan Pablo: casos de uso extendido version 1
 
-Sofia: casos de uso extendidos version 2
+### [**Casos de uso extendidos version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_Uso_extendidos_Sistema_Ventas_All_Campo%20V2.pdf)
+
+**¿De qué trata el documento?**
+Este documento es la especificación técnica de los Casos de Uso Extendidos (del CU-001 al CU-023) del Sistema de Ventas All Campo. Su propósito principal es describir paso a paso cómo interactúan los distintos usuarios (administrador, cajero y encargado de inventario) con cada función de la plataforma, estableciendo qué ocurre en el flujo normal y cómo responde el sistema ante posibles errores o excepciones.
+
+**Índice del documento**
+- Usuarios y acceso (CU-001 a CU-005): Registro de personal, inicio y cierre de sesión, recuperación de contraseña y actualización de datos.
+- Productos e inventario (CU-006 a CU-009): Creación, edición y baja de productos, junto con el control de entrega y devolución de envases retornables.
+- Proveedores y descuentos (CU-010 a CU-011): Registro de proveedores y configuración de promociones o descuentos.
+- Ventas, compras y devoluciones (CU-012 a CU-019): Proceso de cobro en caja, cálculo de totales, compras y pagos a proveedores, cambios de mercancía y anulación de ventas.
+- Reportes y cierre (CU-020 a CU-023): Generación de informes, visualización de estadísticas, exportación a PDF o Excel y arqueo de cierre de caja.
+
+**Resumen del documento**
+El documento traduce los requisitos del sistema en instrucciones detalladas de funcionamiento, definiendo qué condiciones se necesitan antes de cada tarea, los pasos exactos para completarla y qué hacer si algo falla (como datos duplicados, falta de inventario o errores de cobro). **En conclusión,** sirve como el manual técnico de comportamiento del software para asegurar que los desarrolladores construyan cada módulo sin ambigüedades, cubriendo desde el acceso seguro hasta el cuadre final de caja.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_Uso_extendidos_Sistema_Ventas_All_Campo%20V2.pdf>
+
+
 
 ### [CASOS DE USO EXTENDIDOS VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4b1a5ae74246aad2a5a5997a378e1eb197d93fa9/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_uso_Extendidos_Sistema_Ventas_All-Campo%20V3.pdf)
 
@@ -26,7 +43,23 @@ No basta con saber qué funciones tendrá el sistema; también es necesario desc
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Casos de uso extendidos versión 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4b1a5ae74246aad2a5a5997a378e1eb197d93fa9/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_uso_Extendidos_Sistema_Ventas_All-Campo%20V3.pdf)
 
-Sofia: casos de uso extendidos version 4
+
+### [**Casos de uso extendidos version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos%20de%20Uso%20Extendidos%20Sistemas%20de%20venta%20All%20-%20Campo%20V4%20.pdf)
+
+**¿De qué trata el documento?**
+Este documento es la versión actualizada (V4 / Versión 2.0) de la documentación técnica de Casos de Uso Extendidos (del CU-001 al CU-036) del Sistema de Ventas All Campo. Su propósito principal es detallar paso a paso todas las interacciones entre los usuarios y la plataforma, organizando ahora las funciones por módulos e incorporando nuevos controles administrativos y de auditoría.
+
+**Índice del documento**
+- Módulo 1: Gestionar Usuarios (CU-001 a CU-008): Control de acceso, inicio y cierre de sesión, recuperación de claves, perfiles, contratos laborales y programación de turnos.
+- Módulo 2: Gestionar Productos y Proveedores (CU-009 a CU-023): Catálogo de artículos, márgenes de ganancia, envases retornables, compras, pagos, devoluciones y descuentos de proveedores.
+- Módulo 3: Operaciones de Venta y Caja (CU-024 a CU-034): Promociones, registro de ventas, métodos de cobro, actualización automática de inventario, retiros administrativos, anulaciones, cierre de caja, pago de turnos y autorizaciones especiales.
+- Módulo 4: Generar Reportes (CU-035 a CU-036): Registro automático de auditoría interna, generación de reportes estadísticos y exportación a PDF o Excel.
+
+**Resumen del documento**
+El documento amplía a 36 funcionalidades el comportamiento detallado del software para cubrir por completo la operación del supermercado, definiendo qué requisitos previos, pasos normales y manejo de errores tiene cada tarea. *A diferencia de la versión anterior, integra procesos clave de control interno como contratos y turnos de empleados, cálculo automático de precios según margen de ganancia, autorizaciones del administrador para acciones delicadas y un historial de auditoría inmodificable. En conclusión, funciona como el plano técnico definitivo para guiar el desarrollo del sistema con total precisión y seguridad.*
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos%20de%20Uso%20Extendidos%20Sistemas%20de%20venta%20All%20-%20Campo%20V4%20.pdf>
+
 
 ### [CASOS DE USO EXTENDIDOS VERSIÓN 5](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/aa939abc8872b90b8bb88ebdb997b5e996b3f9ec/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_Uso_Extendidos_Sistemas_de_venta_All_-_Campo_V5.docx)
 
@@ -53,13 +86,44 @@ A medida que el diseño del proyecto madura, las especificaciones deben pulirse 
 
 ### Diagrama_de_casos_de_uso
 
-Sofia: Diagrama de casos de uso version 1
+### [**Diagrama de casos de uso version 1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V1.jpg)
+
+**¿De qué trata el documento?**
+Esta imagen es el Diagrama de Casos de Uso (versión 1) del sistema de ventas, elaborado en Visual Paradigm. Su propósito principal es mostrar de forma visual qué tareas o acciones puede realizar cada tipo de usuario dentro de la plataforma y cómo se relacionan esas funciones entre sí.
+
+**Índice del documento**
+- Actores del sistema: Diferenciación de roles entre el Vendedor (a la izquierda) y el Administrador (a la derecha).
+- Acceso general (Centro): Procesos obligatorios de inicio y cierre de sesión compartidos por ambos perfiles.
+- Gestionar operaciones del vendedor (Izquierda): Funciones operativas como registrar ventas, calcular totales, cobrar (efectivo, tarjeta o pagos digitales), manejar envases retornables, descuentos, productos y compras o devoluciones.
+- Gestionar administración del sistema (Derecha): Funciones de control como crear usuarios, restablecer contraseñas, eliminar productos, anular ventas con autorización, registrar proveedores, generar reportes y procesar el cierre de caja.
+
+**Resumen del documento**
+El diagrama organiza visualmente las funciones del sistema separando las responsabilidades diarias del vendedor frente a las tareas de control del administrador. Muestra que ambos perfiles deben iniciar y cerrar sesión, pero delimita claramente quién puede cobrar o gestionar envases y quién tiene permisos para tareas críticas como anular ventas, administrar cuentas o revisar reportes. **En conclusión, sirve como un mapa general de permisos y funcionalidades para entender de un vistazo qué puede hacer cada usuario dentro del software.**  
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V1.jpg>
 
 juan Pablo: Diagrama de casos de uso version 2
 
 Luana: Diagrama de casos de uso version 3
 
-Sofia: Diagrama de casos de uso version 4
+
+### [**Diagrama de casos de uso version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V4.jpg)
+
+**¿De qué trata el documento?**
+Esta imagen es el Diagrama de Casos de Uso (versión 4) del sistema de ventas, elaborado en Visual Paradigm. Su propósito principal es mostrar de forma visual y estructurada todas las funciones de la plataforma agrupadas por módulos, diferenciando claramente qué acciones realiza el Vendedor/Cajero y cuáles corresponden al Administrador (quien además hereda los permisos operativos del vendedor).
+
+**Índice del documento**
+- Actores y acceso (Centro y extremos): Roles de Vendedor/Cajero (izquierda) y Administrador (derecha), junto con los procesos obligatorios de inicio de sesión (con validación de credenciales) y cierre de sesión.
+- Módulo 3: Gestionar ventas (Arriba a la izquierda, en verde): Registro de ventas, cálculo de totales, cobros, apertura y cierre de caja, anulaciones y retiros administrativos.
+- Módulo 2: Gestionar productos (Abajo a la izquierda, en amarillo): Registro y edición de artículos, márgenes de utilidad, envases retornables, proveedores, compras, pagos y devoluciones.
+- Módulo 1: Gestionar usuarios (Arriba a la derecha, en azul): Creación de cuentas, control de roles, recuperación de claves, contratos laborales, horarios, pagos de turnos y tareas diarias.Módulo 4: Generar reportes (Abajo a la derecha, en azul): Consulta de historial de ventas, visualización de estadísticas y exportación de informes.
+
+**Resumen del documento**
+
+El diagrama organiza por colores los cuatro grandes bloques funcionales del software, dejando del lado izquierdo toda la operación comercial diaria (ventas, caja, inventario y proveedores) y del lado derecho el control administrativo (personal, turnos, seguridad y reportes). Además, muestra cómo ambos perfiles comparten el acceso seguro mediante inicio de sesión y cómo el administrador supervisa tanto la gestión interna como las operaciones de venta.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V4.jpg>
+
 
 ### [DIAGRAMA DE CASOS DE USO VERSIÓN 5](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/83c25c186440a6ab4560a01990f9c8fb07ec38b1/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V5.jpeg)
 
