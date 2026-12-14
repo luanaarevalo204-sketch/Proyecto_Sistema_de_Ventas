@@ -321,7 +321,30 @@ Para que el módulo de ventas funcione bien en la operación diaria del supermer
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de ventas versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
 
-juan pablo: preguntas modulo reportes version 1
+
+### [Preguntas modulo de reportes version 1] (https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un listado de preguntas de levantamiento de información elaborado por Juan Álvarez para diseñar el módulo de reportes del proyecto, apoyado en la guía de construcción de sistemas de información estadística. Su propósito es conocer cómo se elaboran hoy los reportes en el negocio, qué fallas tienen y qué funciones se necesitan en el nuevo sistema.
+
+*Índice del documento:*
+
+* Situación actual, frecuencia y herramientas de los reportes.
+* Dificultades, errores o pérdida de información en reportes anteriores.
+* Datos clave, indicadores, filtros, gráficos y expectativas del nuevo módulo[cite: 60].
+
+**2.Resumen del documento**
+
+El problema central que aborda el documento es saber cómo se generan hoy los reportes y qué dificultades o errores ocurren al hacerlo, especialmente cuando se depende de procesos manuales o herramientas básicas en lugar de un sistema organizado.
+
+El cuestionario evalúa qué reportes se usan, cada cuánto se revisan, qué áreas requieren más información estadística, qué datos y estadísticas son más importantes y qué filtros, gráficos o generación automática convendría incluir en el nuevo módulo[cite: 60].
+
+Como beneficio o solución clave, estas preguntas permiten diseñar un módulo de reportes enfocado en lo que realmente necesita el negocio para consultar información confiable, ahorrar tiempo y tomar mejores decisiones de forma sencilla[cite: 60].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:*  
+(https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
+
 ### [PREGUNTAS ENFOCADAS A LA PROBLEMATICA VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b262cc57e744af16ea99cccebced548d66b3e6a5/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
 **1.¿De qué trata el documento?**
@@ -347,7 +370,27 @@ Finalmente, explica que un sistema de información soluciona estos inconveniente
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas enfocadas a la problematica versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4801077fadccc9f3f79efc801385fbb2999e9678/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
 
-juan pablo: modulo inventarios version 1
+### [Preguntas modulo de inventarios version 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un documento de investigación del proyecto del programa Tecnólogo en Análisis y Desarrollo de Software (SENA CEET, Ficha 3411004), con fecha 11/05/2026 y bajo la instrucción de Paola Tatiana Tovar Rugeles, que reúne preguntas sobre sistemas de información de inventario junto con una explicación y referencias. Su propósito es indagar cómo se manejan hoy los productos y las ventas, y explicar cómo un sistema automatizado ayuda a organizar el control de existencias.
+
+*Índice del documento:*
+
+* Encabezado académico y preguntas sobre sistemas de información de inventario.
+* Explicación del funcionamiento y aportes de un sistema de ventas e inventario.
+* Referencias académicas y empresariales de respaldo[cite: 61].
+
+**2.Resumen del documento**
+
+El problema central que expone el documento es que muchos negocios realizan el control de productos y ventas manualmente en cuadernos u hojas de cálculo, lo que provoca errores frecuentes, pérdida de información, dificultades para consultar datos antiguos y falta de claridad en las existencias[cite: 61].
+
+El contenido plantea preguntas para conocer cómo se revisan los inventarios, qué fallas ocurren al registrar ventas a mano, qué funciones se desearían y qué tan útil sería consultar datos desde un computador o celular, complementado con una explicación sobre el control de entradas y salidas de mercancía en tiempo real[cite: 61].
+
+Como beneficio o solución clave, un sistema automatizado facilita registrar productos, actualizar el inventario al instante, generar reportes, reducir pérdidas por errores humanos y tomar decisiones más rápidas y seguras sobre compras y ganancias[cite: 61].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de inventarios versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20inventarios_V1_Proyecto_Cristian_Plazas.docx)
 
 
 ### [PREGUNTAS FORMULARIOS VERSION 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20de%20formularios_V2.docx)
@@ -419,7 +462,27 @@ A la hora de cuadrar, Diana deja el dinero al terminar su jornada y señala que 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [recoleccion de informacion-emp](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f1dda88e29d7b2af9da5e179e8e10ee2075e3703/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
-juan pablo: recoleccion de informacion_emp
+### [Recoleccion de informacion_emp] ( https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es un formulario de recolección de información respondido por un empleado del Supermercado All-Campo (Camilo Salazar, con 5 meses de antigüedad) con fines académicos y confidenciales del SENA. Su propósito es conocer cómo es el trabajo diario en el negocio sin un sistema, detectando dificultades en caja, precios, mercancía, envases, pagos y turnos.
+
+*Índice del documento:*
+
+* Identificación, día a día en caja y catálogo o precios de memoria.
+* Cuentas y cuadres de caja, mercancía faltante y envases de cerveza.
+* Medios digitales, salidas de efectivo, personal, turnos y cierre del cuestionario[cite: 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72].
+
+**2.Resumen del documento**
+
+El problema central que muestra el formulario es que las operaciones diarias del supermercado se manejan con registros en cuadernos, cálculos en calculadora o de memoria, y acuerdos verbales o por WhatsApp, mientras varias personas comparten la misma caja[cite: 63, 64, 65, 66, 67, 68, 69, 70, 71, 72]. Esto genera estrés en horas pico, confusión de precios, diferencias entre empleados, dificultad para comprobar de quién fue un error o un descuadre de caja, búsquedas lentas en bodega, confusiones con envases retornables y riesgos con comprobantes de pago digital o adelantos sin registro[cite: 63, 64, 65, 66, 67, 68, 69, 70, 71, 72].
+
+El cuestionario evalúa cómo se cobra, se da el cambio y se cierra la caja al final del día, cómo se aprenden y consultan los precios o faltantes, cómo se manejan los depósitos de envases, los cobros por Nequi o Daviplata, los pagos o adelantos, y cómo se organizan los turnos y la orientación a compañeros nuevos[cite: 63, 64, 65, 66, 67, 68, 69, 70, 71, 72].
+
+Como beneficio o solución clave, el empleado destaca la necesidad de tener mayor organización y un registro personal de sus ventas al cierre del día, lo cual ayudaría a respaldar mejor su trabajo, evitar malentendidos por el dinero compartido y atender con mayor tranquilidad[cite: 67, 71, 72].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Recolección de información empleado](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4e91eb1e7220ce1f4f92a31dacf6c6d622c0d81a/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Em.pdf)
 
 
 ### [RECOLECCIÓN DE INFORMACIÓN JEFE](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/4be482726c0f2c421a4e9bc62fbd1ee5647dd549/Trimestre_1/02_Levantamiento_informacion/entrevistas/Recoleccion_de_informacion-Jef%20.pdf)
@@ -562,8 +625,28 @@ Para asegurar que un sistema sea confiable, fácil de usar y mantenga un buen ni
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
 
-juan pablo: platilla iso version 3
+### [Plantilla iso version 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx)
 
+**1.¿De qué trata el documento?**
+
+Es un documento de especificación de requisitos basado en la norma ISO/IEC/IEEE 29148:2011 para el Sistema de Ventas del Supermercado All-Campo (SENA). Su propósito es organizar qué necesita el negocio, el sistema y el software para llevar las ventas, los productos, los cobros y los reportes de forma ordenada y verificable.
+
+*Índice del documento:*
+
+* Introducción, alcance, referencias y convenciones del documento.
+* Especificación de Requisitos de Interesados (StRS), metas, escenarios y restricciones.
+* Especificación de Requisitos del Sistema (SyRS), funciones, calidad, seguridad y verificación.
+* Especificación de Requisitos de Software (SRS) y anexos de trazabilidad y redacción.
+
+**2.Resumen del documento**
+
+El problema central que aborda el documento es que gran parte de la información de ventas del supermercado All-Campo se registra de manera manual, lo que favorece errores, pérdida de datos, dificultades para consultar registros y posibles pérdidas de dinero al no tener un control claro de las operaciones diarias.
+
+A partir de ese contexto, el documento detalla lo que debe hacer el sistema —como registrar ventas, administrar productos, manejar métodos de pago, generar facturas, hacer cierres de caja y producir reportes— junto con su alcance, límites, perfiles de usuario, reglas de seguridad y normativas aplicables, como la protección de datos personales.
+
+Como beneficio o solución clave, esta estructura ordena las necesidades del negocio y las convierte en requisitos claros y comprobables para construir un sistema confiable, fácil de usar y seguro, ayudando a reducir errores, agilizar la atención y apoyar mejores decisiones en el supermercado.
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Plantilla ISO versión 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx) 
 Juan Pablo: presentación version 4
 
 
