@@ -1,0 +1,184 @@
+/* ==========================================================
+   All Campo · Módulo Reportes
+   Prefijo "ac-" en todas las clases para evitar conflictos.
+   ========================================================== */
+
+/* ---- 1. Variables de diseño (cambia aquí colores y radios) ---- */
+:root {
+  --ac-green: #15803d;
+  --ac-green-soft: #dcfce7;
+  --ac-green-mid: #22c55e;
+  --ac-bg: #f8fafc;
+  --ac-card: #ffffff;
+  --ac-ink: #0f172a;
+  --ac-muted: #64748b;
+  --ac-border: #e2e8f0;
+  --ac-red: #dc2626;
+  --ac-orange: #ea580c;
+  --ac-purple: #7e22ce;
+  --ac-radius: 0.875rem;
+  --ac-radius-sm: 0.5rem;
+  --ac-shadow: 0 1px 3px rgba(15, 23, 42, .08), 0 1px 2px rgba(15, 23, 42, .04);
+  --ac-gap: 1rem;
+  --ac-font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ac-font-head: "Outfit", var(--ac-font);
+}
+
+/* ---- 2. Base ---- */
+*, *::before, *::after { box-sizing: border-box; }
+.ac-body { margin: 0; background: var(--ac-bg); color: var(--ac-ink); font: 0.875rem/1.4 var(--ac-font); }
+h1, h2, p, ul, ol { margin: 0; padding: 0; list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ac-green); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.ac-muted { color: var(--ac-muted); font-size: 0.75rem; }
+.ac-text-green { color: var(--ac-green); } .ac-text-red { color: var(--ac-red); } .ac-text-orange { color: var(--ac-orange); }
+
+/* ---- 3. Barra superior: ahora es la barra única de css/nav.css ---- */
+
+/* ---- 4. Contenedor y cabecera de página ---- */
+.ac-main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+.ac-view { display: flex; flex-direction: column; gap: var(--ac-gap); }
+.ac-page-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.ac-title { font: 700 1.5rem var(--ac-font-head); }
+.ac-subtitle { color: var(--ac-muted); font-size: 0.8rem; margin-top: 0.15rem; }
+.ac-badge { padding: 0.3rem 0.8rem; background: #faf5ff; border: 1px solid #d8b4fe; border-radius: 99px; color: var(--ac-purple); font-size: 0.72rem; font-weight: 600; }
+
+/* ---- 5. Tarjetas y rejillas ---- */
+.ac-card { background: var(--ac-card); border-radius: var(--ac-radius); box-shadow: var(--ac-shadow); }
+.ac-pad { padding: 1.1rem; }
+.ac-card__title { font: 600 0.95rem var(--ac-font-head); }
+.ac-card__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.ac-grid { display: grid; gap: var(--ac-gap); grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); margin-bottom: var(--ac-gap); }
+.ac-grid--3 { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+.ac-metric { padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.15rem; }
+.ac-metric h2 { font: 600 0.68rem var(--ac-font); letter-spacing: .03em; text-transform: uppercase; color: var(--ac-muted); }
+.ac-metric__value { font: 700 1.5rem var(--ac-font-head); }
+.ac-metric small { color: var(--ac-muted); font-size: 0.72rem; }
+/* Tarjetas de color sólido (Rendimiento Financiero) */
+.ac-metric--solid { border-radius: var(--ac-radius); color: #fff; box-shadow: var(--ac-shadow); }
+.ac-metric--solid h2, .ac-metric--solid small { color: rgba(255,255,255,.85); }
+.ac-metric--solid .ac-metric__value { font-size: 1.75rem; }
+.ac-metric--green { background: linear-gradient(135deg, #16a34a, #059669); }
+.ac-metric--purple { background: linear-gradient(135deg, #9333ea, #7e22ce); }
+.ac-metric--orange { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.ac-metric--red { background: linear-gradient(135deg, #f43f5e, #e11d48); }
+.ac-split { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--ac-gap); }
+.ac-split--dash { grid-template-columns: 1.6fr 1fr; }
+
+/* ---- 6. Pestañas internas ---- */
+.ac-tabs { display: flex; gap: 0.25rem; width: fit-content; max-width: 100%; padding: 0.3rem; background: #eef2f6; border-radius: var(--ac-radius); overflow-x: auto; }
+.ac-tabs__tab { flex: none; padding: 0.5rem 1rem; background: none; border: 0; border-radius: var(--ac-radius-sm); color: #475569; font-weight: 500; white-space: nowrap; }
+.ac-tabs__tab[aria-selected="true"] { background: #fff; color: var(--ac-green); font-weight: 600; box-shadow: var(--ac-shadow); }
+
+/* ---- 7. Filtros y botones ---- */
+.ac-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.9rem; padding: 1rem 1.1rem; margin-bottom: var(--ac-gap); }
+.ac-field { display: flex; flex-direction: column; gap: 0.3rem; flex: 1 1 8rem; max-width: 12rem; }
+.ac-field label { font: 600 0.65rem var(--ac-font); text-transform: uppercase; color: var(--ac-muted); }
+.ac-field input, .ac-field select { width: 100%; padding: 0.5rem 0.6rem; background: #fff; border: 1px solid var(--ac-border); border-radius: var(--ac-radius-sm); }
+.ac-btn { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.5rem 1rem; border-radius: var(--ac-radius-sm); border: 1px solid var(--ac-border); background: #fff; font-size: 0.75rem; font-weight: 500; white-space: nowrap; }
+.ac-btn--primary { background: var(--ac-green); border-color: var(--ac-green); color: #fff; font-weight: 600; font-size: 0.8rem; }
+.ac-btn--primary:hover { background: #166534; }
+.ac-btn--ghost:hover { background: #f1f5f9; }
+.ac-actions { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.ac-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin: var(--ac-gap) 0 0.5rem; }
+
+/* ---- 8. Gráfico de barras (altura = variable --h) ---- */
+.ac-chart-card { padding: 1.1rem; margin-bottom: var(--ac-gap); }
+.ac-bars { display: flex; align-items: flex-end; gap: 0.5rem; height: 7rem; margin-top: 0.75rem; padding-bottom: 1.25rem; }
+.ac-bars--tall { height: 11rem; margin-top: 1.5rem; }
+.ac-bars__item { position: relative; flex: 1; height: var(--h); background: var(--ac-green-soft); border-radius: 0.4rem 0.4rem 0.2rem 0.2rem; }
+.ac-bars__item--today { background: var(--ac-green); }
+.ac-bars__label { position: absolute; top: 100%; left: 0; right: 0; margin-top: 0.3rem; text-align: center; font-size: 0.65rem; color: var(--ac-muted); }
+.ac-bars__item--today .ac-bars__label { color: var(--ac-green); font-weight: 700; }
+
+/* ---- 9. Barras de progreso (ancho = variable --w) ---- */
+.ac-track { height: 0.4rem; background: #eef2f6; border-radius: 99px; overflow: hidden; }
+.ac-track__fill { display: block; width: var(--w); height: 100%; background: var(--ac-green); border-radius: 99px; }
+.ac-rank { display: flex; flex-direction: column; gap: 0.7rem; margin-top: 1rem; }
+.ac-rank__top { display: flex; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.25rem; font-size: 0.78rem; }
+.ac-rank__top small { color: var(--ac-muted); font-weight: 600; margin-right: 0.25rem; }
+.ac-rank__top b { color: var(--ac-green); font-size: 0.75rem; }
+.ac-rank__item:nth-child(1) .ac-track__fill { background: #15803d; } .ac-rank__item:nth-child(2) .ac-track__fill { background: #16a34a; }
+.ac-rank__item:nth-child(3) .ac-track__fill { background: #22c55e; } .ac-rank__item:nth-child(4) .ac-track__fill { background: #4ade80; }
+.ac-rank__item:nth-child(5) .ac-track__fill { background: #a3d65c; }
+
+/* ---- 10. Métodos de pago ---- */
+.ac-pay { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem; }
+.ac-pay__row { padding: 0.7rem 0.8rem; background: #f8fafc; border: 1px solid var(--ac-border); border-radius: var(--ac-radius-sm); }
+.ac-pay__top { display: flex; justify-content: space-between; margin-bottom: 0.45rem; font-size: 0.8rem; }
+.ac-pay__top small { color: var(--ac-muted); }
+.ac-pay__total { display: flex; justify-content: space-between; margin-top: 0.6rem; padding: 0.7rem 0.8rem; background: var(--ac-green-soft); border: 1px solid #bbf7d0; border-radius: var(--ac-radius-sm); color: var(--ac-green); font-weight: 600; }
+
+/* ---- 11. Estados vacíos ---- */
+.ac-empty { display: grid; place-items: center; text-align: center; color: var(--ac-muted); }
+.ac-empty > p, .ac-empty__body { padding: 3rem 1rem; }
+.ac-empty:not(.ac-empty--footer) { padding: 3rem 1rem; }
+.ac-empty:not(.ac-empty--footer) > p { padding: 0; }
+.ac-empty--footer { display: block; padding: 0; }
+.ac-empty__body { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.ac-empty__icon { font-size: 2.5rem; line-height: 1; display: block; margin-bottom: 0.75rem; }
+.ac-empty__body .ac-empty__icon { margin: 0; }
+.ac-card__foot { padding: 0.7rem 1rem; border-top: 1px solid var(--ac-border); color: var(--ac-muted); font-size: 0.7rem; text-align: left; }
+.ac-card__foot--split { display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+
+/* ---- 12. Dashboard: existencias ---- */
+.ac-stock { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 0.75rem; margin-top: 0.9rem; }
+.ac-stock__item { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.8rem; background: #f8fafc; border: 1px solid var(--ac-border); border-radius: var(--ac-radius-sm); }
+.ac-stock__item small { font-weight: 600; margin-top: 0.4rem; }
+.ac-stock__item b { font: 700 1.1rem var(--ac-font-head); }
+.ac-stock__item em { font-style: normal; font-size: 0.68rem; }
+
+/* ---- 13. Auditoría ---- */
+.ac-banners { display: grid; grid-template-columns: 2fr 1fr; gap: var(--ac-gap); }
+.ac-banner { display: flex; align-items: center; gap: 0.6rem; padding: 0.8rem 1rem; border-radius: var(--ac-radius); border: 1px solid; font-size: 0.78rem; }
+.ac-banner--blue { background: #eff8ff; border-color: #bae0fd; color: #0369a1; }
+.ac-banner--green { background: #ecfdf3; border-color: #bbf7d0; color: var(--ac-green); font-size: 0.75rem; }
+.ac-dot { display: inline-block; width: 0.5rem; height: 0.5rem; margin: 0 0.3rem 0 0.6rem; background: var(--ac-green); border-radius: 50%; }
+.ac-dot--purple { background: #a855f7; }
+.ac-banner .ac-dot { margin: 0; flex: none; }
+.ac-audit-bar { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; padding: 0.9rem 1rem; }
+.ac-search { flex: 1 1 14rem; max-width: 16rem; }
+.ac-search input { width: 100%; padding: 0.55rem 0.8rem; border: 1px solid var(--ac-border); border-radius: var(--ac-radius-sm); }
+.ac-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; flex: 1 1 20rem; }
+.ac-chip { padding: 0.35rem 0.75rem; background: #fff; border: 1px solid var(--ac-border); border-radius: var(--ac-radius-sm); font-size: 0.72rem; font-weight: 500; }
+.ac-chip:hover { background: #f1f5f9; }
+.ac-chip[aria-pressed="true"] { background: var(--ac-green); border-color: var(--ac-green); color: #fff; font-weight: 600; }
+
+/* ---- 14. Responsivo ---- */
+@media (max-width: 62rem) {            /* tablet */
+  .ac-split--dash, .ac-banners { grid-template-columns: 1fr; }
+}
+@media (max-width: 48rem) {            /* móvil: menú colapsable */
+  .ac-split { grid-template-columns: 1fr; }
+  .ac-field { max-width: none; flex-basis: calc(50% - 0.5rem); }
+  .ac-filters .ac-btn { width: 100%; justify-content: center; }
+  .ac-search { max-width: none; }
+  .ac-main { padding: 1rem 0.75rem 2rem; }
+}
+@media (max-width: 30rem) {            /* móvil pequeño */
+  .ac-field { flex-basis: 100%; }
+  .ac-grid { grid-template-columns: 1fr 1fr; }
+  .ac-metric__value { font-size: 1.25rem; }
+  .ac-bars { gap: 0.3rem; }
+}
+
+/* ---- Última actualización + botón Actualizar ---- */
+.ac-refresh-row { display: flex; justify-content: flex-end; margin-bottom: 0.75rem; }
+
+/* ---- Tablas de Reportes (ventas y auditoría) ---- */
+.ac-table-wrap { overflow-x: auto; border-radius: var(--ac-radius); }
+.ac-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.8125rem; }
+.ac-table th { padding: 0.7rem 1rem; background: #f8fafc; font-size: 0.6875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ac-muted); border-bottom: 1px solid var(--ac-border); white-space: nowrap; }
+.ac-table td { padding: 0.75rem 1rem; border-bottom: 1px solid #eef2f6; color: var(--ac-ink); vertical-align: middle; }
+.ac-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.ac-tag { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.6875rem; font-weight: 600; background: #e0f2fe; color: #075985; }
+.ac-tag--ok { background: var(--ac-green-soft); color: #166534; }
+.ac-tag--off { background: #fee2e2; color: #991b1b; }
+.ac-tag--admin { background: #f3e8ff; color: #7e22ce; }
+html[data-contrast="high"] .ac-table th { background: #fff; color: #000; border-bottom: 2px solid #000; }
+html[data-contrast="high"] .ac-table td { color: #000; border-bottom: 1px solid #000; }
+html[data-contrast="high"] .ac-card { border: 2px solid #000; box-shadow: none; }
+html[data-contrast="high"] .ac-tag { background: #fff; color: #000; border: 1px solid #000; }

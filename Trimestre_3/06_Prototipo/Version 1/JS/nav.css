@@ -1,0 +1,185 @@
+/* =====================================================================
+   All Campo · BARRA DE NAVEGACIÓN ÚNICA
+   Es la misma barra de Inicio, compartida por TODAS las páginas.
+   Todas las clases llevan el prefijo "acn-" para no chocar con los
+   estilos de ventas.css, reportes.css ni app.css.
+   Para cambiar el aspecto de la barra, edita SOLO este archivo.
+   ===================================================================== */
+
+.acn-bar {
+  --acn-green-700: #15803d;
+  --acn-green-100: #dcfce7;
+  --acn-green-200: #bbf7d0;
+  --acn-line: #e2e8f0;
+  --acn-muted: #64748b;
+  position: sticky; top: 0; z-index: 50;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(15,23,42,.08);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 0.875rem; line-height: 1.5; color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+.acn-bar, .acn-bar *, .acn-bar *::before, .acn-bar *::after { box-sizing: border-box; }
+.acn-bar button { font: inherit; color: inherit; margin: 0; cursor: pointer; text-transform: none; }
+.acn-bar svg { display: block; max-width: none; }
+.acn-bar svg.acn-i { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.acn-bar [hidden] { display: none !important; }
+
+.acn-in { max-width: 1400px; margin: 0 auto; height: 64px; padding: 0 22px; display: flex; align-items: center; gap: 16px; }
+
+/* Logo */
+.acn-logo { display: flex; align-items: center; gap: 10px; font-family: 'Outfit', 'Inter', sans-serif; font-weight: 700; font-size: 1.1875rem; color: var(--acn-green-700); text-decoration: none; }
+.acn-sq { width: 32px; height: 32px; border-radius: 9px; background: var(--acn-green-700); color: #fff; display: grid; place-items: center; }
+.acn-sq svg.acn-i { width: 18px; height: 18px; }
+
+/* Menú principal */
+.acn-nav { flex: 1; display: flex; justify-content: center; gap: 4px; }
+.acn-item { position: relative; }
+.acn-btn { display: flex; align-items: center; gap: 4px; height: 38px; padding: 0 14px; border: 0; border-radius: 10px; background: none; font-size: 0.875rem; font-weight: 500; color: #334155; }
+.acn-btn:hover { background: #f1f5f9; }
+.acn-btn.active { background: var(--acn-green-100); color: var(--acn-green-700); font-weight: 600; }
+.acn-btn svg.acn-i { width: 12px; height: 12px; }
+
+/* Desplegables */
+.acn-menu { position: absolute; top: 44px; left: 0; min-width: 210px; padding: 6px; background: #fff; border: 1px solid var(--acn-line); border-radius: 14px; box-shadow: 0 12px 32px rgba(15,23,42,.12); display: none; z-index: 60; }
+.acn-menu.open { display: block; }
+.acn-menu button { width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 12px; border: 0; border-radius: 9px; background: none; font-size: 0.8438rem; font-weight: 400; color: #334155; text-align: left; }
+.acn-menu button:hover { background: #f1f5f9; }
+.acn-menu button.cur { background: var(--acn-green-100); color: var(--acn-green-700); font-weight: 600; }
+.acn-menu button.danger { color: #dc2626; }
+.acn-menu button.danger:hover { background: #fef2f2; }
+.acn-menu hr { border: 0; border-top: 1px solid #eef2f6; margin: 6px 0; height: 0; background: none; }
+
+/* Zona derecha */
+.acn-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.acn-icon-btn { width: 38px; height: 38px; border: 0; border-radius: 10px; background: none; color: #475569; display: grid; place-items: center; padding: 0; }
+.acn-icon-btn:hover { background: #f1f5f9; }
+.acn-icon-btn svg.acn-i { width: 19px; height: 19px; }
+.acn-user-btn { display: flex; align-items: center; gap: 10px; padding: 4px 8px 4px 12px; border: 0; border-left: 1px solid var(--acn-line); background: none; border-radius: 0; }
+.acn-avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 0.75rem; font-weight: 700; }
+.acn-avatar.admin { background: #ede9fe; color: #6d28d9; }
+.acn-avatar.emp { background: var(--acn-green-100); color: var(--acn-green-700); }
+.acn-meta { text-align: left; line-height: 1.2; }
+.acn-meta b { display: block; font-size: 0.8438rem; font-weight: 600; color: #1a2332; }
+.acn-meta span { font-size: 0.75rem; color: var(--acn-muted); }
+.acn-user-btn svg.acn-i { width: 12px; height: 12px; color: var(--acn-muted); }
+.acn-user-menu { left: auto; right: 0; min-width: 230px; }
+.acn-user-head { padding: 10px 12px 6px; }
+.acn-user-head b { display: block; font-size: 0.8438rem; color: #1a2332; }
+.acn-user-head small { display: block; font-size: 0.75rem; color: var(--acn-muted); margin: 1px 0 8px; }
+.acn-pill { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; font-size: 0.7188rem; font-weight: 600; }
+.acn-pill svg.acn-i { width: 12px; height: 12px; }
+.acn-pill.admin { background: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff; }
+.acn-pill.emp { background: var(--acn-green-100); color: var(--acn-green-700); border: 1px solid var(--acn-green-200); }
+
+/* Botón hamburguesa (solo móvil) */
+.acn-burger { display: none; }
+
+/* Aviso de "módulo en construcción" */
+.acn-toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(20px); opacity: 0; background: #0f172a; color: #fff; padding: 11px 18px; border-radius: 12px; font: 500 13.5px/1.4 'Inter', system-ui, sans-serif; transition: .25s; pointer-events: none; z-index: 200; }
+.acn-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---------- Móvil / tablet: el menú se abre con la hamburguesa ---------- */
+@media (max-width: 1000px) {
+  .acn-burger { display: grid; }
+  .acn-meta { display: none; }
+  .acn-nav { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; justify-content: flex-start; gap: 2px; padding: 8px 12px 12px; background: #fff; border-top: 1px solid var(--acn-line); box-shadow: 0 12px 24px rgba(15,23,42,.10); max-height: calc(100vh - 64px); overflow-y: auto; }
+  .acn-bar.is-open .acn-nav { display: flex; }
+  .acn-nav .acn-btn { width: 100%; justify-content: space-between; }
+  .acn-nav .acn-menu { position: static; box-shadow: none; border: 0; padding: 2px 0 6px 12px; min-width: 0; }
+}
+@media (max-width: 560px) {
+  .acn-in { padding: 0 14px; gap: 8px; }
+  .acn-right { gap: 4px; }
+}
+
+/* =====================================================================
+   BÚSQUEDA GLOBAL  (js/nav.js)
+   ===================================================================== */
+.acu-search { position: fixed; inset: 0; z-index: 300; display: flex; align-items: flex-start; justify-content: center; padding: 12vh 16px 16px; background: rgba(15,23,42,.45); backdrop-filter: blur(3px); font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.acu-search[hidden] { display: none !important; }
+.acu-search *, .acu-search *::before, .acu-search *::after { box-sizing: border-box; }
+.acu-search-box { width: min(620px, 100%); max-height: 70vh; display: flex; flex-direction: column; background: #fff; border-radius: 18px; box-shadow: 0 24px 60px rgba(15,23,42,.30); overflow: hidden; color: #1e293b; }
+.acu-search-field { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-bottom: 1px solid #e2e8f0; }
+.acu-search-field svg.acn-i { width: 20px; height: 20px; color: #64748b; }
+.acu-search-field input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 1.0625rem; color: #0f172a; padding: 4px 0; -webkit-appearance: none; appearance: none; }
+.acu-search-field input::-webkit-search-cancel-button { display: none; }
+.acu-search kbd { display: inline-block; min-width: 22px; padding: 1px 6px; margin-right: 4px; border: 1px solid #cbd5e1; border-bottom-width: 2px; border-radius: 6px; background: #f8fafc; font: 600 0.6875rem/1.5 ui-monospace, Menlo, Consolas, monospace; color: #475569; text-align: center; }
+.acu-search-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; }
+.acu-search-group { padding: 10px 12px 4px; font-size: 0.6875rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #94a3b8; }
+.acu-search-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; cursor: pointer; font-size: 0.9375rem; color: #334155; }
+.acu-search-item svg.acn-i { width: 18px; height: 18px; color: #64748b; }
+.acu-search-item .acu-search-t { flex: 1; font-weight: 500; }
+.acu-search-item .acu-search-g { font-size: 0.75rem; color: #94a3b8; }
+.acu-search-item.sel { background: #dcfce7; color: #166534; }
+.acu-search-item.sel svg.acn-i, .acu-search-item.sel .acu-search-g { color: #15803d; }
+.acu-search-empty { padding: 28px 12px; text-align: center; color: #64748b; font-size: 0.875rem; }
+.acu-search-foot { display: flex; gap: 16px; padding: 10px 18px; border-top: 1px solid #e2e8f0; background: #f8fafc; font-size: 0.75rem; color: #64748b; }
+.acu-search svg.acn-i { display: block; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 560px) { .acu-search { padding-top: 8vh; } .acu-search-foot { display: none; } .acu-search-item .acu-search-g { display: none; } }
+
+/* =====================================================================
+   COMPONENTES REUTILIZABLES (js/ui-common.js)
+   «Cargando...» · paginación · «Última actualización»
+   Viven aquí porque nav.css es la única hoja presente en TODAS las páginas.
+   ===================================================================== */
+.acu-busy { position: relative; min-height: 130px; }
+.acu-loading { position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255,255,255,.82); border-radius: inherit; font: 600 0.875rem/1.3 'Inter', system-ui, sans-serif; color: #15803d; }
+.acu-spin { width: 20px; height: 20px; border-radius: 50%; border: 3px solid #bbf7d0; border-top-color: #15803d; animation: acu-rot .7s linear infinite; }
+@keyframes acu-rot { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .acu-spin { animation-duration: 2s; } }
+
+.acu-pager { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 12px 18px; margin-top: 12px; background: #fff; border-radius: 14px; box-shadow: 0 1px 3px rgba(15,23,42,.05), 0 6px 20px rgba(15,23,42,.04); font: 400 0.8125rem/1.4 'Inter', system-ui, sans-serif; color: #64748b; }
+.acu-pager[hidden] { display: none !important; }
+.acu-pager b { color: #1e293b; }
+.acu-pager-size { display: inline-flex; align-items: center; gap: 8px; }
+.acu-pager-size select { height: 34px; padding: 0 8px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; font: inherit; color: #334155; }
+.acu-pager-nav { display: inline-flex; align-items: center; gap: 10px; }
+.acu-pager-nav button { height: 34px; padding: 0 14px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; font: 600 0.8125rem/1 'Inter', system-ui, sans-serif; color: #334155; cursor: pointer; }
+.acu-pager-nav button:hover:not(:disabled) { background: #f1f5f9; }
+.acu-pager-nav button:disabled { opacity: .45; cursor: not-allowed; }
+.acu-pager-page { white-space: nowrap; }
+
+.acu-refresh { display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; font: 400 0.8125rem/1.4 'Inter', system-ui, sans-serif; color: #64748b; }
+.acu-refresh b { color: #1e293b; font-variant-numeric: tabular-nums; }
+.acu-refresh-btn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; font: 600 0.8125rem/1 'Inter', system-ui, sans-serif; color: #15803d; cursor: pointer; }
+.acu-refresh-btn:hover:not(:disabled) { background: #f0fdf4; }
+.acu-refresh-btn:disabled { opacity: .6; cursor: progress; }
+.acu-refresh-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.acu-refresh.is-busy .acu-refresh-btn svg { animation: acu-rot .8s linear infinite; }
+
+/* =====================================================================
+   ALTO CONTRASTE · variables de las hojas que NO cargan base.css
+   (ventas.css usa --color-*, reportes.css usa --ac-*). El resto vive en css/base.css.
+   Se activa con <html data-contrast="high">, puesto por js/nav.js.
+   ===================================================================== */
+html[data-contrast="high"] {
+  --color-bg: #ffffff; --color-surface: #ffffff; --color-border: #000000; --color-border-strong: #000000;
+  --color-text: #000000; --color-text-muted: #1f2937;
+  --color-primary: #0b4f22; --color-primary-hover: #063516; --color-primary-soft: #ffffff;
+  --color-primary-soft-text: #063516; --color-primary-soft-border: #0b4f22; --color-primary-disabled: #4b5563;
+  --color-warning-bg: #fff7d6; --color-warning-border: #000000; --color-warning-text: #4a2800;
+  --color-orange: #8a3b00; --color-orange-hover: #6b2d00;
+  --color-danger: #8b0000; --color-danger-soft: #ffffff; --color-danger-text: #8b0000;
+  --color-info-soft: #ffffff; --color-info-text: #002b5c;
+  --ac-green: #0b4f22; --ac-green-soft: #ffffff; --ac-green-mid: #0b4f22; --ac-bg: #ffffff; --ac-card: #ffffff;
+  --ac-ink: #000000; --ac-muted: #1f2937; --ac-border: #000000; --ac-red: #8b0000; --ac-orange: #8a3b00; --ac-purple: #4c1d95;
+  --acn-green-700: #0b4f22; --acn-green-100: #e6f4ea; --acn-green-200: #0b4f22; --acn-line: #000000; --acn-muted: #1f2937;
+}
+html[data-contrast="high"] .acn-bar { border-bottom: 2px solid #000; box-shadow: none; }
+html[data-contrast="high"] .acn-menu,
+html[data-contrast="high"] .acu-search-box,
+html[data-contrast="high"] .acu-pager { border: 2px solid #000; }
+html[data-contrast="high"] .acn-btn,
+html[data-contrast="high"] .acn-menu button,
+html[data-contrast="high"] .acn-user-head small,
+html[data-contrast="high"] .acn-meta span { color: #000; }
+html[data-contrast="high"] .acn-btn.active,
+html[data-contrast="high"] .acn-menu button.cur { background: #0b4f22; color: #fff; }
+html[data-contrast="high"] .acu-search-item.sel { background: #000; color: #fff; }
+html[data-contrast="high"] .acu-search-item.sel svg.acn-i,
+html[data-contrast="high"] .acu-search-item.sel .acu-search-g { color: #fff; }
+html[data-contrast="high"] .acu-search-g, html[data-contrast="high"] .acu-search-group, html[data-contrast="high"] .acu-pager { color: #1f2937; }
+html[data-contrast="high"] .acu-loading { background: rgba(255,255,255,.95); color: #000; }
+html[data-contrast="high"] *:focus-visible { outline: 3px solid #000 !important; outline-offset: 2px !important; box-shadow: 0 0 0 5px #fff !important; }
+html[data-contrast="high"] a { text-decoration: underline; }
