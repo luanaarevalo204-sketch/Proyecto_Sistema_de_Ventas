@@ -691,6 +691,7 @@ A partir de ese contexto, el documento detalla lo que debe hacer el sistema —c
 Como beneficio o solución clave, esta estructura ordena las necesidades del negocio y las convierte en requisitos claros y comprobables para construir un sistema confiable, fácil de usar y seguro, ayudando a reducir errores, agilizar la atención y apoyar mejores decisiones en el supermercado.
 
 *Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Plantilla ISO versión 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx) 
+
 Juan Pablo: presentación version 4
 
 
