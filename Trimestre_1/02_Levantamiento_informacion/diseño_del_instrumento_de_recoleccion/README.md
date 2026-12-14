@@ -24,7 +24,28 @@ Para que el módulo de ventas funcione bien en la operación diaria del supermer
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Preguntas módulo de ventas versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/18fc0844b64c914260781699fde568e4ede67956/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Modulo%20de%20ventas_V1_%20Ferrer%20Joselyn.pdf)
 
 
-juan pablo: preguntas modulo reportes version 1
+### [Preguntas modulo de reportes version 1] (https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un listado de preguntas de levantamiento de información elaborado por Juan Álvarez para diseñar el módulo de reportes del proyecto, apoyado en la guía de construcción de sistemas de información estadística. Su propósito es conocer cómo se elaboran hoy los reportes en el negocio, qué fallas tienen y qué funciones se necesitan en el nuevo sistema.
+
+*Índice del documento:*
+
+* Situación actual, frecuencia y herramientas de los reportes.
+* Dificultades, errores o pérdida de información en reportes anteriores.
+* Datos clave, indicadores, filtros, gráficos y expectativas del nuevo módulo[cite: 60].
+
+**2.Resumen del documento**
+
+El problema central que aborda el documento es saber cómo se generan hoy los reportes y qué dificultades o errores ocurren al hacerlo, especialmente cuando se depende de procesos manuales o herramientas básicas en lugar de un sistema organizado.
+
+El cuestionario evalúa qué reportes se usan, cada cuánto se revisan, qué áreas requieren más información estadística, qué datos y estadísticas son más importantes y qué filtros, gráficos o generación automática convendría incluir en el nuevo módulo[cite: 60].
+
+Como beneficio o solución clave, estas preguntas permiten diseñar un módulo de reportes enfocado en lo que realmente necesita el negocio para consultar información confiable, ahorrar tiempo y tomar mejores decisiones de forma sencilla[cite: 60].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:*  
+(https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/ea59df60481d80ba894b75c511748063ed6b6c73/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20modulo%20de%20reportes_V1%20-%20Juan%20Alvarez.docx)
 
 ### [PREGUNTAS ENFOCADAS A LA PROBLEMATICA VERSION 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b262cc57e744af16ea99cccebced548d66b3e6a5/Trimestre_1/02_Levantamiento_informacion/dise%C3%B1o_del_instrumento_de_recoleccion/Preguntas%20Enfocadas%20a%20problematica_V1_Arevalo%20Luana%20%20(1).docx)
 
