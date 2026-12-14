@@ -20,7 +20,21 @@ Antes de programar cualquier sistema, es fundamental entender paso a paso cómo 
 
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [BPMN versión 1](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/2d5a9eb437e8f46f59660f2875dcb1bdd63878ef/Trimestre_1/03_modelado_negocio_BPMN/Doc_BPMN_V1.jpg)
 
-sofia: bpmn version 2
+
+### [**BPMN version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
+
+**¿De qué trata el documento?**
+Esta imagen es un mapa de procesos (diagrama BPMN) que ilustra paso a paso todas las actividades diarias que se realizan en el supermercado desde que abre hasta que cierra. Su propósito principal es mostrar visualmente cómo se conectan las distintas áreas del negocio y evidenciar que actualmente las tareas se registran de manera manual.   **Índice del documento**
+- Gestión de ventas: Proceso principal de atención en caja, cálculo de totales, cobro en efectivo o digital, entrega y registro manual.
+- Gestión de efectivo: Manejo, resguardo y conteo del dinero en la caja registradora.Gestión de existencias: Inspección de estantes, solicitudes de compra y reabastecimiento de mercancía.
+- Compras y proveedores: Creación de pedidos, recepción, verificación y pago a proveedores.
+- Control administrativo (Jefe y Subjefe): Revisión de registros, verificación de información y toma de decisiones al cierre.
+
+**Resumen del documento**
+El diagrama describe el funcionamiento operativo actual del supermercado, comenzando con la apertura de la tienda y dividiendo el trabajo diario en cinco áreas simultáneas. Muestra cómo al atender a un cliente se calcula la cuenta, se procesa el pago (ya sea en efectivo o por medios digitales), se entrega el producto y se anota la venta manualmente.   Paralelamente, el mapa refleja cómo se vigila el exceso de efectivo en caja, se revisan los estantes vacíos para pedir mercancía a los proveedores y cómo al final del día el jefe y el subjefe verifican cuentas y consolidad datos para tomar decisiones de compra. En conclusión, ofrece una vista clara del flujo de trabajo actual para identificar dónde ocurren los registros manuales y poder sistematizarlos.
+
+Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg>
+
 
 ### [BPMN VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b8c0a7e92ec472f7d951683d89d0727bce8920fc/Trimestre_1/03_modelado_negocio_BPMN/BPMN_V2.jpg)
 
