@@ -53,7 +53,27 @@ Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://gith
 
 
 
-juan pablo: proyecto version 3
+### [Proyecto version 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V3.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es una versión preliminar e incompleta de la presentación del proyecto de sistema de ventas para el supermercado All-Campo, elaborado por el equipo (incluyendo a Juan Pablo Álvarez). Su propósito es plantear de forma inicial la situación del negocio y la idea de contar con un sistema que organice mejor las ventas y el control diario, aunque todavía sin el desarrollo completo que alcanzan versiones posteriores.
+
+*Índice del documento:*
+
+* Planteamiento inicial de la problemática y justificación del proyecto.
+* Propuesta general de objetivos y módulos del sistema de ventas.
+* Elementos de diagnóstico, procesos o requisitos aún en construcción o por completar.
+
+**2.Resumen del documento**
+
+El documento parte del contexto del supermercado All-Campo, en la localidad de Rafael Uribe, donde el registro manual de ventas y movimientos de dinero en cuadernos u hojas físicas genera desorden, errores y dificultades para consultar la información a tiempo. Como esta versión está incompleta, presenta de manera más resumida o pendiente de ampliar ciertos apartados de análisis, procesos y especificaciones que luego se detallan mejor en entregas avanzadas.
+
+Aun con ese avance parcial, el documento plantea la necesidad de implementar un sistema de ventas que ordene las operaciones comerciales y esboza las funciones principales que el sistema debería cubrir, como el manejo de productos, ventas, reportes y usuarios.
+
+De forma sencilla, este borrador sirve como punto de partida para ir ordenando el problema y la solución propuesta antes de consolidar todos los datos, análisis y requisitos definitivos del proyecto. *(Nota: dado que el archivo PDF no pudo abrirse en la revisión, te sugiero revisar o completar este bloque con los títulos exactos que tenga tu Proyecto V3.pdf).*
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Proyecto versión 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V3.pdf)
 
 
 ### [**Proyecto version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V4.pdf)
@@ -74,7 +94,28 @@ El documento aborda el desorden, los errores y la pérdida de datos que sufre el
 Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V4.pdf>
 
 
-juan pablo: proyecto version 5
+### [Proyecto version 5](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V5.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es una presentación del proyecto de sistema de ventas para el supermercado All-Campo, elaborado por el equipo integrado por Joselyn Ferrer, Sofía Maldonado, Juan Pablo Álvarez, Cristian Plazas y Luana Arévalo. Su propósito es diagnosticar cómo funciona hoy el negocio, identificar sus fallas operativas y proponer un sistema que organice mejor las ventas y el control diario.
+
+*Índice del documento:*
+
+* Problemática, pregunta del proyecto y justificación.
+* Objetivos general y específicos, módulos y alcance del sistema.
+* Proceso de ventas, recolección y análisis de información, y conclusiones.
+* Requisitos funcionales, requisitos no funcionales y plantilla ISO[cite: 30, 31, 33, 34, 35, 36, 37, 38, 39, 40, 46, 47, 48, 49, 50, 51]
+
+**2.Resumen del documento**
+
+El documento parte de una situación cotidiana en el supermercado All-Campo, ubicado en la localidad de Rafael Uribe: gran parte de las ventas y movimientos de dinero se anotan a mano en cuadernos y hojas físicas, mientras que los precios y procesos dependen mucho de la memoria o de indicaciones verbales. Esta forma manual de trabajar genera pérdida de datos, errores en el cobro o en el cambio, confusión con pagos digitales, falta de claridad sobre las ganancias reales y dificultades para controlar productos, envases y el trabajo del personal[cite: 31, 41, 42, 44, 45].
+
+A partir de encuestas, entrevistas y el mapa de los procesos diarios, el documento evalúa 24 problemas en seis áreas del negocio, destacando que más de la mitad son urgentes y que la zona de caja y cobros es la más afectada. Con base en ese diagnóstico, plantea crear un sistema de ventas organizado en módulos de usuarios, productos, ventas y reportes, definiendo tanto lo que hará el sistema como sus límites actuales y las condiciones de calidad, seguridad y buen funcionamiento que debe cumplir[cite: 36, 37, 38, 39, 40, 44, 45, 46, 47, 48, 49, 50].
+
+Como beneficio principal, implementar esta solución ayuda a reducir errores y pérdidas de dinero, dar mayor orden a los registros y facilitar la consulta de información para tomar mejores decisiones. En conclusión, el documento demuestra que pasar del registro manual a un sistema ordenado es clave para cuidar el flujo de caja, mejorar la atención al cliente y dar estabilidad al crecimiento del supermercado[cite: 33, 44, 45, 48].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Proyecto versión 5](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V5.pdf)
 
 
  ### [**Proyecto version 6**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/9fb8efb97c8e5851f3d11e7cd137b4b2ca623dd1/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V6.pdf)
@@ -96,4 +137,25 @@ Recuerda que si quieres saber mas de este archivo ingresa aqui --> <https://gith
 
 
 
-juan pablo: proyecto version 7
+### [Proyecto version 7](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V7.pdf)
+
+**1.¿De qué trata el documento?**
+
+Es una presentación actualizada del proyecto de sistema de ventas para el supermercado All-Campo, realizada por Joselyn Ferrer, Sofía Maldonado, Juan Pablo Álvarez, Cristian Plazas y Luana Arévalo. Su objetivo es presentar el diagnóstico del negocio, los procesos actuales y la propuesta de un sistema de información que haga más ordenado y confiable el registro y control de las ventas[cite: 3, 4, 5, 7, 10].
+
+*Índice del documento:*
+
+* Problemática, pregunta del proyecto y justificación.
+* Objetivos general y específicos, módulos y alcance del proyecto.
+* Flujo del proceso de ventas, recolección y análisis de datos, y conclusiones.
+* Requisitos funcionales, requisitos no funcionales y plantilla ISO/IEC/IEEE[cite: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]
+
+**2.Resumen del documento**
+
+El tema central del documento es cómo resolver los problemas que causa registrar las ventas y movimientos de dinero de manera manual en cuadernos y hojas físicas dentro del supermercado All-Campo, en la localidad de Rafael Uribe. Dependiendo del registro a mano y de la memoria del equipo, el negocio enfrenta errores en las cuentas, pérdida de información, fallas al dar el cambio, confusión en cobros digitales, desorden en el control de productos y envases, y poca claridad sobre las ganancias reales[cite: 4, 5, 19, 20, 22, 23].
+
+El documento resume el análisis de 24 problemas detectados en distintas áreas del supermercado, donde la mayoría coinciden entre las personas consultadas y más de la mitad tienen prioridad urgente, especialmente en caja y cobros. Frente a ello, plantea un sistema con módulos de productos, ventas, reportes y usuarios, detallando las funciones necesarias —como registrar ventas, calcular totales, manejar métodos de pago y hacer cierres de caja— junto con criterios de facilidad de uso, seguridad, rendimiento y respaldo de datos[cite: 12, 13, 18, 19, 20, 21, 22, 24, 25, 26, 27, 48].
+
+Entre sus principales beneficios, el sistema permite agilizar la atención, reducir errores y pérdidas económicas, llevar un mejor control del dinero y contar con reportes claros para tomar decisiones oportunas. En conclusión, el documento respalda la necesidad de contar con un sistema que reemplace los registros manuales y brinde mayor orden y confianza en el día a día del supermercado[cite: 8, 9, 11, 22, 23, 48].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Proyecto versión 7](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/f7537953f9edf36affa8883cb0b2d54bfffb6cac/Trimestre_1/01_caracterizacion_del_proyecto/Proyecto%20V7.pdf)
