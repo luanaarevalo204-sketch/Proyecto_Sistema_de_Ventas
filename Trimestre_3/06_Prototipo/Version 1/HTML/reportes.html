@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport: necesario para que el diseño responsivo funcione en móviles -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reportes · All Campo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- BOOTSTRAP 5: en capa CSS, los estilos All-Campo siempre tienen prioridad -->
+<style>@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css") layer(bootstrap);</style>
+<link rel="stylesheet" href="css/reportes.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <!-- BOOTSTRAP 5: JavaScript Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui-common.js"></script>
+  <script src="js/guard.js" data-role="admin"></script>
+  <script src="js/nav.js" defer></script>
+<link rel="stylesheet" href="css/bootstrap-allcampo.css">
+<link rel="stylesheet" href="css/flat.css">
+<script src="js/i18n.js" defer></script>
+</head>
+<body class="ac-body">
+
+  <!-- ===== BARRA SUPERIOR ÚNICA (la dibuja js/nav.js; igual en todas las páginas) ===== -->
+  <div id="acNav" data-role="admin" data-active="reportes"></div>
+
+  <main class="ac-main" id="repMain">
+
+    <!-- Última actualización + botón Actualizar (lo monta js/reportes.js) -->
+    <div class="ac-refresh-row"><div id="repRefresh"></div></div>
+
+    <!-- ============ VISTA 1: REPORTES (3 pestañas) ============ -->
+    <section class="ac-view" data-ac-view="ventas" aria-labelledby="ac-t-reportes">
+      <div class="ac-page-head">
+        <div>
+          <h1 class="ac-title" id="ac-t-reportes">Reportes</h1>
+          <p class="ac-subtitle">Análisis financiero y operativo completo del negocio</p>
+        </div>
+        <span class="ac-badge">Administrador — Acceso completo</span>
+      </div>
+
+      <!-- Pestañas internas -->
+      <div class="ac-tabs" role="tablist" aria-label="Secciones de reportes">
+        <button class="ac-tabs__tab" role="tab" type="button" id="tab-ventas" aria-selected="true" aria-controls="panel-ventas" data-ac-tab="ventas">Reportes de Ventas</button>
+        <button class="ac-tabs__tab" role="tab" type="button" id="tab-compras" aria-selected="false" aria-controls="panel-compras" data-ac-tab="compras" tabindex="-1">Historial de Compras</button>
+        <button class="ac-tabs__tab" role="tab" type="button" id="tab-financiero" aria-selected="false" aria-controls="panel-financiero" data-ac-tab="financiero" tabindex="-1">Rendimiento Financiero</button>
+      </div>
+
+      <!-- Barra de filtros (compartida por las 3 pestañas) -->
+      <form class="ac-card ac-filters" aria-label="Filtros de reportes" onsubmit="return false">
+        <div class="ac-field"><label class="form-label" for="f-ini">Fecha inicial</label><input class="form-control" type="date" id="f-ini"></div>
+        <div class="ac-field"><label class="form-label" for="f-fin">Fecha final</label><input class="form-control" type="date" id="f-fin"></div>
+        <div class="ac-field"><label class="form-label" for="f-prod">Producto</label><select class="form-select" id="f-prod"><option>Todos</option></select></div>
+        <div class="ac-field"><label class="form-label" for="f-prov">Proveedor</label><select class="form-select" id="f-prov"><option>Todos</option></select></div>
+        <div class="ac-field"><label class="form-label" for="f-vend">Vendedor / Cajero</label><select class="form-select" id="f-vend"><option>Todos</option></select></div>
+        <button class="ac-btn ac-btn--primary" type="submit">Buscar</button>
+      </form>
+
+      <!-- Panel: Reportes de Ventas (Captura 2) -->
+      <div id="panel-ventas" role="tabpanel" aria-labelledby="tab-ventas" data-ac-panel="ventas">
+        <div class="ac-grid">
+          <article class="ac-card ac-metric"><h2>Mis ventas</h2><p class="ac-metric__value ac-text-green">0</p><small>completadas</small></article>
+          <article class="ac-card ac-metric"><h2>Ingresos totales</h2><p class="ac-metric__value">$ 0</p><small>ventas completadas</small></article>
+          <article class="ac-card ac-metric"><h2>Ventas anuladas</h2><p class="ac-metric__value ac-text-red">0</p><small>anuladas en período</small></article>
+          <article class="ac-card ac-metric"><h2>Ticket promedio</h2><p class="ac-metric__value">—</p><small>por venta</small></article>
+        </div>
+
+        <section class="ac-card ac-chart-card" aria-labelledby="ac-t-tend">
+          <div class="ac-card__head">
+            <div><h2 class="ac-card__title" id="ac-t-tend">Tendencia Semanal</h2><p class="ac-muted">Ventas por día · semana de referencia</p></div>
+            <div class="ac-actions"><span class="ac-muted" id="repVentasCount">0 registros</span>
+              <button class="ac-btn ac-btn--ghost" type="button" id="btnCsvVentas">Exportar CSV</button>
+              <button class="ac-btn ac-btn--ghost" type="button">Exportar PDF</button></div>
+          </div>
+          <!-- Barras: la altura se pasa con la variable --h (valor dinámico) -->
+          <ol class="ac-bars" aria-label="Ventas por día">
+            <li class="ac-bars__item" style="--h:35%"><span class="ac-bars__label">Lun</span></li>
+            <li class="ac-bars__item" style="--h:45%"><span class="ac-bars__label">Mar</span></li>
+            <li class="ac-bars__item" style="--h:36%"><span class="ac-bars__label">Mié</span></li>
+            <li class="ac-bars__item" style="--h:52%"><span class="ac-bars__label">Jue</span></li>
+            <li class="ac-bars__item" style="--h:62%"><span class="ac-bars__label">Vie</span></li>
+            <li class="ac-bars__item" style="--h:80%"><span class="ac-bars__label">Sáb</span></li>
+            <li class="ac-bars__item ac-bars__item--today" style="--h:25%"><span class="ac-bars__label">Dom</span></li>
+          </ol>
+        </section>
+
+        <!-- Tabla de ventas (paginada) — la dibuja js/reportes.js -->
+        <section class="ac-card" id="repVentasCard" aria-label="Ventas registradas"><div id="repVentasBody"></div></section>
+        <div id="pager-rep-ventas" class="acu-pager" hidden></div>
+      </div>
+
+      <!-- Panel: Historial de Compras (Captura 3) -->
+      <div id="panel-compras" role="tabpanel" aria-labelledby="tab-compras" data-ac-panel="compras" hidden>
+        <div class="ac-grid ac-grid--3">
+          <article class="ac-card ac-metric"><h2>Total órdenes</h2><p class="ac-metric__value">0</p></article>
+          <article class="ac-card ac-metric"><h2>Pendientes de pago</h2><p class="ac-metric__value ac-text-orange">0</p></article>
+          <article class="ac-card ac-metric"><h2>Monto total compras</h2><p class="ac-metric__value ac-text-green">$ 0</p></article>
+        </div>
+        <div class="ac-toolbar"><span class="ac-muted">0 registros</span>
+          <div class="ac-actions"><button class="ac-btn ac-btn--ghost" type="button">Exportar CSV</button><button class="ac-btn ac-btn--ghost" type="button">Exportar PDF</button></div></div>
+        <section class="ac-card ac-empty ac-empty--footer">
+          <div class="ac-empty__body"><span class="ac-empty__icon" aria-hidden="true"></span><p>No hay órdenes de compra registradas.</p></div>
+          <footer class="ac-card__foot">0 órdenes</footer>
+        </section>
+      </div>
+
+      <!-- Panel: Rendimiento Financiero (Captura 4) -->
+      <div id="panel-financiero" role="tabpanel" aria-labelledby="tab-financiero" data-ac-panel="financiero" hidden>
+        <div class="ac-grid">
+          <article class="ac-metric ac-metric--solid ac-metric--green"><h2>Ingresos brutos</h2><p class="ac-metric__value">$ 0</p><small>0 ventas</small></article>
+          <article class="ac-metric ac-metric--solid ac-metric--purple"><h2>Costo de compras</h2><p class="ac-metric__value">$ 0</p><small>0 órdenes</small></article>
+          <article class="ac-metric ac-metric--solid ac-metric--orange"><h2>Margen bruto</h2><p class="ac-metric__value">0%</p><small>$ 0</small></article>
+          <article class="ac-metric ac-metric--solid ac-metric--red"><h2>Cuentas por pagar</h2><p class="ac-metric__value">$ 0</p><small>pendiente liquidar</small></article>
+        </div>
+
+        <div class="ac-split">
+          <section class="ac-card ac-pad" aria-labelledby="ac-t-pago">
+            <h2 class="ac-card__title" id="ac-t-pago">Ingresos por Método de Pago</h2>
+            <ul class="ac-pay">
+              <li class="ac-pay__row"><div class="ac-pay__top"><span>Efectivo</span><span><b>$ 0</b> <small>0%</small></span></div><div class="ac-track" style="--w:0%"><span class="ac-track__fill"></span></div></li>
+              <li class="ac-pay__row"><div class="ac-pay__top"><span>Tarjeta</span><span><b>$ 0</b> <small>0%</small></span></div><div class="ac-track" style="--w:0%"><span class="ac-track__fill"></span></div></li>
+              <li class="ac-pay__row"><div class="ac-pay__top"><span>Transferencia</span><span><b>$ 0</b> <small>0%</small></span></div><div class="ac-track" style="--w:0%"><span class="ac-track__fill"></span></div></li>
+            </ul>
+            <p class="ac-pay__total"><span>Total Ingresos</span><b>$ 0</b></p>
+          </section>
+
+          <section class="ac-card ac-pad" aria-labelledby="ac-t-top1">
+            <h2 class="ac-card__title" id="ac-t-top1">Top Productos — Ingresos</h2>
+            <ol class="ac-rank">
+              <li class="ac-rank__item"><div class="ac-rank__top"><span><small>#1</small> Leche Entera Alquería</span><b>248 uds</b></div><div class="ac-track" style="--w:100%"><span class="ac-track__fill"></span></div></li>
+              <li class="ac-rank__item"><div class="ac-rank__top"><span><small>#2</small> Arroz Blanco Diana 5kg</span><b>187 uds</b></div><div class="ac-track" style="--w:75%"><span class="ac-track__fill"></span></div></li>
+              <li class="ac-rank__item"><div class="ac-rank__top"><span><small>#3</small> Manzana Roja Gala</span><b>164 uds</b></div><div class="ac-track" style="--w:66%"><span class="ac-track__fill"></span></div></li>
+              <li class="ac-rank__item"><div class="ac-rank__top"><span><small>#4</small> Plátano Hartón</span><b>142 uds</b></div><div class="ac-track" style="--w:57%"><span class="ac-track__fill"></span></div></li>
+              <li class="ac-rank__item"><div class="ac-rank__top"><span><small>#5</small> Tomate Chonto</span><b>118 uds</b></div><div class="ac-track" style="--w:47%"><span class="ac-track__fill"></span></div></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISTA 2: DASHBOARD DE RENDIMIENTO (Captura 5) ============ -->
+    <section class="ac-view" data-ac-view="dashboard" aria-labelledby="ac-t-dash" hidden>
+      <div class="ac-page-head"><div>
+        <h1 class="ac-title" id="ac-t-dash">Dashboard de Rendimiento</h1>
+        <p class="ac-subtitle">Métricas de desempeño y análisis de tendencias</p></div></div>
+
+      <div class="ac-grid">
+        <article class="ac-card ac-metric"><h2>Ventas totales</h2><p class="ac-metric__value">$ 0</p><small class="ac-text-green">⌃ 0 completadas</small></article>
+        <article class="ac-card ac-metric"><h2>Unidades en stock</h2><p class="ac-metric__value">2725</p><small class="ac-text-red">⌄ 1 sin existencias</small></article>
+        <article class="ac-card ac-metric"><h2>Productos activos</h2><p class="ac-metric__value">33</p><small class="ac-text-green">⌃ de 35 total</small></article>
+        <article class="ac-card ac-metric"><h2>Tasa de descuentos</h2><p class="ac-metric__value">12.3%</p><small class="ac-text-red">⌄ -0.8% vs semana ant.</small></article>
+      </div>
+
+      <div class="ac-split ac-split--dash">
+        <section class="ac-card ac-pad" aria-labelledby="ac-t-tv">
+          <h2 class="ac-card__title" id="ac-t-tv">Tendencia de Ventas</h2><p class="ac-muted">Semana actual (COP)</p>
+          <ol class="ac-bars ac-bars--tall" aria-label="Ventas por día">
+            <li class="ac-bars__item" style="--h:35%"><span class="ac-bars__label">Lun</span></li>
+            <li class="ac-bars__item" style="--h:45%"><span class="ac-bars__label">Mar</span></li>
+            <li class="ac-bars__item" style="--h:36%"><span class="ac-bars__label">Mié</span></li>
+            <li class="ac-bars__item" style="--h:52%"><span class="ac-bars__label">Jue</span></li>
+            <li class="ac-bars__item" style="--h:62%"><span class="ac-bars__label">Vie</span></li>
+            <li class="ac-bars__item" style="--h:80%"><span class="ac-bars__label">Sáb</span></li>
+            <li class="ac-bars__item ac-bars__item--today" style="--h:25%"><span class="ac-bars__label">Dom</span></li>
+          </ol>
+        </section>
+        <section class="ac-card ac-pad" aria-labelledby="ac-t-top2">
+          <h2 class="ac-card__title" id="ac-t-top2">Top Productos</h2><p class="ac-muted">Más vendidos</p>
+          <ol class="ac-rank ac-rank--plain">
+            <li class="ac-rank__item"><div class="ac-rank__top"><span>Leche Entera Alquería</span><b>248</b></div><div class="ac-track" style="--w:100%"><span class="ac-track__fill"></span></div></li>
+            <li class="ac-rank__item"><div class="ac-rank__top"><span>Arroz Blanco Diana 5kg</span><b>187</b></div><div class="ac-track" style="--w:75%"><span class="ac-track__fill"></span></div></li>
+            <li class="ac-rank__item"><div class="ac-rank__top"><span>Manzana Roja Gala</span><b>164</b></div><div class="ac-track" style="--w:66%"><span class="ac-track__fill"></span></div></li>
+            <li class="ac-rank__item"><div class="ac-rank__top"><span>Plátano Hartón</span><b>142</b></div><div class="ac-track" style="--w:57%"><span class="ac-track__fill"></span></div></li>
+            <li class="ac-rank__item"><div class="ac-rank__top"><span>Tomate Chonto</span><b>118</b></div><div class="ac-track" style="--w:47%"><span class="ac-track__fill"></span></div></li>
+          </ol>
+        </section>
+      </div>
+
+      <section class="ac-card ac-pad" aria-labelledby="ac-t-ex">
+        <h2 class="ac-card__title" id="ac-t-ex">Estado de Existencias por Categoría</h2>
+        <ul class="ac-stock">
+          <li class="ac-stock__item"><span aria-hidden="true"></span><small>Bebidas</small><b>4</b></li>
+          <li class="ac-stock__item"><span aria-hidden="true"></span><small>Gaseosas</small><b>2</b></li>
+          <li class="ac-stock__item"><span aria-hidden="true"></span><small>Lácteos</small><b>4</b></li>
+          <li class="ac-stock__item"><span aria-hidden="true"></span><small>Frutas</small><b>3</b><em class="ac-text-red">1 agotado</em></li>
+          <li class="ac-stock__item"><span aria-hidden="true"></span><small>Verduras</small><b>4</b></li>
+          <li class="ac-stock__item"><span aria-hidden="true"></span><small>Granos</small><b>4</b></li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ============ VISTA 3: REGISTRO DE AUDITORÍA (Captura 6) ============ -->
+    <section class="ac-view" data-ac-view="auditoria" aria-labelledby="ac-t-aud" hidden>
+      <div class="ac-page-head">
+        <div><h1 class="ac-title" id="ac-t-aud">Registro de Auditoría</h1>
+          <p class="ac-subtitle">Bitácora inmutable de todos los movimientos del sistema</p></div>
+        <div class="ac-actions"><button class="ac-btn ac-btn--ghost" type="button" id="btnCsvAudit">Exportar CSV</button><button class="ac-btn ac-btn--ghost" type="button">Exportar PDF</button></div>
+      </div>
+
+      <div class="ac-banners">
+        <aside class="ac-banner ac-banner--blue"><p>Registros <b>inmutables</b> — solo lectura. Cada operación se captura automáticamente con nombre, rol y timestamp.</p></aside>
+        <aside class="ac-banner ac-banner--green"><span class="ac-dot" aria-hidden="true"></span><p><b>Sincronización en tiempo real</b><br><small>Cada operación se registra en el momento exacto de ejecución</small></p></aside>
+      </div>
+
+      <section class="ac-card ac-audit-bar" aria-label="Búsqueda y filtros de auditoría">
+        <label class="ac-search"><span class="visually-hidden">Buscar en auditoría</span><input type="search" id="audQ" placeholder="Buscar en auditoría..." autocomplete="off"></label>
+        <div class="ac-chips" role="group" aria-label="Filtrar por tipo">
+          <button class="ac-chip" type="button" aria-pressed="true" data-type="Todos">Todos</button>
+          <button class="ac-chip" type="button" aria-pressed="false" data-type="Venta">Venta</button>
+          <button class="ac-chip" type="button" aria-pressed="false" data-type="Compra">Compra / Ingreso</button>
+          <button class="ac-chip" type="button" aria-pressed="false" data-type="Envase">Devolución Envase</button>
+          <button class="ac-chip" type="button" aria-pressed="false" data-type="Ajuste">Ajuste Existencias</button>
+          <button class="ac-chip" type="button" aria-pressed="false" data-type="Usuario">Registro Usuario</button>
+          <button class="ac-chip" type="button" aria-pressed="false" data-type="Autorización">Autorización</button>
+        </div>
+        <span class="ac-muted" id="audCount">0 entradas</span>
+      </section>
+
+      <!-- Tabla de auditoría (paginada) — la dibuja js/reportes.js -->
+      <section class="ac-card ac-empty--footer" id="repAuditCard" aria-label="Registros de auditoría">
+        <div id="repAuditBody"></div>
+        <footer class="ac-card__foot ac-card__foot--split">
+          <span id="audFootA">0 entradas <i class="ac-dot ac-dot--purple"></i>0 admin <i class="ac-dot"></i>0 empleado</span>
+          <span class="ac-text-green"><i class="ac-dot"></i>Sincronizado en tiempo real</span>
+        </footer>
+      </section>
+      <div id="pager-rep-audit" class="acu-pager" hidden></div>
+    </section>
+  </main>
+
+  <script src="js/reportes.js"></script>
+</body>
+</html>

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Campo POS — Ventas (Administrador)</title>
+<!-- BOOTSTRAP 5: en capa CSS, los estilos All-Campo siempre tienen prioridad -->
+<style>@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css") layer(bootstrap);</style>
+<link rel="stylesheet" href="css/ventas.css">
+<link rel="stylesheet" href="css/nav.css">
+<!-- BOOTSTRAP 5: JavaScript Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui-common.js"></script>
+<script src="js/guard.js" data-role="admin"></script>
+<script src="js/nav.js" defer></script>
+<script src="js/ventas-extra.js" defer></script>
+<style>
+main>section[hidden]{display:none}main>section{max-width:1180px;margin-inline:auto}
+.page-header h1+p,.page-header hgroup p{color:var(--color-text-muted);margin-top:var(--space-1)}
+.empty-state{display:flex;flex-direction:column;align-items:center;gap:var(--space-3);padding:var(--space-7) var(--space-4);color:var(--color-text-muted);font-size:var(--fs-sm);text-align:center}.empty-state .ico{font-size:2.5rem;line-height:1}
+.muted-label{font-size:var(--fs-xs);font-weight:700;color:var(--color-text-muted);text-transform:uppercase;letter-spacing:.04em}
+kbd{padding:0 .4rem;background:var(--color-bg);border:1px solid var(--color-border);border-radius:4px;font-family:var(--font-mono);font-size:var(--fs-xs)}
+.narrow{max-width:560px;margin-inline:auto}.hero{text-align:center;margin:var(--space-4) auto var(--space-5)}
+.hero-icon{display:inline-grid;place-items:center;width:64px;height:64px;margin-bottom:var(--space-3);border-radius:50%;background:var(--color-primary-soft);border:2px solid var(--color-primary-soft-border);font-size:1.6rem}
+.date{margin-top:var(--space-2);font-size:var(--fs-xs);font-weight:600;color:var(--color-primary)}
+.card.stack{gap:var(--space-5)}
+.user-banner{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4);background:var(--color-primary-soft);border-radius:var(--radius-md)}
+.avatar{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--color-primary);color:#fff;font-weight:700;font-size:var(--fs-sm)}
+.user-banner strong{display:block;font-size:var(--fs-sm)}.user-banner small{color:var(--color-primary-soft-text);font-size:var(--fs-xs);text-transform:uppercase}
+.input-xl{padding:1.2rem 1rem 1.2rem 3rem;border-width:2px;border-radius:var(--radius-lg);font-size:var(--fs-xl);text-align:center;font-family:var(--font-mono)}.input-currency.xl::before{left:1.1rem;font-size:var(--fs-lg)}
+.layout-venta{display:grid;grid-template-columns:65fr 35fr;gap:var(--space-5);align-items:start}
+.scan-row{display:flex;gap:var(--space-3);margin-block:var(--space-2)}.scan-input{border:2px dashed var(--color-primary-disabled);background:var(--color-primary-soft);font-family:var(--font-mono)}
+.search-wrap{position:relative;border:0;padding:0;max-width:380px;margin-top:var(--space-2)}
+.results{position:absolute;z-index:20;inset:100% 0 auto;margin-top:4px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);box-shadow:var(--shadow-md);max-height:260px;overflow:auto;padding:var(--space-1)}
+.results button{display:flex;justify-content:space-between;gap:var(--space-3);width:100%;padding:.55rem var(--space-3);border:0;background:none;border-radius:var(--radius-sm);text-align:left;font-size:var(--fs-sm)}.results button:hover{background:var(--color-primary-soft)}
+.cart-card{padding:0}.cart-card>header{padding:var(--space-4) var(--space-5);margin:0;border-bottom:1px solid var(--color-border)}.cart-card .table-wrap{border:0;border-radius:0}
+.summary-lines{display:flex;flex-direction:column;gap:var(--space-2);font-size:var(--fs-sm);color:var(--color-text-muted)}.summary-lines p{display:flex;justify-content:space-between}.summary-lines .amount{color:var(--color-text);font-family:var(--font-mono);font-weight:400}
+.summary-lines .total-line{margin-top:var(--space-3);padding-top:var(--space-3);border-top:1px solid var(--color-border);color:var(--color-text);font-weight:700;align-items:center}.total-line .amount-lg{color:var(--color-primary);font-size:var(--fs-xl);font-family:var(--font-sans)}
+.filter-bar{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;padding:var(--space-4) var(--space-5);border-bottom:1px solid var(--color-border)}.filter-bar .search-field{flex:0 1 300px}
+.chip{padding:.3rem .8rem;border:1px solid var(--color-border);border-radius:var(--radius-pill);background:var(--color-surface);font-size:var(--fs-xs);font-weight:600;color:var(--color-text-muted)}.chip.active{background:var(--color-primary);border-color:var(--color-primary);color:#fff}
+.filter-bar select{width:auto;border-radius:var(--radius-pill)}.filter-bar .count{margin-left:auto;font-size:var(--fs-xs);color:var(--color-text-muted)}
+.step-title{display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-3);font-weight:700}.step-badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--color-primary);color:#fff;font-size:var(--fs-xs)}
+.inline-search{display:flex;gap:var(--space-3)}.inline-search .form-control{font-family:var(--font-mono)}
+.kpi{display:flex;flex-direction:column;gap:var(--space-1)}.kpi strong{font-size:var(--fs-3xl);line-height:1.1}.kpi small{color:var(--color-text-muted);font-size:var(--fs-xs)}.kpi.accent{background:var(--color-orange);border-color:var(--color-orange);color:#fff}.kpi.accent small,.kpi.accent .muted-label{color:#fff}
+.discount{color:var(--color-orange-hover);font-weight:700;font-family:var(--font-mono)}.badge-pct{background:#F3E8FF;color:#7E22CE;border-color:#E9D5FF}tr.is-off td,tr.is-off th{color:#94A3B8}
+.cuadre{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:var(--space-5)}.cuadre>section+section{padding-left:var(--space-5)}
+.calc-row{display:flex;justify-content:space-between;padding:.6rem var(--space-3);margin-top:var(--space-2);background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-sm);font-size:var(--fs-xs);color:var(--color-text-muted)}.calc-row.green{background:var(--color-primary-soft);border-color:var(--color-primary-soft-border)}.calc-row.result{padding:var(--space-3);border:2px solid var(--color-primary);background:var(--color-primary-soft);font-weight:700;color:var(--color-primary-soft-text)}
+.diff-box{display:grid;place-items:center;gap:var(--space-1);min-height:100px;padding:var(--space-4);border:2px dashed var(--color-border-strong);border-radius:var(--radius-md);background:var(--color-bg);text-align:center;font-size:var(--fs-xs);color:var(--color-text-muted)}
+.diff-box.bad{border:2px solid var(--color-danger);background:var(--color-danger-soft);color:var(--color-danger-text)}.diff-box.good{border:2px solid var(--color-primary);background:var(--color-primary-soft);color:var(--color-primary-soft-text)}.diff-box strong{font-size:var(--fs-xl)}
+dialog{border:0;border-radius:var(--radius-lg);padding:var(--space-5);width:min(480px,92vw);max-height:92vh;box-shadow:0 20px 50px rgba(15,23,42,.25);color:var(--color-text)}dialog::backdrop{background:rgba(15,23,42,.45);backdrop-filter:blur(3px)}
+dialog>header,dialog>form>header{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-4)}dialog form{display:flex;flex-direction:column;gap:var(--space-4)}dialog footer{display:flex;justify-content:flex-end;gap:var(--space-3)}
+.pay-total{display:grid;place-items:center;padding:var(--space-4);background:var(--color-primary-soft);border:2px solid var(--color-primary-soft-border);border-radius:var(--radius-md);color:var(--color-primary-soft-text);font-size:var(--fs-sm)}.pay-total strong{font-size:var(--fs-3xl);color:var(--color-primary)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3)}.tiles .option-card{flex-direction:column;justify-content:center;padding:1rem .5rem;font-size:var(--fs-sm)}
+.change-box{display:flex;justify-content:space-between;padding:var(--space-3) var(--space-4);border-radius:var(--radius-md);background:var(--color-primary-soft);color:var(--color-primary-soft-text);font-weight:700}.change-box.bad{background:var(--color-danger-soft);color:var(--color-danger-text)}
+.promo-note{display:flex;flex-direction:column;gap:var(--space-2);padding:var(--space-3) var(--space-4);background:var(--color-warning-bg);border:1px solid var(--color-warning-border);border-radius:var(--radius-md);font-size:var(--fs-xs);color:var(--color-warning-text)}
+.toast{position:fixed;top:78px;right:var(--space-5);z-index:100;padding:.9rem 1.4rem;border-radius:var(--radius-md);background:var(--color-primary);color:#fff;font-weight:600;box-shadow:var(--shadow-md)}.toast.err{background:var(--color-danger)}.toast[hidden]{display:none}
+.receipt p{display:flex;justify-content:space-between;gap:var(--space-3);font-size:var(--fs-sm);padding:.2rem 0}.receipt hr{border:0;border-top:1px dashed var(--color-border-strong);margin:var(--space-3) 0}
+@media(max-width:1000px){.layout-venta,.cuadre{grid-template-columns:1fr}.cuadre>section+section{padding-left:0}}
+</style>
+<link rel="stylesheet" href="css/bootstrap-allcampo.css">
+<link rel="stylesheet" href="css/flat.css">
+<script src="js/i18n.js" defer></script>
+</head>
+<body>
+<output id="toast" class="ac-alert alert" role="alert" hidden></output>
+
+<div id="acNav" data-role="admin" data-active="ventas"></div>
+
+<main>
+
+<!-- 1. APERTURA -->
+<section id="apertura">
+  <header class="hero">
+    <span class="hero-icon" aria-hidden="true"></span>
+    <h1>Apertura de Caja</h1>
+    <p class="subtitle">Registra el fondo inicial antes de comenzar el turno</p>
+    <p class="date" id="hoy"></p>
+  </header>
+  <form id="fApertura" class="card stack narrow">
+    <p class="user-banner"><span class="avatar" aria-hidden="true">CH</span><span><strong>Carlos Hernández</strong><small>Administrador</small></span></p>
+    <fieldset class="form-group">
+      <label class="form-label" for="fondo">Fondo inicial de caja (efectivo)</label>
+      <p class="form-hint">Cuenta el efectivo disponible al inicio del turno e ingrésalo aquí.</p>
+      <span class="input-currency xl"><input type="number" id="fondo" class="form-control input-xl" min="0" step="100" placeholder="0"></span>
+    </fieldset>
+    <p class="form-group"><label class="form-label" for="notas">Notas del turno (opcional)</label><textarea id="notas" class="form-control" placeholder="Observaciones, monedas específicas, etc."></textarea></p>
+    <footer class="row"><button type="button" class="btn btn-outline" data-href="admin.html">Volver al inicio</button><button type="submit" class="btn btn-primary">⊙ Registrar apertura</button></footer>
+  </form>
+  <article id="turno" class="card stack narrow" hidden>
+    <header class="row-between"><h2 class="card-title">Turno Activo</h2><span class="badge badge-success"><span class="dot" style="width:6px;height:6px"></span>Caja abierta</span></header>
+    <section id="tData" class="info-list"></section>
+    <footer class="stack"><button type="button" class="btn btn-primary btn-block" data-go="venta">Ir a Nueva Venta</button><button type="button" class="btn btn-outline btn-block" data-go="historial">Ver historial de ventas</button></footer>
+  </article>
+</section>
+
+<!-- 2. NUEVA VENTA -->
+<section id="venta" hidden>
+  <header class="page-header">
+    <hgroup><h1>Nueva Venta</h1><p class="text-small">Cajero/a: Carlos Hernández</p></hgroup>
+    <div class="venta-actions">
+      <button type="button" class="btn btn-outline btn-sm" id="btnEspera" title="Guarda el carrito actual para atender a otro cliente">Poner venta en espera</button>
+      <button type="button" class="btn btn-outline btn-sm" id="btnVerEspera" aria-haspopup="dialog">En espera <span class="espera-badge" id="esperaN" data-zero="true">0</span></button>
+      <button type="button" class="btn btn-outline btn-sm" id="limpiar">Limpiar carrito</button>
+    </div>
+  </header>
+  <section class="layout-venta">
+    <section class="stack">
+      <article class="card">
+        <form id="fScan">
+          <label for="barcode" class="form-label muted-label">▥ Lector de código de barras</label>
+          <p class="scan-row"><input type="text" id="barcode" class="form-control scan-input" placeholder="▥ Escanea o escribe el código de barras → Enter" autocomplete="off"><button type="submit" class="btn btn-primary">▥ Escanear</button></p>
+          <p class="form-hint">Presiona <kbd>Enter</kbd> tras escribir el código. Prueba con 7701001 a 7701006.</p>
+        </form>
+        <label for="manual" class="form-label muted-label mt-3" style="display:block">Búsqueda manual</label>
+        <fieldset class="search-wrap">
+          <span class="search-field"><input type="search" id="manual" class="form-control" placeholder="Buscar por nombre, categoría o código" autocomplete="off"></span>
+          <ul id="res" class="results" hidden></ul>
+        </fieldset>
+      </article>
+      <article class="card cart-card"><header><h2 class="card-title" id="cartT">Artículos (0)</h2></header><section id="cart"></section></article>
+    </section>
+    <aside class="stack" aria-label="Cliente y resumen">
+      <form class="card"><fieldset class="stack gap-2"><legend class="card-title">Cliente (Opcional)</legend>
+        <label class="form-label" for="cNom">Nombre del cliente</label><input type="text" id="cNom" class="form-control" placeholder="Nombre o razón social">
+        <label for="cDoc" class="form-label mt-2">Cédula / NIT</label><input type="text" id="cDoc" class="form-control" placeholder="Documento de identidad"></fieldset></form>
+      <article class="card"><h2 class="card-title mb-4">Resumen de Venta</h2>
+        <section class="summary-lines">
+          <p><span>Subtotal</span><span class="amount" id="sSub">$ 0</span></p>
+          <p><span>IVA (16%)</span><span class="amount" id="sIva">$ 0</span></p>
+          <p><span>Descuentos</span><span class="amount" id="sDes">—</span></p>
+          <p class="total-line"><span>TOTAL</span><span class="amount-lg" id="sTot">$ 0</span></p>
+        </section>
+        <button type="button" class="btn btn-primary btn-block mt-4" id="btnPago" disabled>Continuar al Pago</button></article>
+    </aside>
+  </section>
+</section>
+
+<!-- 3. HISTORIAL -->
+<section id="historial" hidden>
+  <header class="page-header"><hgroup><h1>Historial de Ventas</h1><p class="text-small">Registro global de todas las transacciones</p></hgroup></header>
+  <article class="card" style="padding:0">
+    <form class="filter-bar" role="search" onsubmit="return false">
+      <span class="search-field"><input type="search" id="hQ" class="form-control" placeholder="Buscar por # venta, cajero o método" aria-label="Buscar ventas"></span>
+      <button type="button" class="chip active" data-f="">Todos</button><button type="button" class="chip" data-f="Efectivo">Efectivo</button><button type="button" class="chip" data-f="Tarjeta">Tarjeta</button><button type="button" class="chip" data-f="Transferencia">Transferencia</button>
+      <select id="hC" class="form-select" aria-label="Cajero"><option value="">Todos</option><option>Carlos Hernández</option></select>
+      <button type="button" class="btn btn-outline btn-sm" id="hExport">Exportar CSV</button><output class="count" id="hN">0 ventas</output>
+    </form>
+    <section id="hBody"></section>
+  </article>
+  <div id="hPager" class="acu-pager" hidden></div>
+</section>
+
+<!-- 4. CAMBIOS -->
+<section id="cambios" hidden>
+  <header class="page-header"><hgroup><h1>Cambios de Producto</h1><p class="text-small">Registro y gestión de cambios y devoluciones</p></hgroup></header>
+  <form id="fCamb" class="card mb-5">
+    <h2 class="step-title"><span class="step-badge" aria-hidden="true">1</span><label class="form-label" for="cId" style="font-size:inherit">Buscar venta original</label></h2>
+    <p class="inline-search"><input type="text" id="cId" class="form-control" placeholder="Ej: VTA-2026-0001"><button type="submit" class="btn btn-primary">Buscar</button></p>
+    <p id="cMsg" class="alert mt-4" role="alert" hidden style="background:var(--color-danger-soft);border-color:var(--color-danger);color:var(--color-danger-text)">Venta no encontrada o ya está anulada</p>
+  </form>
+  <form id="fCamb2" class="card mb-5" hidden>
+    <h2 class="step-title"><span class="step-badge" aria-hidden="true">2</span><span id="cTit">Registrar cambio</span></h2>
+    <section class="form-grid">
+      <p class="form-group"><label class="form-label" for="cItem">Producto</label><select id="cItem" class="form-select"></select></p>
+      <p class="form-group"><label class="form-label" for="cQty">Cantidad</label><input type="number" id="cQty" class="form-control" min="1" value="1"></p>
+      <p class="form-group full"><label class="form-label ac-req" for="cRep">Producto entregado como reemplazo</label><select id="cRep" class="form-select" required></select></p>
+      <p class="form-group full"><label class="form-label" for="cMot">Motivo</label><select id="cMot" class="form-select"><option>Producto defectuoso</option><option>Producto vencido</option><option>Error en la venta</option><option>Cambio de opinión</option></select></p>
+    </section>
+    <footer class="card-footer"><button type="submit" class="btn btn-primary">Registrar cambio</button></footer>
+  </form>
+  <header class="row-between mb-4"><h2 class="card-title">Historial Global de Cambios</h2><small class="text-muted text-xs" id="cN">0 registros</small></header>
+  <article class="card" id="cHist"></article>
+</section>
+
+<!-- 5. ANULACIÓN -->
+<section id="anulacion" hidden>
+  <header class="page-header"><hgroup><h1>Anulación de Venta</h1><p class="text-small">Proceso de anulación de transacciones completadas</p></hgroup></header>
+  <aside class="alert mb-5" role="alert"><strong>Acción irreversible</strong><br><small>Requiere contraseña de administrador. Las cantidades se reintegran automáticamente a las existencias.</small></aside>
+  <form id="fAnu" class="card">
+    <label class="form-label" for="aId">Número de venta a anular</label>
+    <p class="inline-search mt-2"><input type="text" id="aId" class="form-control" placeholder="Ej: VTA-2026-0844"><button type="submit" class="btn btn-outline" style="white-space:nowrap">Buscar venta</button></p>
+    <p id="aMsg" class="alert mt-4" role="alert" hidden style="background:var(--color-danger-soft);border-color:var(--color-danger);color:var(--color-danger-text)">Venta no encontrada o ya está anulada</p>
+  </form>
+  <form id="fAnu2" class="card mt-5 stack" hidden>
+    <section id="aInfo" class="receipt"></section>
+    <p class="form-group"><label class="form-label" for="aPw">Contraseña de administrador</label><input type="password" id="aPw" class="form-control" placeholder="Contraseña del administrador" autocomplete="current-password"></p>
+    <footer class="card-footer" style="margin:0"><button type="submit" class="btn btn-danger">Anular venta</button></footer>
+  </form>
+</section>
+
+<!-- 6. PROMOCIONES -->
+<section id="promociones" hidden>
+  <header class="page-header"><hgroup><h1>Gestión de Promociones</h1><p class="text-small" id="pSub"></p></hgroup><button type="button" class="btn btn-primary btn-sm" id="nuevaPromo">+ Nueva Promoción</button></header>
+  <section class="grid grid-3 mb-5" aria-label="Resumen">
+    <article class="card kpi accent"><h2 class="muted-label">Activas</h2><strong id="kA">0</strong><small>en el POS ahora</small></article>
+    <article class="card kpi"><h2 class="muted-label">Inactivas</h2><strong id="kI">0</strong><small>pausadas</small></article>
+    <article class="card kpi"><h2 class="muted-label">Total</h2><strong id="kT">0</strong><small>registradas</small></article>
+  </section>
+  <article class="table-wrap"><table>
+    <thead><tr><th>Producto</th><th>Nombre de Promoción</th><th>Tipo</th><th>Descuento</th><th>Vigencia</th><th>Estado</th><th>Acciones</th></tr></thead>
+    <tbody id="pBody"></tbody>
+    <tfoot><tr><td colspan="7" class="text-xs text-muted" style="font-weight:400" id="pFoot"></td></tr></tfoot>
+  </table></article>
+</section>
+
+<!-- 7. CIERRE -->
+<section id="cierre" hidden>
+  <header class="page-header"><hgroup><h1>Cierre de Caja</h1><p class="text-small">Resumen del turno y cuadre de caja</p></hgroup><button type="button" class="btn btn-primary" id="btnCierre">$ Realizar Cierre</button></header>
+  <p class="banner-row"><span class="status-banner"><span class="dot"></span>Se recalcula en tiempo real con cada movimiento</span><span class="status-banner warning" id="cPill"></span></p>
+  <section class="grid grid-2">
+    <article class="card"><h2 class="card-title mb-4">Información del Turno</h2><section class="info-list" id="cInfo"></section></article>
+    <article class="card"><h2 class="card-title mb-4">Ingresos por Método</h2>
+      <p class="summary-item"><span class="label-group">Ventas en Efectivo</span><span class="amount amount-mono" id="iEf"></span></p>
+      <p class="summary-item"><span class="label-group">Ventas con Tarjeta</span><span class="amount amount-mono" id="iTj"></span></p>
+      <p class="summary-item"><span class="label-group"><span>Total Transferencias<small>Nequi / Daviplata / Bancolombia</small></span></span><span class="amount amount-mono" id="iTr"></span></p>
+      <p class="summary-total"><span>Total Recaudado</span><span class="amount-lg" id="iTot"></span></p></article>
+  </section>
+  <article class="card mt-5">
+    <header class="card-header"><hgroup><h2 class="card-title">Cuadre de Efectivo (Arqueo)</h2><p class="text-xs text-muted">Fórmula: Base Inicial + Ventas Efectivo − Anulaciones Efectivo</p></hgroup><span class="badge badge-success">Tiempo real</span></header>
+    <form class="cuadre" onsubmit="return false">
+      <section><h3 class="muted-label">Desglose del cálculo</h3>
+        <p class="calc-row"><span>Base inicial (apertura)</span><span class="amount-mono" id="dB"></span></p>
+        <p class="calc-row green"><span>Ventas en efectivo</span><span class="amount-mono" id="dV"></span></p>
+        <p class="calc-row"><span>Anulaciones en efectivo</span><span class="amount-mono" id="dA"></span></p>
+        <p class="calc-row result"><span>= Monto Esperado</span><span class="amount-mono" id="dE"></span></p></section>
+      <section class="form-group"><label for="contado" class="form-label muted-label">Efectivo contado</label><span class="input-currency xl"><input type="number" id="contado" class="form-control input-xl" min="0" placeholder="0"></span><p class="form-hint text-center">Cuenta físicamente el dinero en caja</p></section>
+      <section class="form-group"><h3 class="muted-label">Diferencia / Arqueo</h3><output class="diff-box" id="diff">Ingresa el efectivo contado para ver el arqueo</output></section>
+    </form>
+  </article>
+  <article class="table-wrap mt-5"><table><caption>Transacciones del turno <small class="text-muted text-xs" id="tN"></small></caption>
+    <thead><tr><th># Venta</th><th>Hora</th><th>Método</th><th>Estado</th><th class="num">Total</th></tr></thead><tbody id="tBody"></tbody></table></article>
+</section>
+
+<!-- EN CONSTRUCCIÓN -->
+<section id="wip" hidden>
+  <article class="empty-state" style="padding-top:var(--space-7)">
+    <span class="hero-icon" aria-hidden="true"></span>
+    <h1>Sección en construcción</h1><p class="subtitle">Disponible próximamente</p>
+    <button type="button" class="btn btn-primary" data-go="venta">← Volver a Ventas</button>
+  </article>
+</section>
+
+</main>
+
+<!-- MODALES -->
+<dialog id="dPago"><form method="dialog" id="fPago" onsubmit="return false">
+  <header><h2 class="card-title">Procesar Pago</h2><button type="button" class="icon-btn" data-close aria-label="Cerrar">✕</button></header>
+  <p class="pay-total">Total a Cobrar<strong id="pTot"></strong></p>
+  <fieldset class="form-group"><legend class="form-label">Método de pago</legend>
+    <section class="tiles">
+      <label class="option-card"><input type="radio" name="m" value="Efectivo" checked>Efectivo</label>
+      <label class="option-card"><input type="radio" name="m" value="Tarjeta">Tarjeta</label>
+      <label class="option-card"><input type="radio" name="m" value="Transferencia">Transferencia</label>
+    </section></fieldset>
+  <section data-p="Efectivo" class="stack"><p class="form-group"><label class="form-label" for="recib">Efectivo recibido</label><span class="input-currency"><input type="number" id="recib" class="form-control" min="0" placeholder="0"></span></p><output class="change-box" id="cambio"></output></section>
+  <section data-p="Tarjeta" class="alert" hidden>Confirma que el pago con tarjeta fue aprobado en el datáfono.</section>
+  <section data-p="Transferencia" class="stack" hidden>
+    <fieldset class="option-group"><legend class="form-label">Plataforma</legend>
+      <label class="option-card"><input type="radio" name="pl" value="Nequi">Nequi</label><label class="option-card"><input type="radio" name="pl" value="Daviplata">Daviplata</label><label class="option-card"><input type="radio" name="pl" value="Bancolombia">Bancolombia</label><label class="option-card"><input type="radio" name="pl" value="Bre-B">Bre-B</label><label class="option-card"><input type="radio" name="pl" value="Otros">Otros</label></fieldset>
+    <p class="form-group"><label class="form-label" for="monto">Monto transferido</label><span class="input-currency"><input type="number" id="monto" class="form-control" min="0" placeholder="0"></span></p></section>
+  <footer><button type="button" class="btn btn-outline" data-close>Cancelar</button><button type="button" class="btn btn-primary" id="okPago" disabled>Confirmar Pago</button></footer>
+</form></dialog>
+
+<dialog id="dEspera"><header><h2 class="card-title">Ventas en espera</h2><button type="button" class="icon-btn" data-close aria-label="Cerrar">✕</button></header>
+  <p class="form-hint mb-4">Selecciona una venta para retomarla. Si tienes productos en el carrito, esa venta pasa a espera automáticamente.</p>
+  <section class="espera-list" id="esperaList"></section>
+  <footer class="mt-4"><button type="button" class="btn btn-outline" data-close>Cerrar</button></footer></dialog>
+
+<dialog id="dComp"><header><h2 class="card-title">Comprobante de Venta</h2><button type="button" class="icon-btn" data-close aria-label="Cerrar">✕</button></header>
+  <section class="receipt" id="compBody"></section>
+  <footer class="mt-4"><button type="button" class="btn btn-outline" data-print="#compBody" data-title="Comprobante de venta">Imprimir</button><button type="button" class="btn btn-outline" data-export="#compBody" data-title="Comprobante de venta" data-filename="comprobante">Exportar</button><button type="button" class="btn btn-primary" data-close data-go="venta">+ Nueva Venta</button></footer></dialog>
+
+<dialog id="dPromo"><form id="fPromo">
+  <header><h2 class="card-title" id="prT">Nueva Promoción</h2><button type="button" class="icon-btn" data-close aria-label="Cerrar">✕</button></header>
+  <p class="form-group"><label class="form-label ac-req" for="prP">Producto(s)</label><select id="prP" class="form-select" required></select></p>
+  <p class="form-group"><label class="form-label ac-req" for="prN">Nombre de la promoción</label><input type="text" id="prN" class="form-control" placeholder="Ej: Martes de Lácteos" required></p>
+  <section class="form-grid">
+    <p class="form-group"><label class="form-label" for="prT2">Tipo de descuento</label><select id="prT2" class="form-select"><option value="pct">Porcentaje</option><option value="fijo">Valor fijo</option></select></p>
+    <p class="form-group"><label class="form-label ac-req" for="prV" id="prVL">% de descuento</label><input type="number" id="prV" class="form-control" min="1" placeholder="15" required></p>
+    <p class="form-group"><label class="form-label ac-req" for="prA">Fecha de inicio</label><input type="date" id="prA" class="form-control" required></p>
+    <p class="form-group"><label class="form-label ac-req" for="prB">Fecha de fin</label><input type="date" id="prB" class="form-control" required></p>
+  </section>
+  <p class="promo-note"><label class="toggle"><input type="checkbox" class="toggle-input" id="prOn" checked>Activar promoción inmediatamente</label>La promoción se aplicará en el POS al guardar.</p>
+  <footer><button type="button" class="btn btn-outline" data-close>Cancelar</button><button type="submit" class="btn btn-primary" id="prOk">Crear Promoción</button></footer>
+</form></dialog>
+
+<dialog id="dCierre"><header><h2 class="card-title">Confirmar Cierre de Caja</h2><button type="button" class="icon-btn" data-close aria-label="Cerrar">✕</button></header>
+  <p class="alert mb-4">Al confirmar se generará el recibo de cierre del turno actual.</p>
+  <section class="info-list" id="cfBody"></section>
+  <footer class="mt-4"><button type="button" class="btn btn-outline" data-close>Cancelar</button><button type="button" class="btn btn-primary" id="cfOk">Confirmar y ver recibo</button></footer></dialog>
+
+<dialog id="dRecibo"><header><h2 class="card-title">Cierre de Caja Completado</h2><button type="button" class="icon-btn" data-close aria-label="Cerrar">✕</button></header>
+  <section class="receipt" id="rcBody"></section>
+  <footer class="mt-4"><button type="button" class="btn btn-outline" data-print="#rcBody" data-title="Cierre de caja">Imprimir</button><button type="button" class="btn btn-outline" data-export="#rcBody" data-title="Cierre de caja" data-filename="cierre-caja">Exportar</button><button type="button" class="btn btn-primary" data-close data-go="apertura">Nuevo turno</button></footer></dialog>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const money=n=>'$ '+Math.round(n).toLocaleString('es-CO'),dmy=d=>d.split('-').reverse().join('/'),stamp=d=>d.toLocaleString('es-CO',{dateStyle:'short',timeStyle:'short'});
+const row=(k,v,c='')=>`<p class="info-row"><span class="text-muted">${k}</span><strong class="${c}">${v}</strong></p>`;
+const rcp=(k,v)=>`<p><span>${k}</span><span>${v}</span></p>`;
+/* [NUEVO] Catálogo ÚNICO: P se rellena SIEMPRE desde el inventario real (AC.inv, js/store.js),
+   el mismo que usa Gestión de productos. Ya no existe una lista de productos propia de Ventas. */
+const P=[];
+const syncP=()=>{P.length=0;AC.inv.all().forEach(p=>P.push({id:p.id,n:p.name,p:p.price,c:p.sku,q:p.qty,u:p.unit,img:p.img,icon:p.icon}))};syncP();
+const pthumb=p=>p&&p.img?`<img class="pimg" src="${AC.esc(p.img)}" alt="" onerror="this.remove()">`:`<span class="pimg ph">${(p&&p.icon)||''}</span>`;
+const S={open:false,base:0,notes:'',since:'',cart:[],sales:[],changes:[],f:'',edit:-1,sale:null,
+ promos:[{p:'Manzana Roja Gala',n:'Promo Frutas Frescas',t:'pct',v:15,a:'2026-08-20',b:'2026-08-31',on:1},{p:'Leche Entera Alquería x1L',n:'Martes de Lácteos',t:'fijo',v:500,a:'2026-08-19',b:'2026-08-26',on:1},{p:'Arroz Blanco Diana 5kg',n:'Descuento Quincenal',t:'pct',v:10,a:'2026-08-15',b:'2026-09-15',on:0},{p:'Cerveza Poker Retornable 330ml',n:'Pack Retornable 6×1',t:'pct',v:12,a:'2026-08-24',b:'2026-08-30',on:1}]};
+const toast=(m,err)=>{const t=$('#toast');t.textContent=m;/* BOOTSTRAP: alerta única */t.className='ac-alert alert '+(err?'alert-danger':'alert-success');t.hidden=false;clearTimeout(t.k);t.k=setTimeout(()=>t.hidden=true,2800)};
+const empty=(i,m)=>`<p class="empty-state"><span class="ico">${i}</span>${m}</p>`;
+const stateBadge=s=>`<span class="badge ${s==='Completada'?'badge-success':'badge-danger'}">${s}</span>`;
+
+/* ---- Navegación entre secciones ----
+   La barra superior (js/nav.js) apunta a ventas-xxx.html#seccion; aquí se muestra la sección pedida. */
+function show(id){
+  $$('main>section').forEach(v=>v.hidden=v.id!==id);
+  ({apertura:rApertura,venta:rVenta,historial:()=>rHistLoad(true),cambios:rCamb,promociones:rPromo,cierre:rCierre})[id]?.();scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');
+  if(g){e.preventDefault();show(g.dataset.go)}
+  if(e.target.closest('[data-close]'))e.target.closest('dialog').close();
+  if(!e.target.closest('.search-wrap'))$('#res').hidden=true;
+});
+
+/* ---- 1. Apertura ---- */
+$('#hoy').textContent=new Date().toLocaleDateString('es-CO',{dateStyle:'full'}).replace(/(^|\s)\S/g,c=>c.toUpperCase());
+function rApertura(){
+  $('#fApertura').hidden=S.open;$('#turno').hidden=!S.open;
+  $('#tData').innerHTML=row('Fondo inicial',money(S.base))+row('Cajero/a','Carlos Hernández')+row('Hora',S.since)+row('Notas',S.notes||'Sin notas');
+}
+$('#fApertura').onsubmit=e=>{e.preventDefault();Object.assign(S,{open:true,base:+$('#fondo').value||0,notes:$('#notas').value.trim(),since:new Date().toLocaleTimeString('es-CO',{timeStyle:'short'})});toast('Apertura de caja registrada. ¡Buen turno!');rApertura()};
+
+/* ---- 2. Nueva venta ---- */
+const promoDisc=(it)=>{const m=S.promos.find(x=>x.on&&x.p===it.n);return m?(m.t==='pct'?it.p*it.q*m.v/100:Math.min(m.v,it.p)*it.q):0};
+const calc=()=>{const sub=S.cart.reduce((a,i)=>a+i.p*i.q,0),des=S.cart.reduce((a,i)=>a+promoDisc(i),0),iva=(sub-des)*.16;return{sub,des,iva,tot:sub-des+iva}};
+/* [NUEVO] add valida existencias: no se puede vender más de lo disponible */
+const add=p=>{syncP();const cur=AC.inv.get(p&&p.id);if(!cur)return toast('Producto no disponible',1);
+  if(cur.qty<=0)return toast('«'+cur.name+'» no tiene existencias',1);
+  const i=S.cart.find(x=>x.n===cur.name);
+  if((i?i.q:0)+1>cur.qty)return toast('Solo hay '+cur.qty+' '+cur.unit+' de «'+cur.name+'»',1);
+  i?i.q++:S.cart.push({n:cur.name,p:cur.price,q:1});rVenta()};
+/* [NUEVO] Cambia la cantidad de una línea: valida número, mínimo 1 y tope = existencias */
+function setQ(k,val){const it=S.cart[k];if(!it)return;const p=AC.inv.byName(it.n);
+  if(!p||p.qty<=0){toast('«'+it.n+'» ya no tiene existencias',1);S.cart.splice(k,1);return rVenta()}
+  const raw=String(val).trim(),q=Number(raw);
+  if(raw===''||!isFinite(q)){toast('Cantidad inválida',1);return rVenta()}
+  if(q<=0){toast('La cantidad debe ser mayor que 0 (usa ✕ para quitar el artículo)',1);return rVenta()}
+  if(p.unit!=='kg'&&!Number.isInteger(q)){toast('Este producto se vende por unidades enteras',1);return rVenta()}
+  if(q>p.qty){toast('Solo hay '+p.qty+' '+p.unit+' disponibles de «'+p.name+'»',1);it.q=p.qty;return rVenta()}
+  it.q=q;rVenta()}
+function rVenta(){
+  S.cart.forEach(i=>{const p=AC.inv.byName(i.n);if(p)i.p=p.price});   // precios siempre vigentes (reflejan ediciones del producto)
+  const c=calc();$('#cartT').textContent=`Artículos (${S.cart.reduce((a,i)=>a+i.q,0)})`;
+  /* [NUEVO] controles − [cantidad] + en cada línea, con tope de existencias */
+  $('#cart').innerHTML=S.cart.length?`<article class="table-wrap"><table><thead><tr><th>Artículo</th><th class="num">Precio</th><th>Cant.</th><th class="num">Subtotal</th><th></th></tr></thead><tbody>${S.cart.map((i,k)=>{const p=AC.inv.byName(i.n)||{},st=p.unit==='kg'?'any':'1';return `<tr><th scope="row">${pthumb(p)}${AC.esc(i.n)}</th><td class="num">${money(i.p)}</td><td><div class="qty-ctl"><button type="button" class="btn btn-outline btn-sm" data-dec="${k}" aria-label="Disminuir cantidad">−</button><input type="number" class="form-control" min="${p.unit==='kg'?'0.001':'1'}" max="${p.qty??''}" step="${st}" value="${i.q}" data-q="${k}" aria-label="Cantidad"><button type="button" class="btn btn-outline btn-sm" data-inc="${k}" aria-label="Aumentar cantidad">+</button></div><small class="text-muted text-xs">Disp.: ${p.qty??0}</small></td><td class="num">${money(i.p*i.q)}</td><td><button type="button" class="btn btn-outline btn-sm" data-rm="${k}" aria-label="Quitar">✕</button></td></tr>`}).join('')}</tbody></table></article>`:empty('','Escanea o busca un producto para agregarlo');
+  $('#sSub').textContent=money(c.sub);$('#sIva').textContent=money(c.iva);$('#sDes').textContent=c.des?'- '+money(c.des):'—';$('#sTot').textContent=money(c.tot);$('#btnPago').disabled=!S.cart.length;
+}
+$('#cart').addEventListener('change',e=>{if(e.target.dataset.q!==undefined)setQ(+e.target.dataset.q,e.target.value)});
+$('#cart').addEventListener('click',e=>{const b=e.target.closest('[data-rm]'),d=e.target.closest('[data-dec]'),u=e.target.closest('[data-inc]');
+  if(b){S.cart.splice(b.dataset.rm,1);rVenta()}
+  else if(d){const it=S.cart[+d.dataset.dec];if(it&&it.q>1)setQ(+d.dataset.dec,it.q-1)}
+  else if(u){const it=S.cart[+u.dataset.inc];if(it)setQ(+u.dataset.inc,it.q+1)}});
+$('#limpiar').onclick=()=>{S.cart=[];rVenta()};
+const list=()=>{syncP();const q=$('#manual').value.trim().toLowerCase(),r=$('#res'),m=P.filter(p=>p.n.toLowerCase().includes(q)||p.c.includes(q));r.innerHTML=m.length?m.map(p=>`<li><button type="button" data-c="${p.c}"><span>${pthumb(p)}${AC.esc(p.n)}${p.q<=0?' · Agotado':''}</span><strong>${money(p.p)}</strong></button></li>`).join(''):'<li class="text-muted text-small" style="padding:.6rem">Sin resultados</li>';r.hidden=false};
+$('#manual').oninput=AC.debounce(list,300);$('#manual').onfocus=list;
+$('#res').onclick=e=>{const b=e.target.closest('[data-c]');if(b){add(P.find(p=>p.c===b.dataset.c));$('#res').hidden=true;$('#manual').value=''}};
+/* [NUEVO] Búsqueda por código de barras único en el inventario común (productos nuevos y existentes) */
+$('#fScan').onsubmit=e=>{e.preventDefault();const v=$('#barcode').value.trim();if(!v)return;const q=AC.inv.byCode(v)||AC.inv.byName(v);q?add(q):toast('Producto no encontrado',1);$('#barcode').value=''};
+
+/* Pago */
+const method=()=>$('input[name=m]:checked').value;
+function okPago(){
+  const t=Math.round(calc().tot),m=method(),r=+$('#recib').value||0;
+  $$('[data-p]').forEach(s=>s.hidden=s.dataset.p!==m);
+  const ch=$('#cambio'),bad=r<t;ch.className='change-box'+(bad?' bad':'');ch.innerHTML=bad?'<span>Cambio a entregar</span><strong>Monto insuficiente</strong>':`<span>Cambio a entregar</span><strong>${money(r-t)}</strong>`;
+  $('#okPago').disabled=m==='Efectivo'?bad:m==='Transferencia'?!($('input[name=pl]:checked')&&+$('#monto').value>=t):false;
+}
+$('#btnPago').onclick=()=>{$('#fPago').reset();$('#pTot').textContent=money(calc().tot);okPago();$('#dPago').showModal()};
+$('#fPago').addEventListener('input',okPago);$('#fPago').addEventListener('change',okPago);
+$('#okPago').onclick=()=>{
+  /* [NUEVO] verifica existencias y las descuenta del inventario común antes de registrar la venta */
+  const dec=[];for(const i of S.cart){const p=AC.inv.byName(i.n);if(!p){toast('«'+i.n+'» ya no existe en el inventario',1);return}
+    if(i.q>p.qty){toast('Existencias insuficientes de «'+i.n+'» (disponibles: '+p.qty+')',1);rVenta();return}dec.push({id:p.id,delta:-i.q})}
+  const dr=AC.inv.adjust(dec);if(!dr.ok){toast(dr.error,1);return}
+  const c=calc(),m=method(),pl=m==='Transferencia'?$('input[name=pl]:checked').value:'';
+  const s={id:'VTA-2026-'+String(S.sales.length+1).padStart(4,'0'),ts:new Date(),cli:$('#cNom').value.trim()||'Consumidor final',doc:$('#cDoc').value.trim(),items:S.cart.map(i=>({...i,pid:(AC.inv.byName(i.n)||{}).id})),...c,total:Math.round(c.tot),m,pl,est:'Completada'};
+  S.sales.push(s);S.cart=[];$('#cNom').value=$('#cDoc').value='';rVenta();$('#dPago').close();
+  $('#compBody').innerHTML=rcp('# Venta',`<strong>${s.id}</strong>`)+rcp('Fecha/hora',stamp(s.ts))+rcp('Cajero/a','Carlos Hernández')+rcp('Cliente',s.cli+(s.doc?` (${s.doc})`:''))+'<hr>'+s.items.map(i=>rcp(`${i.q} × ${i.n}`,money(i.p*i.q))).join('')+'<hr>'+rcp('Subtotal',money(s.sub))+rcp('IVA (16%)',money(s.iva))+rcp('Descuentos',s.des?'- '+money(s.des):'—')+rcp('<strong>TOTAL</strong>',`<strong>${money(s.total)}</strong>`)+rcp('Método',m+(pl?' · '+pl:''));
+  $('#dComp').showModal();
+};
+
+/* ---- 3. Historial ---- */
+const hFilter=()=>{const q=$('#hQ').value.toLowerCase(),c=$('#hC').value;return S.sales.filter(s=>(!S.f||s.m===S.f)&&(!c||c==='Carlos Hernández')&&(`${s.id} carlos hernández ${s.m} ${s.pl}`.toLowerCase().includes(q)))};
+const hp=AC.paginator({container:'#hPager',sizes:[10,25,50],size:10,onChange:()=>rHistLoad(false)});
+function rHist(){
+  const a=hFilter(),pg=hp.slice(a);
+  $('#hN').textContent=`${a.length} ventas`;
+  $('#hBody').innerHTML=a.length?`<article class="table-wrap" style="border:0;border-radius:0"><table><thead><tr><th># Venta</th><th>Fecha y hora</th><th>Cajero/a</th><th class="num">Artículos</th><th class="num">Total</th><th>Método / Plataforma</th><th>Estado</th></tr></thead><tbody>${pg.map(s=>`<tr><th scope="row">${s.id}</th><td>${stamp(s.ts)}</td><td>Carlos Hernández</td><td class="num">${s.items.reduce((x,i)=>x+i.q,0)}</td><td class="num">${money(s.total)}</td><td><span class="badge badge-info">${s.m}${s.pl?' · '+s.pl:''}</span></td><td>${stateBadge(s.est)}</td></tr>`).join('')}</tbody></table></article>`:empty('',S.sales.length?'Sin resultados con los filtros aplicados.':'No hay ventas registradas aún.');
+  hp.render(a.length);
+}
+const rHistLoad=r=>{if(r)hp.reset();AC.withLoading('#hBody',rHist,{delay:200})};
+$('#hQ').oninput=AC.debounce(()=>rHistLoad(true),300);$('#hC').onchange=()=>rHistLoad(true);
+$$('.chip').forEach(b=>b.onclick=()=>{S.f=b.dataset.f;$$('.chip').forEach(x=>x.classList.toggle('active',x===b));rHistLoad(true)});
+
+/* ---- 4. Cambios ---- */
+const findSale=id=>S.sales.find(s=>s.id===id.trim().toUpperCase()&&s.est==='Completada');
+const cambiosDe=s=>AC.inv.movs().filter(m=>m.type==='cambio'&&m.suid&&m.suid===s.uid);
+function rCamb(){
+  /* historial persistente (AC.inv) de todos los cambios registrados */
+  const ch=AC.inv.movs().filter(m=>m.type==='cambio');
+  $('#cN').textContent=`${ch.length} registros`;
+  $('#cHist').innerHTML=ch.length?`<table><thead><tr><th>Fecha</th><th>Venta</th><th>Producto devuelto</th><th class="num">Cant.</th><th>Producto entregado</th><th>Motivo</th></tr></thead><tbody>${ch.map(c=>`<tr><td>${stamp(new Date(c.ts))}</td><th scope="row">${AC.esc(c.venta)}</th><td>${AC.esc(c.prod)}</td><td class="num">${c.cant}</td><td><strong>${AC.esc(c.entregado)}</strong></td><td>${AC.esc(c.motivo)}</td></tr>`).join('')}</tbody></table>`:empty('','No hay cambios registrados.');
+}
+$('#fCamb').onsubmit=e=>{e.preventDefault();const s=findSale($('#cId').value);$('#cMsg').hidden=!!s;$('#fCamb2').hidden=!s;S.sale=s;
+  if(s){$('#cTit').textContent=`Registrar cambio — ${s.id}`;$('#cItem').innerHTML=s.items.map(i=>`<option value="${AC.esc(i.n)}">${AC.esc(i.n)} (vendidos: ${i.q})</option>`).join('');
+    /* [NUEVO] lista desplegable con el inventario actual: no hay que escribir el producto de reemplazo */
+    $('#cRep').innerHTML='<option value="">— Selecciona el producto de reemplazo —</option>'+AC.inv.all().slice().sort((a,b)=>a.name.localeCompare(b.name,'es')).map(p=>`<option value="${p.id}"${p.qty<=0?' disabled':''}>${AC.esc(p.name)} (${p.qty} ${AC.esc(p.unit)})</option>`).join('')}};
+$('#fCamb2').onsubmit=e=>{e.preventDefault();const s=S.sale;if(!s)return;
+  const nm=$('#cItem').value,q=Number($('#cQty').value),it=s.items.find(i=>i.n===nm),orig=AC.inv.byName(nm),rep=AC.inv.get($('#cRep').value);
+  if(!rep)return toast('Selecciona el producto entregado como reemplazo',1);
+  if(!orig)return toast('El producto original ya no existe en el inventario',1);
+  if(!isFinite(q)||q<=0||(orig.unit!=='kg'&&!Number.isInteger(q)))return toast('Cantidad inválida',1);
+  const ya=cambiosDe(s).filter(m=>m.prod===nm).reduce((a,m)=>a+m.cant,0),libre=(it?it.q:0)-ya;
+  if(q>libre)return toast('De este artículo solo se pueden cambiar '+libre+' unidad(es) en esta venta',1);
+  if(rep.id===orig.id)return toast('El reemplazo debe ser un producto distinto al original',1);
+  const r=AC.inv.adjust([{id:orig.id,delta:+q},{id:rep.id,delta:-q}]);   // devuelto suma · entregado resta
+  if(!r.ok)return toast(r.error,1);
+  S.changes.push({ts:new Date(),id:s.id,n:nm,q,mot:$('#cMot').value,rep:rep.name});
+  AC.inv.logMov({type:'cambio',venta:s.id,suid:s.uid,prod:nm,prodId:orig.id,entregado:rep.name,entregadoId:rep.id,cant:q,motivo:$('#cMot').value});
+  $('#fCamb2').hidden=true;$('#cId').value='';$('#cQty').value=1;toast('Cambio registrado: '+nm+' → '+rep.name);rCamb()};
+
+/* ---- 5. Anulación ---- */
+$('#fAnu').onsubmit=e=>{e.preventDefault();const s=findSale($('#aId').value);$('#aMsg').hidden=!!s;$('#fAnu2').hidden=!s;S.sale=s;
+  if(s)$('#aInfo').innerHTML=rcp('# Venta',`<strong>${s.id}</strong>`)+rcp('Fecha/hora',stamp(s.ts))+rcp('Artículos',s.items.map(i=>`${i.q}× ${i.n}`).join(', '))+rcp('Método',s.m)+rcp('<strong>Total</strong>',`<strong>${money(s.total)}</strong>`)};
+/* [NUEVO] La contraseña se valida contra la del administrador autenticado (AC.auth) y las existencias se
+   reintegran UNA sola vez (marca _restocked): repetir la anulación no vuelve a sumar stock. */
+$('#fAnu2').onsubmit=e=>{e.preventDefault();const s=S.sale;
+  if(!s||s.est!=='Completada'||s._restocked)return toast('Esta venta ya fue anulada',1);
+  const pw=$('#aPw').value;if(!pw)return toast('Ingresa la contraseña del administrador',1);
+  if(!AC.auth.checkAdminPassword(pw))return toast('Contraseña incorrecta',1);
+  /* Deshace la venta completa: lo vendido (menos lo ya devuelto en cambios) vuelve al stock y los productos
+     entregados como reemplazo también (el cliente los devuelve). Así no se suma de más. */
+  const cb=cambiosDe(s);
+  const ch=s.items.map(i=>{const p=(i.pid&&AC.inv.get(i.pid))||AC.inv.byName(i.n);const ya=cb.filter(m=>m.prod===i.n).reduce((a,m)=>a+m.cant,0);return p&&i.q-ya>0?{id:p.id,delta:+(i.q-ya)}:null}).filter(Boolean)
+    .concat(cb.map(m=>({id:m.entregadoId,delta:+m.cant})));
+  const r=AC.inv.adjust(ch);if(!r.ok)return toast(r.error,1);
+  s.est='Anulada';s._restocked=true;S.sale=null;
+  AC.inv.logMov({type:'anulacion',venta:s.id,total:s.total,items:s.items.map(i=>({n:i.n,q:i.q}))});
+  $('#fAnu2').hidden=true;$('#aPw').value=$('#aId').value='';toast('Venta anulada. Existencias reintegradas.')};
+
+/* ---- 6. Promociones ---- */
+function rPromo(){
+  const a=S.promos.filter(p=>p.on).length,t=S.promos.length;
+  $('#kA').textContent=a;$('#kI').textContent=t-a;$('#kT').textContent=t;$('#pSub').textContent=`${a} activas · ${t} en total`;$('#pFoot').textContent=`${t} promociones`;
+  $('#pBody').innerHTML=S.promos.map((p,i)=>`<tr class="${p.on?'':'is-off'}"><th scope="row">${p.p}</th><td>${p.n}</td><td><span class="badge ${p.t==='pct'?'badge-pct':'badge-info'}">${p.t==='pct'?'Porcentaje':'Fijo'}</span></td><td class="discount">${p.t==='pct'?p.v+'%':money(p.v)}</td><td>${dmy(p.a)} → ${dmy(p.b)}</td><td><label class="toggle"><input type="checkbox" class="toggle-input" data-t="${i}" ${p.on?'checked':''} aria-label="Activar ${p.n}"></label></td><td class="row gap-2"><button type="button" class="btn btn-outline btn-sm" data-e="${i}" aria-label="Editar">Editar</button><button type="button" class="btn btn-outline btn-sm" data-d="${i}" aria-label="Eliminar">Eliminar</button></td></tr>`).join('');
+}
+$('#pBody').addEventListener('change',e=>{if(e.target.dataset.t!==undefined){S.promos[e.target.dataset.t].on=+e.target.checked;rPromo()}});
+$('#pBody').addEventListener('click',e=>{const d=e.target.closest('[data-d]'),ed=e.target.closest('[data-e]');
+  if(d){S.promos.splice(d.dataset.d,1);rPromo()}
+  if(ed)openPromo(+ed.dataset.e)});
+function openPromo(i=-1){S.edit=i;const p=S.promos[i]||{p:P[0].n,n:'',t:'pct',v:'',a:'',b:'',on:1};
+  $('#fPromo').reset();$('#prT').textContent=i<0?'Nueva Promoción':'Editar Promoción';$('#prOk').textContent=i<0?'Crear Promoción':'Guardar cambios';
+  Object.entries({prP:p.p,prN:p.n,prT2:p.t,prV:p.v,prA:p.a,prB:p.b}).forEach(([k,v])=>$('#'+k).value=v);$('#prOn').checked=!!p.on;prLbl();$('#dPromo').showModal()}
+const prLbl=()=>$('#prVL').textContent=$('#prT2').value==='pct'?'% de descuento *':'Valor del descuento ($) *';
+$('#prP').innerHTML=P.map(p=>`<option>${p.n}</option>`).join('');$('#prT2').onchange=prLbl;$('#nuevaPromo').onclick=()=>openPromo();
+$('#fPromo').onsubmit=e=>{e.preventDefault();const p={p:$('#prP').value,n:$('#prN').value.trim(),t:$('#prT2').value,v:+$('#prV').value,a:$('#prA').value,b:$('#prB').value,on:+$('#prOn').checked};
+  if(p.b<p.a)return toast('La fecha de fin debe ser posterior al inicio',1);
+  S.edit<0?S.promos.push(p):S.promos[S.edit]=p;$('#dPromo').close();rPromo();toast(S.edit<0?'Promoción creada':'Promoción actualizada')};
+
+/* ---- 7. Cierre ---- */
+const T=()=>{const ok=S.sales.filter(s=>s.est==='Completada'),sum=(a)=>a.reduce((x,s)=>x+s.total,0),by=m=>sum(ok.filter(s=>s.m===m)),cashAll=sum(S.sales.filter(s=>s.m==='Efectivo')),cashVoid=sum(S.sales.filter(s=>s.m==='Efectivo'&&s.est==='Anulada'));
+  return{n:ok.length,ef:by('Efectivo'),tj:by('Tarjeta'),tr:by('Transferencia'),cashAll,cashVoid,esp:S.base+cashAll-cashVoid,rec:sum(ok)}};
+function rCierre(){
+  const t=T(),p=$('#cPill');p.className='status-banner'+(S.open?'':' warning');p.textContent=S.open?`Caja abierta desde las ${S.since} — base inicial: ${money(S.base)}`:'Sin apertura registrada hoy — base inicial: $0';
+  $('#cInfo').innerHTML=row('Fecha',new Date().toLocaleDateString('es-CO',{dateStyle:'full'}))+row('Cajero/a','Carlos Hernández')+row('Total transacciones',t.n)+row('Apertura de caja',S.open?money(S.base):'Sin apertura')+row('Ventas anuladas (efectivo)',t.cashVoid?money(t.cashVoid):'—');
+  $('#iEf').textContent=money(t.ef);$('#iTj').textContent=money(t.tj);$('#iTr').textContent=money(t.tr);$('#iTot').textContent=money(t.rec);
+  $('#dB').textContent='+ '+money(S.base);$('#dV').textContent='+ '+money(t.cashAll);$('#dA').textContent='- '+money(t.cashVoid);$('#dE').textContent=money(t.esp);
+  $('#tN').textContent=`${S.sales.length} ventas`;
+  $('#tBody').innerHTML=S.sales.length?S.sales.map(s=>`<tr><th scope="row">${s.id}</th><td>${s.ts.toLocaleTimeString('es-CO',{timeStyle:'short'})}</td><td>${s.m}${s.pl?' · '+s.pl:''}</td><td>${stateBadge(s.est)}</td><td class="num">${money(s.total)}</td></tr>`).join(''):`<tr><td colspan="5" class="table-empty">Aún no hay transacciones en este turno</td></tr>`;
+  rArq();
+}
+function rArq(){
+  const v=$('#contado').value,d=$('#diff');if(v==='')return d.className='diff-box',d.textContent='Ingresa el efectivo contado para ver el arqueo';
+  const x=+v-T().esp;d.className='diff-box '+(x?(x<0?'bad':'good'):'good');
+  d.innerHTML=x<0?`<small>FALTANTE</small><strong>-${money(-x)}</strong><small>Menos efectivo del esperado</small>`:x>0?`<small>SOBRANTE</small><strong>+${money(x)}</strong><small>Más efectivo del esperado</small>`:`<small>CUADRADO</small><strong>${money(0)}</strong><small>El efectivo coincide</small>`;
+}
+$('#contado').oninput=rArq;
+$('#btnCierre').onclick=()=>{const t=T(),v=$('#contado').value;
+  $('#cfBody').innerHTML=row('Cajero/a','Carlos Hernández')+row('Base inicial (apertura)',money(S.base))+row('Ventas en efectivo',money(t.ef))+row('Total Transferencias',money(t.tr))+row('Efectivo esperado',money(t.esp))+row('Transacciones completadas',t.n)+row('Efectivo contado',v===''?'—':money(+v))+row('Diferencia / Arqueo',v===''?'—':money(+v-t.esp),v!==''&&+v-t.esp<0?'text-danger':'text-primary');
+  $('#dCierre').showModal()};
+$('#cfOk').onclick=()=>{const t=T(),v=$('#contado').value,x=v===''?0:+v-t.esp;
+  $('#rcBody').innerHTML=rcp('Fecha/hora',stamp(new Date()))+rcp('Cajero/a','Carlos Hernández')+'<hr>'+rcp('Base inicial',money(S.base))+rcp('Efectivo',money(t.ef))+rcp('Tarjeta',money(t.tj))+rcp('Transferencias',money(t.tr))+rcp('<strong>Total recaudado</strong>',`<strong>${money(t.rec)}</strong>`)+'<hr>'+rcp('Efectivo esperado',money(t.esp))+rcp('Efectivo contado',v===''?'—':money(+v))+rcp('Arqueo',v===''?'—':(x<0?'FALTANTE ':x>0?'SOBRANTE ':'CUADRADO ')+money(Math.abs(x)));
+  $('#dCierre').close();$('#dRecibo').showModal();S.open=false;S.base=0;S.sales=[];S.cart=[];$('#contado').value='';toast('Cierre de caja completado')};
+
+show('apertura');
+</script>
+<script>/* abre la sección pedida en la URL (ej. ventas-admin.html#historial), al cargar y cuando cambia el # */
+(function(){function go(){var h=location.hash.slice(1);if(h&&h!=="wip"&&document.querySelector("main>section#"+h))show(h);}
+window.addEventListener("hashchange",go);go();})();</script>
+</body>
+</html>
