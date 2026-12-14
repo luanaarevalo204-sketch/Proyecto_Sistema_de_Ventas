@@ -49,6 +49,27 @@ Para asegurar que un sistema sea confiable, fácil de usar y mantenga un buen ni
 *Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Documento IEEE All-Campo versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/b0447c72a696249a1a6b42a67b44c7cd5b41d013/Trimestre_1/04_especificacion_requerimientos/Plantilla%20ISO_all%20campo_V2.pdf)
 
 
-juan pablo: platilla iso version 3
+### [DOCUMENTO IEEE VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx)
+
+**1.¿De qué trata el documento?**
+
+Es un documento de especificación de requisitos basado en la norma ISO/IEC/IEEE 29148:2011 para el Sistema de Ventas del Supermercado All-Campo (SENA). Su propósito es organizar qué necesita el negocio, el sistema y el software para llevar las ventas, los productos, los cobros y los reportes de forma ordenada y verificable.
+
+*Índice del documento:*
+
+* Introducción, alcance, referencias y convenciones del documento.
+* Especificación de Requisitos de Interesados (StRS), metas, escenarios y restricciones.
+* Especificación de Requisitos del Sistema (SyRS), funciones, calidad, seguridad y verificación.
+* Especificación de Requisitos de Software (SRS) y anexos de trazabilidad y redacción.
+
+**2.Resumen del documento**
+
+El problema central que aborda el documento es que gran parte de la información de ventas del supermercado All-Campo se registra de manera manual, lo que favorece errores, pérdida de datos, dificultades para consultar registros y posibles pérdidas de dinero al no tener un control claro de las operaciones diarias.
+
+A partir de ese contexto, el documento detalla lo que debe hacer el sistema —como registrar ventas, administrar productos, manejar métodos de pago, generar facturas, hacer cierres de caja y producir reportes— junto con su alcance, límites, perfiles de usuario, reglas de seguridad y normativas aplicables, como la protección de datos personales.
+
+Como beneficio o solución clave, esta estructura ordena las necesidades del negocio y las convierte en requisitos claros y comprobables para construir un sistema confiable, fácil de usar y seguro, ayudando a reducir errores, agilizar la atención y apoyar mejores decisiones en el supermercado.
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Plantilla ISO versión 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/be04e298e90849546dcb9406b84aa01947d48959/Trimestre_1/04_especificacion_requerimientos/Docs%20Plantilla%20ISO_All%20campo_%20V3.docx) 
 
 Juan Pablo: presentación version 4
