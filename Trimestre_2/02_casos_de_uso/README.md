@@ -2,7 +2,28 @@
 
 ### Casos_de_u so_extendido
 
-Juan Pablo: casos de uso extendido version 1
+### [Casos de uso extendidos version 1]((https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0042f874be9b068cf4773eb26b5bab4e37b13a80/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_uso_extendidos_Sistema_Ventas_All_Campo%20V1%20(1).pdf))
+
+**1.¿De qué trata el documento?**
+
+Es la documentación técnica de especificación de casos de uso extendidos (CU-001 a CU-023) del Sistema de Ventas All-Campo, elaborada el 23-08-2026 por el Equipo de Análisis conforme a los requisitos funcionales oficiales (SYS-FR-001 a SYS-FR-023)[cite: 101, 102]. Su propósito es detallar cómo debe comportarse el sistema paso a paso en cada operación, incluyendo sus condiciones previas, resultados esperados, relaciones y situaciones excepcionales[cite: 101].
+
+*Índice del documento:*
+
+* Gestión de usuarios, acceso y sesión (CU-001 a CU-005).
+* Productos, envases retornables, proveedores y descuentos (CU-006 a CU-011).
+* Ventas, cálculo de totales, cobros, compras, devoluciones, cambios y anulaciones (CU-012 a CU-019).
+* Reportes, estadísticas, exportación y cierre de caja (CU-020 a CU-023)[cite: 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123].
+
+**2.Resumen del documento**
+
+El problema central que ayuda a resolver este documento es la falta de claridad y control cuando los procesos de un negocio se manejan sin reglas definidas o de forma desordenada, lo que puede provocar errores al registrar ventas, cobrar, actualizar existencias, devolver envases o cuadrar la caja[cite: 101, 109, 110, 113, 115, 123].
+
+A lo largo de 23 fichas de casos de uso, el documento explica qué ocurre en cada tarea cotidiana del sistema: desde iniciar o cerrar sesión y administrar usuarios o productos, hasta registrar ventas con distintos medios de pago, manejar compras y devoluciones a proveedores, anular ventas con justificación, consultar reportes o hacer el cierre de caja al final del turno, contemplando además qué hacer si hay datos incompletos, pagos rechazados o diferencias[cite: 102, 103, 106, 107, 112, 115, 116, 118, 120, 121, 123].
+
+Como beneficio o solución clave, esta guía deja reglas claras y ordenadas para que el sistema funcione de manera segura, confiable y fácil de seguir, evitando confusiones en el trabajo diario y respaldando el control del dinero y la información del supermercado[cite: 101, 106, 113, 120, 123].
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Casos de uso extendidos versión 1]((https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0042f874be9b068cf4773eb26b5bab4e37b13a80/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_uso_extendidos_Sistema_Ventas_All_Campo%20V1%20(1).pdf))
 
 ### [**Casos de uso extendidos version 2**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Casos_de_uso_extendido/Casos_de_Uso_extendidos_Sistema_Ventas_All_Campo%20V2.pdf)
 
@@ -102,7 +123,28 @@ El diagrama organiza visualmente las funciones del sistema separando las respons
 
 Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V1.jpg>
 
-juan Pablo: Diagrama de casos de uso version 2
+
+### [Diagrama de casos de uso version 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0042f874be9b068cf4773eb26b5bab4e37b13a80/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V2.jpg)
+
+**1.¿De qué trata el documento?**
+
+Es un diagrama visual de casos de uso (versión 2) del sistema para el supermercado All-Campo, elaborado en Visual Paradigm. Su propósito es mostrar gráficamente qué acciones realizan el vendedor/cajero y el administrador dentro del sistema, así como las relaciones entre las funciones principales y secundarias.
+
+*Índice del documento:*
+
+* Actores principales: Vendedor/Cajero y Administrador.
+* Operaciones del vendedor: productos, envases retornables, descuentos, ventas, cobros y compras/devoluciones a proveedores.
+* Administración del sistema: usuarios, proveedores, anulación de ventas, cierre de caja, reportes y control de sesión.
+
+**2.Resumen del documento**
+
+El problema central que ayuda a aclarar este diagrama es entender cómo se reparten y conectan las tareas del supermercado dentro del sistema para evitar confusiones sobre quién hace qué y qué pasos dependen de otros al vender, cobrar, administrar productos o revisar información.
+
+El diagrama organiza las funciones alrededor de dos roles principales, conectando la operación diaria en mostrador —como registrar productos, manejar envases retornables, aplicar descuentos, registrar ventas, calcular totales, cobrar y gestionar compras, pagos o devoluciones a proveedores— con las tareas administrativas de usuarios, proveedores, anulación de ventas con justificación, cierre de caja y reportes, además del inicio y cierre de sesión.
+
+Como beneficio o solución clave, esta vista gráfica permite que el equipo tenga un mapa claro de cómo interactúan los procesos y los usuarios antes y durante el desarrollo, facilitando detectar dependencias y mantener el orden en las operaciones del supermercado.
+
+*Si deseas saber sobre este documento, lo puedes encontrar aquí:* [Diagrama de casos de uso versión 2](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0042f874be9b068cf4773eb26b5bab4e37b13a80/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V2.jpg)
 
 Luana: Diagrama de casos de uso version 3
 
