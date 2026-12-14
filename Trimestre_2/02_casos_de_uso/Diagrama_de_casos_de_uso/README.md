@@ -20,7 +20,31 @@ Recuerda que si quieres saber mas de este archivo ingresa aqui --><https://githu
 
 juan Pablo: Diagrama de casos de uso version 2
 
-Luana: Diagrama de casos de uso version 3
+### [DIAGRAMA DE CASOS DE USO VERSIÓN 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/426a6492aed5c823e8ae2b1919774e589b546189/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V3.jpg)
+
+**1.¿De qué trata el documento?**
+
+Es la tercera versión (V3) del diagrama de casos de uso del sistema de ventas para el proyecto, elaborado en Visual Paradigm (edición no comercial). Representa las funciones del sistema agrupadas según dos actores principales (Vendedor/Cajero a la izquierda y Administrador a la derecha), además de las acciones de sesión compartidas al centro.
+
+***Índice del documento:***
+
+- Operaciones de venta, productos, envases retornables, descuentos, cobros y proveedores.   
+
+- Sesión, Validar credenciales y Cerrar sesión.   
+
+- Administración del sistema, usuarios, productos, proveedores, caja, retiros, anulaciones, reportes y auditoría.   
+
+- Flechas punteadas con etiquetas <<include>> y <<extend>>.
+
+**2.Resumen del documento**
+
+El diagrama organiza el funcionamiento del sistema alrededor de dos roles diferenciados y del control de acceso. En el centro, en color naranja, aparecen Iniciar Sesión (vinculado mediante <<include>> con Validar credenciales) y Cerrar sesión, conectados con ambos perfiles.   
+
+A la izquierda, en color rosado, el actor Vendedor/Cajero se asocia con el caso de uso 2. Gestionar operaciones del vendedor, del cual se desprenden múltiples extensiones (<<extend>>) como registrar y actualizar información de productos, gestionar envases retornables (incluyendo 2.3.1 Registrar entrega de envase y 2.3.2 Registrar devolución del envase), gestionar descuentos (2.4.1 Definir descuento), registrar ventas (con 2.5.1 Registrar cambios de productos por parte de los clientes), calcular el total de la venta, registrar métodos de cobro, actualizar productos automáticamente y operaciones con proveedores como registrar compras, pagos y devoluciones.   
+
+A la derecha, en color azul, el actor Administrador se vincula con 1. Gestionar Administración del Sistema, que concentra funciones de gestión y supervisión como registrar usuarios autorizados, restablecer contraseña, actualizar datos personales y de contacto, eliminar productos, gestionar información de proveedores, procesar apertura y cierre de caja, gestionar retiros administrativos (incluyendo 1.9.1 Anular ventas administrativas), anular venta con justificación, registrar pago de turnos, asignar bases diarias, mantener auditoría de movimientos y gestionar reportes (con 1.15.1 Exportar Reportes y 1.15.2 Visualizar reportes).   
+
+*Si deseas saber más sobre este documento, lo puedes encontrar aquí:* [Diagrama de casos de uso version 3](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/426a6492aed5c823e8ae2b1919774e589b546189/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V3.jpg)
 
 ### [**Diagrama de casos de uso version 4**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/fca52cd3739d8286fcf234a78b97fa0b6aa40e34/Trimestre_2/02_casos_de_uso/Diagrama_de_casos_de_uso/Diagrama%20casos%20de%20uso%20V4.jpg)
 
