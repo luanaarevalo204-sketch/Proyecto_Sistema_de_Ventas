@@ -1,7 +1,7 @@
 # Trimestre 3
 ## Normalización
 
-version 1 normalización
+
 ### [**version 1 normalización***](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0eb53c1533769af4ec6874a374e0a715c8e9fd01/Trimestre_3/02_Normalizacion/Normalizacion%20v1.xlsx)
 
 **¿De qué trata el documento?**
@@ -111,7 +111,6 @@ Cuando se diseña y programa una base de datos, es fundamental que todo el equip
 
 ## Diagrama de Despliegue
 
-diagrama de despliegue version1
 ### [**diagrama de despliegue version1**](https://github.com/luanaarevalo204-sketch/Proyecto_Sistema_de_Ventas/blob/0eb53c1533769af4ec6874a374e0a715c8e9fd01/Trimestre_3/05_Diagrama_de_despliegue/Diagrama%20de%20despliegue%20v1.jpeg)
 
 
